@@ -43,7 +43,7 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
  <nav aria-label="Ενότητες">
   <a href="#news"><span class="el">Νέα</span><span class="en">News</span></a>
   <a href="#resources"><span class="el">Πόροι</span><span class="en">Resources</span></a>
-  <a href="#demos"><span class="el">Εφαρμογές</span><span class="en">Live apps</span></a>
+  <a href="#demos"><span class="el">Δοκιμάστε</span><span class="en">Try it</span></a>
   <a href="#tools"><span class="el">Εργαλεία</span><span class="en">Tools</span></a>
   <a href="#events"><span class="el">Διοργανώσεις</span><span class="en">Events</span></a>
   <a href="#collab"><span class="el">Συνεργασίες</span><span class="en">Projects</span></a>
@@ -196,7 +196,7 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
 @media(max-width:860px){.sv{grid-template-columns:1fr}}
 </style>
 <section id="demos" class="band"><div class="wrap">
- <h2><span class="el">Ζωντανές εφαρμογές</span><span class="en">Live apps</span></h2>
+ <h2><span class="el">Δοκιμάστε</span><span class="en">Try it</span></h2>
 
  <style>
  .did{margin-top:44px;background:#ffffff0d;border:1px solid #ffffff30;border-radius:14px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
@@ -230,12 +230,6 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
  </div>
  <p class="small"><span class="el">Μοντέλο χαρακτήρων (n-grams 1 έως 4, Naive Bayes) εκπαιδευμένο στο GRDD+ για τις διαλέκτους και την Καθαρεύουσα. Η Κοινή Νεοελληνική έχει τον ίδιο ανώτατο αριθμό προτάσεων με κάθε διάλεκτο, μοιρασμένο ανάμεσα σε πεζό λόγο (δενδροτράπεζες UD GDT και GUD), ποίηση του Μεσοπολέμου, νεότερη λογοτεχνία και υπότιτλους από το Svarna. Σε 7.494 προτάσεις που δεν είδε στην εκπαίδευση βρίσκει τη σωστή ποικιλία στο 82% των περιπτώσεων, από 50% για την Κοινή έως 100% για τα Γκρίκο. Η ποίηση στην Κοινή μένει δύσκολη: αναγνωρίζεται σωστά στο 29% των περιπτώσεων και συχνά παίρνεται για Επτανησιακά ή Μανιάτικα. Οι προτάσεις ελέγχου προέρχονται από τις ίδιες πηγές με τα δεδομένα εκπαίδευσης, οπότε σε εντελώς νέα κείμενα η ακρίβεια θα είναι μάλλον χαμηλότερη. Οι μπάρες δείχνουν σχετική ομοιότητα με την πιο πιθανή ποικιλία.</span><span class="en">A character model (1 to 4-grams, Naive Bayes) trained on GRDD+ for the dialects and Katharevousa. Standard Modern Greek has the same sentence cap as each dialect, split across prose (the UD GDT and GUD treebanks), interwar poetry, modern literature and subtitles from Svarna. On 7,494 sentences it did not see in training it picks the right variety 82% of the time, from 50% for Standard Greek to 100% for Griko. Standard Greek poetry stays hard: it is recognised 29% of the time and often taken for Heptanesian or Maniot. The test sentences come from the same sources as the training data, so on entirely new texts accuracy is likely lower. Bars show similarity relative to the most likely variety.</span></p>
 
- <div class="apps">
-  <div class="app"><h3>Svarna</h3><p class="el">Ανοιχτό εργαλείο σωμάτων κειμένων για τη Νέα Ελληνική, με πάνω από 500 εκατ. λέξεις από θεσμικά, λογοτεχνικά, διαλεκτικά και ιστορικά κείμενα: συμφραστικοί πίνακες, συχνότητες, συνάψεις, δείκτες λόγου.</p><p class="en">An open corpus workbench for Modern Greek with over 500M words of institutional, literary, dialectal and historical text: concordances, frequencies, collocations, discourse markers.</p><div class="btns"><a class="btn pri" href="https://greek-corpus-workbench.wonderfulhill-e1c9f1a0.westeurope.azurecontainerapps.io"><span class="el">Άνοιγμα</span><span class="en">Open</span> ↗</a><a class="btn" href="https://arxiv.org/abs/2607.00970"><span class="el">Άρθρο</span><span class="en">Paper</span></a><a class="btn" href="https://github.com/StergiosCha/SVARNA_CORPUS_APP">GitHub</a></div></div>
-  <div class="app"><h3>Dialect Generator</h3><p class="el">Παραγωγή κειμένου σε Ποντιακή, Κρητική, Βόρεια και Κυπριακή με προσαρμογείς LoRA εκπαιδευμένους στο GRDD+.</p><p class="en">Text generation in Pontic, Cretan, Northern and Cypriot Greek with LoRA adapters trained on GRDD+.</p><p class="small"><span class="el">Η πρώτη φόρτωση μπορεί να πάρει περίπου ένα λεπτό.</span><span class="en">The first load can take about a minute.</span></p><div class="btns"><a class="btn pri" href="https://dialect-gen-cpu.blackplant-0f676054.westeurope.azurecontainerapps.io"><span class="el">Άνοιγμα</span><span class="en">Open</span> ↗</a><a class="btn" href="https://github.com/StergiosCha/krikri_dialectal">GitHub</a></div></div>
-  <div class="app"><h3><span class="el">Γλωσσική απόσταση</span><span class="en">Linguistic distance</span></h3><p class="el">Μέτρηση της απόστασης ανάμεσα σε γλώσσες και ιστορικά στάδια σε πολλές διαστάσεις, από την Αρχαία ως τη Νέα Ελληνική.</p><p class="en">Measures distance between languages and historical stages along several dimensions, from Ancient to Modern Greek and beyond.</p><div class="btns"><a class="btn pri" href="https://greek-app-heaven-linguistic.livelyhill-85880e66.westeurope.azurecontainerapps.io"><span class="el">Άνοιγμα</span><span class="en">Open</span> ↗</a><a class="btn" href="https://github.com/StergiosCha/linguistic_distance">GitHub</a></div></div>
-  <div class="app"><h3>Greek NLP Swiss Knife</h3><p class="el">Πύλη με δέκα ερευνητικές εφαρμογές για την ελληνική γλωσσολογία, τις κλασικές σπουδές και τις ψηφιακές ανθρωπιστικές επιστήμες, μεταξύ τους το TermGuard και το MEDEA-NEUMOUSA.</p><p class="en">A portal of ten research apps for Greek linguistics, classical studies and digital humanities, including TermGuard and MEDEA-NEUMOUSA.</p><div class="btns"><a class="btn pri" href="https://greek-app-heaven-portal.livelyhill-85880e66.westeurope.azurecontainerapps.io"><span class="el">Άνοιγμα</span><span class="en">Open</span> ↗</a></div></div>
- </div>
 </div></section>
 
 <style>
@@ -354,15 +348,15 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
   </div>
   <div>
    <h3><span class="el">Φοιτητές: ανοιχτά θέματα</span><span class="en">Students: open topics</span></h3>
-   <ul class="el"><li>Αναγνώριση διαλέκτου στο GRDD+</li><li>Perplexity γλωσσικών μοντέλων ως μέτρο διαλεκτικής απόστασης</li><li>Διάλεκτοι και κειμενικά είδη του διαδικτύου</li><li>Προκαταλήψεις των μοντέλων απέναντι στις διαλέκτους στην εκπαίδευση</li><li>Δενδροτράπεζες UD για Γκρίκο και Κυπριακή</li><li>ASR για την Ποντιακή</li><li>OCR διαλεκτικών γλωσσαρίων και κειμένων</li></ul>
-   <ul class="en"><li>Dialect identification on GRDD+</li><li>LLM perplexity as a measure of dialect distance</li><li>Dialects and web registers</li><li>Model bias towards dialects in education</li><li>UD treebanks for Griko and Cypriot</li><li>ASR for Pontic</li><li>OCR of dialect glossaries and texts</li></ul>
+   <ul class="el"><li>Δενδροτράπεζες UD για τα Γκρίκο και την Κυπριακή</li><li>ASR για την Ποντιακή</li><li>Κανονικοποίηση μεταγραφών προφορικού λόγου</li><li>Συνθετικά δεδομένα για διαλέκτους με Μεγάλα Γλωσσικά Μοντέλα</li><li>Αναγνώριση διαλέκτου στο GRDD+</li><li>Perplexity γλωσσικών μοντέλων ως μέτρο διαλεκτικής απόστασης</li><li>Διάλεκτοι και κειμενικά είδη του διαδικτύου</li><li>Προκαταλήψεις των μοντέλων απέναντι στις διαλέκτους στην εκπαίδευση</li><li>OCR διαλεκτικών γλωσσαρίων και κειμένων</li></ul>
+   <ul class="en"><li>UD treebanks for Griko and Cypriot</li><li>ASR for Pontic</li><li>Normalising transcriptions of spoken data</li><li>Synthetic dialect data with Large Language Models</li><li>Dialect identification on GRDD+</li><li>LLM perplexity as a measure of dialect distance</li><li>Dialects and web registers</li><li>Model bias towards dialects in education</li><li>OCR of dialect glossaries and texts</li></ul>
    <p class="note"><span class="el">Για διπλωματικές, πρακτική άσκηση και διδακτορικά.</span><span class="en">For MA/MSc theses, internships and PhDs.</span></p>
-   <a class="mail" href="#team"><span class="el">Μιλήστε με όποιο μέλος της ομάδας</span><span class="en">Talk to any team member</span> →</a>
+   <span class="mail">marks@athenarc.gr · s.bompolas@athenarc.gr · s.chatzikyriakidis@athenarc.gr</span>
   </div>
   <div>
    <h3><span class="el">Ερευνητικοί εταίροι</span><span class="en">Research partners</span></h3>
-   <p class="el">Αναζητούμε εταίρους για κοινοπραξίες Horizon Europe, δράσεις COST και αιτήματα υπολογιστικών πόρων EuroHPC σε διαλέκτους, γλώσσες χαμηλών πόρων, νευροσυμβολική ΕΦΓ και ανοιχτά γλωσσικά μοντέλα.</p>
-   <p class="en">We look for partners for Horizon Europe consortia, COST Actions and EuroHPC compute proposals on dialects, low-resource languages, neurosymbolic NLP and open language models.</p>
+   <p class="el">Αναζητούμε εταίρους για κοινοπραξίες Horizon Europe, δράσεις COST και αιτήματα υπολογιστικών πόρων EuroHPC σε διαλέκτους, γλώσσες χαμηλών πόρων, τεχνολογίες ομιλίας, δενδροτράπεζες και ανοιχτά γλωσσικά μοντέλα.</p>
+   <p class="en">We look for partners for Horizon Europe consortia, COST Actions and EuroHPC compute proposals on dialects, low-resource languages, speech technology, treebanks and open language models.</p>
    <span class="mail">marks@athenarc.gr · s.bompolas@athenarc.gr · s.chatzikyriakidis@athenarc.gr</span>
   </div>
  </div>
@@ -374,7 +368,7 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
 .p{display:flex;gap:14px;align-items:center;background:var(--bg);border-radius:12px;padding:14px;border:1px solid var(--line)}
 .ini{flex:none;width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 16px Commissioner,sans-serif}
 .p b{display:block;line-height:1.3}.p b a{color:inherit;text-decoration:none}.p b a:hover,.p b a:focus-visible{text-decoration:underline}
-.p span{font-size:14px;color:var(--mute);line-height:1.35;display:block}
+.p div>span{font-size:14px;color:var(--mute);line-height:1.35;display:block}
 .contact{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:28px}
 .contact div b{display:block}
 </style>
