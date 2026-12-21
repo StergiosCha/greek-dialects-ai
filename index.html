@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Διάλεκτοι και ΤΝ</title>
+<meta name="claude:search" content="Bilingual Greek and English website of a research team working on artificial intelligence for Modern Greek dialects and non-Greek Balkan language varieties. Visitors read news, browse resources, datasets, tools and publications by variety, see past workshops, and find ways to contribute speech, texts or ratings, propose theses or partner on projects. Deep blue and red institutional look with photos, a varieties grid and a filterable publication list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@500;600;700&family=Noto+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1330);--ink:light-dark(#121a33,#e8ecf7);--mute:light-dark(#4a5373,#a9b2d0);--blue:#1f3a8f;--deep:light-dark(#1f3a8f,#091031);--red:#e2362b;--soft:light-dark(#eef2fb,#131c45);--line:light-dark(#d5dcef,#26315f);--link:light-dark(#1f3a8f,#9fb6ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Commissioner,"Noto Sans",sans-serif;line-height:1.08;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:20px;line-height:1.25}
+a{color:var(--link)}img{max-width:100%;display:block}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;max-width:68ch;color:var(--mute)}
+html[lang=el] .en,html[lang=en] .el{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding-inline:max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:60px}
+.brand{font-family:Commissioner,sans-serif;font-weight:700;color:#fff;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--red)}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav a{color:#dfe6ff;text-decoration:none;padding:10px;white-space:nowrap;font-size:15px;border-radius:6px}
+nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
+.lang{display:flex;border:1px solid #ffffff55;border-radius:8px;overflow:hidden;flex:none}
+.lang button{all:unset;cursor:pointer;padding:0 12px;min-height:40px;line-height:40px;color:#fff;font-size:14px;font-weight:600}
+.lang button[aria-pressed=true]{background:#fff;color:#1f3a8f}
+.lang button:focus-visible{outline:2px solid var(--red)}
+</style>
+<header><div class="wrap">
+ <a class="brand" href="#top">Διάλεκτοι <b>·</b> ΤΝ</a>
+ <nav aria-label="Ενότητες">
+  <a href="#news"><span class="el">Νέα</span><span class="en">News</span></a>
+  <a href="#resources"><span class="el">Πόροι</span><span class="en">Resources</span></a>
+  <a href="#demos"><span class="el">Εφαρμογές</span><span class="en">Live apps</span></a>
+  <a href="#tools"><span class="el">Εργαλεία</span><span class="en">Tools</span></a>
+  <a href="#events"><span class="el">Διοργανώσεις</span><span class="en">Events</span></a>
+  <a href="#collab"><span class="el">Συνεργασίες</span><span class="en">Projects</span></a>
+  <a href="#join"><span class="el">Συμμετοχή</span><span class="en">Get involved</span></a>
+  <a href="#team"><span class="el">Ομάδα</span><span class="en">Team</span></a>
+ </nav>
+ <div class="lang" role="group" aria-label="Language"><button id="b-el" aria-pressed="true">ΕΛ</button><button id="b-en" aria-pressed="false">EN</button></div>
+</div></header>
+
+<style>
+#top{background:var(--deep);color:#fff}
+#top .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+#top h1{font-size:clamp(32px,4.6vw,52px);color:#fff}
+#top p{color:#d8e0ff;font-size:18px;max-width:58ch}
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--red);color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;font-size:15px;font-weight:600;margin-bottom:22px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.acts a{color:#fff;text-decoration:none;border:1px solid #ffffff66;padding:10px 16px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
+.acts a:hover{background:#fff;color:#1f3a8f}
+.hero-img{position:relative}
+.hero-img img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:0 24px 50px #00000055}
+.hero-img figcaption{font-size:13px;color:#b9c4ee;margin-top:8px}
+@media(max-width:820px){#top .wrap{grid-template-columns:1fr}}
+</style>
+<section id="top" class="band"><div class="wrap">
+ <div>
+  <a class="pill" href="#news"><span class="el">Νέο: ο Στέργιος Χατζηκυριακίδης στην ομάδα</span><span class="en">New: Stergios Chatzikyriakidis joins the team</span> →</a>
+  <h1><span class="el">Τεχνητή Νοημοσύνη για τις διαλέκτους της Νέας Ελληνικής και τις μη ελληνικές βαλκανικές γλωσσικές ποικιλίες</span><span class="en">Artificial Intelligence for Modern Greek dialects and non-Greek Balkan language varieties</span></h1>
+  <p class="el">Το Ε.Κ. ΑΘΗΝΑ, μέσα από το Ινστιτούτο Επεξεργασίας του Λόγου (ΙΕΛ) και την ερευνητική μονάδα ΑΡΧΙΜΗΔΗΣ, αναπτύσσει τεχνολογίες Τεχνητής Νοημοσύνης για τη στήριξη των διαλέκτων της Νέας Ελληνικής και διαφόρων μη ελληνικών βαλκανικών γλωσσικών ποικιλιών.</p>
+  <p class="en">ATHENA Research Center, through the Institute for Language and Speech Processing (ILSP) and the ARCHIMEDES Unit, develops Artificial Intelligence technologies to support the dialects of Modern Greek and non-Greek Balkan language varieties.</p>
+  <div class="acts">
+   <a href="#resources"><span class="el">Μέθοδοι, πόροι και εργαλεία</span><span class="en">Methods, resources and tools</span></a>
+   <a href="#events"><span class="el">Επιστημονικές πρωτοβουλίες</span><span class="en">Scientific initiatives</span></a>
+   <a href="#collab"><span class="el">Συνεργασίες</span><span class="en">Collaborations</span></a>
+  </div>
+ </div>
+ <figure class="hero-img" style="margin:0">
+  <img src="workshops.jpg" alt="Μέλη της ομάδας σε βιωματικό εργαστήριο του Ε.Κ. ΑΘΗΝΑ" width="1280" height="720">
+  <figcaption><span class="el">Βιωματικό εργαστήριο για φοιτητές ανθρωπιστικών επιστημών, 2025</span><span class="en">Hands-on workshop for humanities students, 2025</span></figcaption>
+ </figure>
+</div></section>
+
+<style>
+.why{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.why p{max-width:68ch}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-self:start}
+.facts div{background:var(--soft);border-radius:12px;padding:18px}
+.facts b{display:block;font:700 clamp(30px,4vw,44px)/1 Commissioner,sans-serif;color:var(--red)}
+.facts span{font-size:14px;color:var(--mute)}
+@media(max-width:820px){.why{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="wrap why">
+ <div>
+  <h2><span class="el">Προφορικές ποικιλίες, σπάνια δεδομένα</span><span class="en">Oral varieties, scarce data</span></h2>
+  <p class="el">Η Ελληνιστική Κοινή κληροδότησε σχεδόν όλες τις σημερινές ελληνικές διαλέκτους. Κάθε διάλεκτος έχει δικά της γλωσσικά χαρακτηριστικά, μακρά ιστορία και μεγάλη πολιτισμική αξία. Στα Βαλκάνια, και στην Ελλάδα, μιλιούνται επίσης μη ελληνικές γλωσσικές ποικιλίες με διακριτή ιστορία και γλωσσικά χαρακτηριστικά. Σχεδόν όλες είναι κυρίως προφορικές, και η έλλειψη δεδομένων τις κάνει δύσκολη περίπτωση για την Τεχνητή Νοημοσύνη και τη Γλωσσική Τεχνολογία. Η τεκμηρίωση και η επιβίωσή τους αφορούν όλους μας.</p>
+  <p class="en">Hellenistic Koine is the ancestor of almost all present-day Greek dialects. Each has distinctive linguistic features, a long history and great cultural value. Across the Balkans, Greece included, non-Greek varieties are also spoken, each with its own history and features. Almost all of them are primarily oral, and the scarcity of data makes them a hard case for Artificial Intelligence and Language Technology. Documenting them and ensuring their survival concerns all of us.</p>
+ </div>
+ <div class="facts">
+  <div><b>35</b><span class="el">εργασίες στο DialRes 2026</span><span class="en">papers at DialRes 2026</span></div>
+  <div><b>10</b><span class="el">ποικιλίες στο GRDD+</span><span class="en">varieties in GRDD+</span></div>
+  <div><b>4</b><span class="el">πανεπιστήμια, εργαστήρια 2025</span><span class="en">universities, 2025 workshops</span></div>
+ </div>
+</div></section>
+
+<style>
+#news{background:var(--soft)}
+.news{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.date{font:600 15px Commissioner,sans-serif;color:var(--red)}
+.monogram{aspect-ratio:1;border-radius:16px;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 clamp(56px,9vw,96px)/1 Commissioner,sans-serif;position:relative;overflow:hidden}
+.monogram::after{content:"";position:absolute;inset:auto -20% -40% auto;width:90%;aspect-ratio:1;border-radius:50%;background:var(--red);opacity:.9}
+.monogram span{position:relative;z-index:1}
+.news article p{max-width:68ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px}
+@media(max-width:700px){.news{grid-template-columns:1fr}.monogram{max-width:180px}}
+</style>
+<section id="news" class="band"><div class="wrap">
+ <h2><span class="el">Νέα</span><span class="en">News</span></h2>
+ <div class="news">
+  <div class="monogram" aria-hidden="true"><span>ΣΧ</span></div>
+  <article>
+   <div class="date"><span class="el">16 Δεκεμβρίου 2026</span><span class="en">16 December 2026</span></div>
+   <h3><span class="el">Ο Στέργιος Χατζηκυριακίδης αναλαμβάνει Διευθυντής Ερευνών στο ΙΕΛ</span><span class="en">Stergios Chatzikyriakidis joins ILSP as Research Director</span></h3>
+   <p class="el">Ο Στέργιος Χατζηκυριακίδης ανέλαβε καθήκοντα Διευθυντή Ερευνών (Ερευνητής Α΄) στο ΙΕΛ/Ε.Κ. ΑΘΗΝΑ, με γνωστικό αντικείμενο «Νευροσυμβολική Επεξεργασία Φυσικής Γλώσσας και Μεγάλα Γλωσσικά Μοντέλα». Έρχεται από το Πανεπιστήμιο Κρήτης, όπου ήταν Καθηγητής Υπολογιστικής Γλωσσολογίας και ίδρυσε το εργαστήριο CLLT. Στην ομάδα φέρνει τα σώματα κειμένων GRDD και GRDD+ για τις ελληνικές διαλέκτους και το έργο CoDAG (Computational Dialectal Atlas of Greek), που υποστηρίζεται από το πρόγραμμα LINGUA της Microsoft.</p>
+   <p class="en">Stergios Chatzikyriakidis has taken up his post as Research Director (Researcher A') at ILSP/ATHENA RC, in Neurosymbolic Natural Language Processing and Large Language Models. He joins from the University of Crete, where he was Professor of Computational Linguistics and founded the CLLT lab. He brings to the team the GRDD and GRDD+ corpora of Greek dialects and the CoDAG project (Computational Dialectal Atlas of Greek), supported by Microsoft's LINGUA programme.</p>
+   <div class="chips">
+    <span class="el">Νευροσυμβολική ΕΦΓ</span><span class="en">Neurosymbolic NLP</span>
+    <span class="el">Διάλεκτοι και γλώσσες χαμηλών πόρων</span><span class="en">Dialects and low-resource languages</span>
+    <span class="el">Τυπική γλωσσολογία και ΕΦΓ</span><span class="en">Formal linguistics and NLP</span>
+   </div>
+   <p style="margin-top:16px"><a href="https://stergioschatzikyriakidis.org">stergioschatzikyriakidis.org</a> · s.chatzikyriakidis@athenarc.gr</p>
+  </article>
+ </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:28px 0 8px;padding:0;list-style:none;counter-reset:s}
+.steps li{border-top:3px solid var(--blue);padding-top:12px}
+.steps li::before{counter-increment:s;content:counter(s);font:700 28px/1 Commissioner,sans-serif;color:var(--red);display:block;margin-bottom:6px}
+.vars{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px;margin-top:22px}
+.var{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--bg)}
+.var h3{margin-bottom:8px}
+.var ul{margin:0;padding-left:18px}.var li{margin:4px 0;font-size:15px}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;border-radius:999px;padding:2px 9px;margin-left:4px;vertical-align:1px}
+.tag.ok{background:#1f3a8f1a;color:var(--link)}.tag.wip{background:#e2362b1f;color:var(--red)}
+.fil{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.fil button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:0 14px;min-height:40px;cursor:pointer}
+.fil button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.fil button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+#pubs{list-style:none;padding:0;margin:0}
+#pubs li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+#pubs .y{font:700 18px Commissioner,sans-serif;color:var(--red)}
+#pubs .t{font-weight:600}
+#pubs .a,#pubs .v{font-size:15px;color:var(--mute)}
+</style>
+<section id="resources" class="band"><div class="wrap">
+ <h2><span class="el">Μέθοδοι, πόροι και εργαλεία</span><span class="en">Methods, resources and tools</span></h2>
+ <p class="lead"><span class="el">Για κάθε γλωσσική ποικιλία η ομάδα δουλεύει σε μια αλυσίδα που ξεκινά από το πεδίο και φτάνει στα Μεγάλα Γλωσσικά Μοντέλα.</span><span class="en">For each variety the team works along a chain that starts in the field and ends with Large Language Models.</span></p>
+ <ol class="steps">
+  <li><span class="el">Συλλογή αυθεντικού προφορικού λόγου, κυρίως με έρευνα πεδίου.</span><span class="en">Collecting authentic spoken language, mainly through fieldwork.</span></li>
+  <li><span class="el">Μοντέλα μετατροπής ομιλίας σε κείμενο (ASR) και κειμένου σε ομιλία (TTS).</span><span class="en">Automatic speech recognition (ASR) and text-to-speech (TTS) models.</span></li>
+  <li><span class="el">Κανονικοποίηση μεταγραφών και ψηφιοποιημένων κειμένων, με σεβασμό στην ιστορία κάθε ποικιλίας.</span><span class="en">Normalising transcriptions and digitised texts, respecting the history of each variety.</span></li>
+  <li><span class="el">Δενδροτράπεζες με λεπτομερή μορφοσυντακτική και μορφοφωνολογική επισημείωση, κατά Universal Dependencies.</span><span class="en">Treebanks with detailed morphosyntactic and morphophonological annotation, following Universal Dependencies.</span></li>
+  <li><span class="el">Νευρωνικά μοντέλα μορφοσυντακτικής ανάλυσης.</span><span class="en">Neural models for morphosyntactic analysis.</span></li>
+  <li><span class="el">Έρευνα με Μεγάλα Γλωσσικά Μοντέλα, κυρίως για παραγωγή συνθετικών δεδομένων.</span><span class="en">Research with Large Language Models, mainly for synthetic data generation.</span></li>
+ </ol>
+ <p><span class="el">Οι δενδροτράπεζες και οι μορφοσυντακτικές τους προδιαγραφές βρίσκονται στο αποθετήριο των <a href="https://universaldependencies.org/">Universal Dependencies</a>. Για τη δενδροτράπεζα GUD της Κοινής Νεοελληνικής διατίθενται επίσης λίστες παγιωμένων λειτουργικών εκφράσεων και scripts για τον εντοπισμό πολυλεκτικών εκφράσεων με νευρωνικά μοντέλα.</span><span class="en">The treebanks and their morphosyntactic specifications are in the <a href="https://universaldependencies.org/">Universal Dependencies</a> repository. For GUD, the treebank of Standard Modern Greek, we also provide lists of fixed functional expressions and scripts for identifying multiword expressions with neural models.</span></p>
+
+ <h3 style="margin-top:36px"><span class="el">Ανά γλωσσική ποικιλία</span><span class="en">By language variety</span></h3>
+ <div id="vars" class="vars"></div>
+
+ <h3 style="margin-top:44px"><span class="el">Δημοσιεύσεις</span><span class="en">Publications</span></h3>
+ <div id="fil" class="fil" role="group" aria-label="Filter"></div>
+ <ol id="pubs"></ol>
+</div></section>
+
+<style>
+#demos{background:var(--deep);color:#fff}
+#demos a{color:#fff}
+.sv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px);align-items:center}
+.sv p{color:#d8e0ff;max-width:60ch}
+.svn{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,36px);margin:18px 0}
+.svn b{display:block;font:700 clamp(34px,5vw,52px)/1 Commissioner,sans-serif;color:#fff}
+.svn span{font-size:14px;color:#b9c4ee}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;font:600 15px "Noto Sans",sans-serif;text-decoration:none;cursor:pointer;border:1px solid #ffffff66;background:transparent;color:#fff}
+.btn.pri{background:var(--red);border-color:var(--red)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.screen{background:#0b1434;border:1px solid #ffffff30;border-radius:14px;overflow:hidden;aspect-ratio:16/10;display:grid;place-items:center;position:relative}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
+.mock{width:88%;font:14px/1.5 "Noto Sans",sans-serif;color:#d8e0ff}
+.mock .bar{display:flex;gap:8px;margin-bottom:12px}
+.mock .q{flex:1;background:#ffffff14;border:1px solid #ffffff30;border-radius:8px;padding:10px 12px;color:#fff}
+.mock .go2{background:var(--red);border-radius:8px;padding:10px 14px;color:#fff;font-weight:600}
+.mock .row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;padding:6px 0;border-bottom:1px solid #ffffff1a}
+.mock .row b{color:#ffb3ad;font-weight:600}
+.mock .row span:first-child{text-align:right;opacity:.8}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:40px}
+.app{background:#ffffff10;border:1px solid #ffffff30;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.app p{margin:0;color:#d8e0ff;font-size:15.5px}
+.app .btns{margin-top:auto;padding-top:12px}
+.small{font-size:13.5px;color:#b9c4ee}
+@media(max-width:860px){.sv{grid-template-columns:1fr}}
+</style>
+<section id="demos" class="band"><div class="wrap">
+ <h2><span class="el">Ζωντανές εφαρμογές</span><span class="en">Live apps</span></h2>
+ <div class="sv">
+  <div>
+   <h3 style="font-size:clamp(26px,3.4vw,36px)">Svarna</h3>
+   <p class="el">Ανοιχτό εργαλείο σωμάτων κειμένων για τη Νέα Ελληνική, στον browser, χωρίς σύνδεση ή εγκατάσταση. Συμφραστικοί πίνακες, συχνότητες, συνάψεις, λεξικό δεικτών λόγου και σύγκριση κειμενικών ειδών, σε θεσμικά, λογοτεχνικά, διαλεκτικά, ιστορικά κείμενα και κείμενα μέσων κοινωνικής δικτύωσης.</p>
+   <p class="en">An open corpus workbench for Modern Greek, in the browser, with no login or installation. Concordances, frequencies, collocations, a dictionary of discourse markers and register comparison over institutional, literary, dialectal, social media and historical texts.</p>
+   <div class="svn">
+    <div><b>507M+</b><span class="el">λέξεις</span><span class="en">words</span></div>
+    <div><b>29M</b><span class="el">προτάσεις</span><span class="en">sentences</span></div>
+    <div><b>93</b><span class="el">δείκτες λόγου</span><span class="en">discourse markers</span></div>
+   </div>
+   <div class="btns">
+    <button class="btn pri" data-embed="sv"><span class="el">Δοκιμάστε το εδώ</span><span class="en">Try it here</span></button>
+    <a class="btn" href="https://greek-corpus-workbench.wonderfulhill-e1c9f1a0.westeurope.azurecontainerapps.io"><span class="el">Πλήρης εφαρμογή</span><span class="en">Full app</span> ↗</a>
+    <a class="btn" href="https://arxiv.org/abs/2607.00970"><span class="el">Άρθρο</span><span class="en">Paper</span></a>
+    <a class="btn" href="https://github.com/StergiosCha/SVARNA_CORPUS_APP">GitHub</a>
+   </div>
+  </div>
+  <div class="screen" id="sv" data-src="https://greek-corpus-workbench.wonderfulhill-e1c9f1a0.westeurope.azurecontainerapps.io">
+   <div class="mock" aria-hidden="true">
+    <div class="bar"><span class="q">τζαι</span><span class="go2">KWIC</span></div>
+    <div class="row"><span>…να τον καλοπιάσεις</span><b>τζαι</b><span>ύστερα έπεψες τον…</span></div>
+    <div class="row"><span>…οι τόποι ήρωες</span><b>τζαι</b><span>νέους τζαι παλιούς…</span></div>
+    <div class="row"><span>…στην περιοχήν γρόνια</span><b>τζαι</b><span>ζαμάνια πριν που…</span></div>
+    <div class="row"><span>…του ο Διενής,</span><b>τζαι</b><span>πιάννει έναν διτζιίμιν…</span></div>
+   </div>
+  </div>
+ </div>
+ <p class="small"><span class="el">Δεξιά: ενδεικτικός συμφραστικός πίνακας για το «τζαι», με γραμμές από την Κυπριακή του GRDD+. Με το «Δοκιμάστε το εδώ» η εφαρμογή φορτώνει μέσα στη σελίδα.</span><span class="en">Right: an illustrative concordance of «τζαι», with lines from the Cypriot part of GRDD+. "Try it here" loads the app inside the page.</span></p>
+
+ <style>
+ .did{margin-top:44px;background:#ffffff0d;border:1px solid #ffffff30;border-radius:14px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
+ .did textarea{width:100%;min-height:130px;font:17px/1.5 "Noto Sans",sans-serif;padding:12px 14px;border-radius:10px;border:1px solid #ffffff55;background:#08102c;color:#fff;resize:vertical}
+ .did textarea:focus-visible{outline:2px solid var(--red)}
+ .ex{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+ .ex button{font:14px "Noto Sans",sans-serif;min-height:40px;padding:0 12px;border-radius:999px;border:1px solid #ffffff55;background:transparent;color:#fff;cursor:pointer}
+ .ex button:focus-visible{outline:2px solid #fff}
+ #didres{list-style:none;margin:0;padding:0}
+ #didres li{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3em;gap:10px;align-items:center;padding:5px 0;font-size:15px}
+ #didres .tr{display:block;height:12px;background:#ffffff1a;border-radius:6px;overflow:hidden}
+ #didres .fi{display:block;height:100%;background:#9fb6ff;border-radius:6px;transition:width .3s}
+ #didres li.top{font-weight:600}#didres li.top .fi{background:var(--red)}
+ #didres .pc{text-align:right;color:#b9c4ee;font-variant-numeric:tabular-nums}
+ .verdict{font:700 clamp(22px,3vw,30px)/1.2 Commissioner,sans-serif;margin:0 0 12px;min-height:1.2em}
+ @media(max-width:860px){.did{grid-template-columns:1fr}}
+ </style>
+ <div class="did" id="did">
+  <div>
+   <h3><span class="el">Ποια διάλεκτος είναι;</span><span class="en">Which dialect is it?</span></h3>
+   <p class="small" style="margin-top:0"><span class="el">Γράψτε ή επικολλήστε μια φράση. Το μοντέλο τρέχει εξ ολοκλήρου στον browser σας και δεν στέλνει το κείμενο πουθενά.</span><span class="en">Type or paste a sentence. The model runs entirely in your browser and sends your text nowhere.</span></p>
+   <label for="didtxt" class="small"><span class="el">Κείμενο</span><span class="en">Text</span></label>
+   <textarea id="didtxt" spellcheck="false"></textarea>
+   <div class="ex" id="didex"></div>
+  </div>
+  <div aria-live="polite">
+   <p class="verdict" id="didv"></p>
+   <ol id="didres"></ol>
+   <p class="small" id="didnote"></p>
+  </div>
+ </div>
+ <p class="small"><span class="el">Μοντέλο χαρακτήρων (n-grams 1 έως 4, Naive Bayes) εκπαιδευμένο στο GRDD+ και, για την Κοινή Νεοελληνική, στις δενδροτράπεζες UD GDT και GUD. Σε 7.011 προτάσεις που δεν είδε στην εκπαίδευση βρίσκει τη σωστή ποικιλία στο 88% των περιπτώσεων, από 73% για τα Μανιάτικα έως 99,9% για τα Γκρίκο. Οι προτάσεις ελέγχου προέρχονται από τις ίδιες πηγές με τα δεδομένα εκπαίδευσης, οπότε σε εντελώς νέα κείμενα η ακρίβεια θα είναι μάλλον χαμηλότερη. Οι μπάρες δείχνουν σχετική ομοιότητα με την πιο πιθανή ποικιλία.</span><span class="en">A character model (1 to 4-grams, Naive Bayes) trained on GRDD+ and, for Standard Modern Greek, on the UD GDT and GUD treebanks. On 7,011 sentences it did not see in training it picks the right variety 88% of the time, from 73% for Maniot to 99.9% for Griko. The test sentences come from the same sources as the training data, so on entirely new texts accuracy is likely lower. Bars show similarity relative to the most likely variety.</span></p>
+
+ <div class="apps">
+  <div class="app"><h3>Dialect Generator</h3><p class="el">Παραγωγή κειμένου σε Ποντιακή, Κρητική, Βόρεια και Κυπριακή με προσαρμογείς LoRA εκπαιδευμένους στο GRDD+.</p><p class="en">Text generation in Pontic, Cretan, Northern and Cypriot Greek with LoRA adapters trained on GRDD+.</p><p class="small"><span class="el">Η πρώτη φόρτωση μπορεί να πάρει περίπου ένα λεπτό.</span><span class="en">The first load can take about a minute.</span></p><div class="btns"><a class="btn pri" href="https://dialect-gen-cpu.blackplant-0f676054.westeurope.azurecontainerapps.io"><span class="el">Άνοιγμα</span><span class="en">Open</span> ↗</a><a class="btn" href="https://github.com/StergiosCha/krikri_dialectal">GitHub</a></div></div>
+  <div class="app"><h3><span class="el">Γλωσσική απόσταση</span><span class="en">Linguistic distance</span></h3><p class="el">Μέτρηση της απόστασης ανάμεσα σε γλώσσες και ιστορικά στάδια σε πολλές διαστάσεις, από την Αρχαία ως τη Νέα Ελληνική.</p><p class="en">Measures distance between languages and historical stages along several dimensions, from Ancient to Modern Greek and beyond.</p><div class="btns"><a class="btn pri" href="https://greek-app-heaven-linguistic.livelyhill-85880e66.westeurope.azurecontainerapps.io"><span class="el">Άνοιγμα</span><span class="en">Open</span> ↗</a><a class="btn" href="https://github.com/StergiosCha/linguistic_distance">GitHub</a></div></div>
+  <div class="app"><h3>Greek NLP Swiss Knife</h3><p class="el">Πύλη με δέκα ερευνητικές εφαρμογές για την ελληνική γλωσσολογία, τις κλασικές σπουδές και τις ψηφιακές ανθρωπιστικές επιστήμες, μεταξύ τους το TermGuard και το MEDEA-NEUMOUSA.</p><p class="en">A portal of ten research apps for Greek linguistics, classical studies and digital humanities, including TermGuard and MEDEA-NEUMOUSA.</p><div class="btns"><a class="btn pri" href="https://greek-app-heaven-portal.livelyhill-85880e66.westeurope.azurecontainerapps.io"><span class="el">Άνοιγμα</span><span class="en">Open</span> ↗</a></div></div>
+ </div>
+</div></section>
+
+<style>
+#tools{background:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:20px}
+.card{background:var(--bg);border-radius:12px;padding:20px;border:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.card p{margin:0;font-size:15.5px;color:var(--mute)}
+.card a.go{margin-top:auto;padding-top:10px;font-weight:600}
+</style>
+<section id="tools" class="band"><div class="wrap">
+ <h2><span class="el">Εργαλεία, δεδομένα και επιδείξεις</span><span class="en">Tools, data and demos</span></h2>
+ <div class="cards">
+  <div class="card"><h3>GRDD+</h3><p class="el">Σώμα κειμένων 6,37 εκατ. λέξεων σε 10 ποικιλίες: Κρητική, Κυπριακή, Ποντιακή, Βόρεια, Ελληνοκορσικανική, Γκρίκο, Μανιάτικη, Επτανησιακή, Τσακωνική και Καθαρεύουσα.</p><p class="en">A 6.37-million-word corpus in 10 varieties: Cretan, Cypriot, Pontic, Northern, Greco-Corsican, Griko, Maniot, Heptanesian, Tsakonian and Katharevousa.</p><a class="go" href="https://github.com/StergiosCha/GRDD_plus">GitHub</a></div>
+  <div class="card"><h3>GRDD</h3><p class="el">Το πρώτο μεγάλο σύνολο κειμένων για Κυπριακή, Κρητική, Ποντιακή και Βόρεια ιδιώματα, με πειράματα αναγνώρισης διαλέκτου.</p><p class="en">The first large text dataset for Cypriot, Cretan, Pontic and Northern Greek, with dialect identification experiments.</p><a class="go" href="https://github.com/StergiosCha/Greek_dialect_corpus">GitHub</a></div>
+  <div class="card"><h3><span class="el">Perplexity και διαλεκτική απόσταση</span><span class="en">Perplexity and dialect distance</span></h3><p class="el">Κώδικας και δεδομένα για τη μέτρηση της απόστασης οκτώ διαλέκτων από την Κοινή Νεοελληνική με το perplexity επτά γλωσσικών μοντέλων.</p><p class="en">Code and data for measuring how far eight dialects lie from Standard Modern Greek, using the perplexity of seven language models.</p><a class="go" href="https://github.com/TurkuNLP/Greek_dialects_perplexity">GitHub</a></div>
+  <div class="card"><h3>Dialect Generator</h3><p class="el">Μοντέλα LoRA που παράγουν κείμενο σε τέσσερις ελληνικές διαλέκτους, εκπαιδευμένα στο GRDD+.</p><p class="en">LoRA models that generate text in four Greek dialects, trained on GRDD+.</p><a class="go" href="https://github.com/StergiosCha/krikri_dialectal">GitHub</a></div>
+  <div class="card"><h3>Διαλεκτόφωνο</h3><p class="el">Πιλοτικές ασκήσεις κατανόησης, γραφής και ύφους για Κυπριακή, Κρητική, Ποντιακή και το ιδίωμα της Κοζάνης, από αυθεντικά αποσπάσματα. Επόμενο βήμα: αξιολόγηση με ομιλητές και εκπαιδευτικούς.</p><p class="en">Pilot comprehension, writing and style exercises for Cypriot, Cretan, Pontic and the Kozani dialect, built from authentic excerpts. Next step: evaluation with speakers and teachers.</p><span class="tag wip" style="margin:auto 0 0;align-self:start"><span class="el">πιλοτικό</span><span class="en">pilot</span></span></div>
+  <div class="card"><h3><span class="el">Σώμα ομιλίας Ποντιακής</span><span class="en">Pontic speech corpus</span></h3><p class="el">Προφορικά δεδομένα της Ποντιακής με μεταγραφές και αξιολόγηση ASR βάσης.</p><p class="en">Spoken Pontic data with transcriptions and a baseline ASR evaluation.</p><a class="go" href="https://huggingface.co/datasets/ilsp/pontic-speech-corpus">Hugging Face</a></div>
+  <div class="card"><h3><span class="el">Ανοιχτά μοντέλα διαλέκτων</span><span class="en">Open dialect models</span></h3><p class="el">Μοντέλα ανοιχτών βαρών, προσαρμοσμένα σε κάθε ποικιλία του GRDD+, ετοιμάζονται για δημοσίευση στο Hugging Face.</p><p class="en">Open-weight models adapted to each GRDD+ variety are being prepared for release on Hugging Face.</p><span class="tag wip" style="margin:auto 0 0;align-self:start"><span class="el">σύντομα</span><span class="en">coming</span></span></div>
+ </div>
+</div></section>
+
+<style>
+.dial{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.dial img.ph{border-radius:14px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.big{display:flex;gap:clamp(16px,4vw,40px);flex-wrap:wrap;margin:18px 0}
+.big b{display:block;font:700 clamp(40px,6vw,60px)/1 Commissioner,sans-serif;color:var(--blue)}
+:root[data-theme=dark] .big b{color:#9fb6ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .big b{color:#9fb6ff}}
+.big span{font-size:14px;color:var(--mute)}
+.map{margin:34px 0 0;background:#fff;border-radius:14px;padding:8px;border:1px solid var(--line)}
+.map figcaption{color:#4a5373;font-size:13px;padding:4px 8px}
+.when{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.when li{background:var(--soft);border-radius:10px;padding:14px}
+.when b{display:block;color:var(--red);font-family:Commissioner,sans-serif}
+@media(max-width:820px){.dial{grid-template-columns:1fr}.dial img.ph{aspect-ratio:4/3}}
+</style>
+<section id="events" class="band"><div class="wrap">
+ <h2><span class="el">Διοργανώσεις</span><span class="en">Events</span></h2>
+ <div class="dial">
+  <img class="ph" src="dialres.jpg" alt="Συμμετέχοντες του DialRes 2026" loading="lazy" width="1050" height="1400">
+  <div>
+   <h3>DialRes @ LREC 2026: Dialects in NLP, A Resource Perspective</h3>
+   <p class="date"><span class="el">16 Μαΐου 2026, Πάλμα ντε Μαγιόρκα</span><span class="en">16 May 2026, Palma de Mallorca</span></p>
+   <p class="el">Το Ε.Κ. ΑΘΗΝΑ και το George Mason University διοργάνωσαν για πρώτη φορά το εργαστήριο DialRes στο συνέδριο LREC 2026, με έμφαση στη δημιουργία και την αξιολόγηση διαλεκτικών γλωσσικών πόρων. Το DialRes υποστηρίχθηκε από τη δράση <a href="https://unidive.lisn.upsaclay.fr/">UniDive COST Action CA21167</a> και τη μονάδα ΑΡΧΙΜΗΔΗΣ. Προσκεκλημένη ομιλήτρια ήταν η Καθ. Barbara Plank (LMU Munich, Visiting Professor στο ITU Copenhagen).</p>
+   <p class="en">ATHENA RC and George Mason University organised the first edition of DialRes, co-located with LREC 2026, with a focus on creating and evaluating dialectal resources. DialRes was endorsed by <a href="https://unidive.lisn.upsaclay.fr/">UniDive COST Action CA21167</a> and ARCHIMEDES/ATHENA RC. Prof. Barbara Plank (LMU Munich, Visiting Professor at ITU Copenhagen) gave the invited talk.</p>
+   <div class="big">
+    <div><b>43</b><span class="el">υποβολές</span><span class="en">submissions</span></div>
+    <div><b>35</b><span class="el">δεκτές εργασίες</span><span class="en">accepted papers</span></div>
+    <div><b>70</b><span class="el">συμμετέχοντες</span><span class="en">participants</span></div>
+   </div>
+   <p class="el">Οι εργασίες κάλυψαν ζωντανές και ιστορικές ποικιλίες από σχεδόν όλες τις ηπείρους, από τη συλλογή προφορικών και γραπτών πόρων (σώματα κειμένων, δενδροτράπεζες UD, σύνολα αξιολόγησης, βάσεις δεδομένων) έως τη διαλεκτομετρία και την ταξινόμηση διαλέκτων, συχνά με ASR, νευρωνική συντακτική ανάλυση και Μεγάλα Γλωσσικά Μοντέλα.</p>
+   <p class="en">Papers covered living and historical varieties from nearly every continent, from collecting oral and written resources (corpora, UD treebanks, benchmarks, databases) to dialectometry and dialect classification, often with ASR, neural parsing and Large Language Models.</p>
+   <p><a href="https://dialres.github.io/dialres/index.html"><span class="el">Ιστότοπος DialRes</span><span class="en">DialRes website</span></a> · <a href="http://lrec.elra.info/conference/2026/workshop/dialres"><span class="el">Πρακτικά</span><span class="en">Proceedings</span></a></p>
+  </div>
+ </div>
+ <figure class="map"><img src="map.png" alt="Χάρτης των γλωσσικών ποικιλιών των εργασιών του DialRes 2026" loading="lazy" width="1400" height="875"><figcaption><span class="el">Οι γλωσσικές ποικιλίες των εργασιών του DialRes 2026</span><span class="en">Language varieties covered by DialRes 2026 papers</span></figcaption></figure>
+
+ <h3 style="margin-top:44px"><span class="el">Βιωματικά εργαστήρια για φοιτητές ανθρωπιστικών επιστημών</span><span class="en">Hands-on workshops for humanities students</span></h3>
+ <ul class="when">
+  <li><b><span class="el">6 Μαΐου 2025</span><span class="en">6 May 2025</span></b><span class="el">Δημοκρίτειο Πανεπιστήμιο Θράκης</span><span class="en">Democritus University of Thrace</span></li>
+  <li><b><span class="el">19 Μαΐου 2025</span><span class="en">19 May 2025</span></b><span class="el">Πανεπιστήμιο Αιγαίου, Ρόδος</span><span class="en">University of the Aegean, Rhodes</span></li>
+  <li><b><span class="el">22 Μαΐου 2025</span><span class="en">22 May 2025</span></b><span class="el">ΕΚΠΑ, Αθήνα</span><span class="en">National and Kapodistrian University of Athens</span></li>
+  <li><b><span class="el">14 Ιουνίου 2025</span><span class="en">14 June 2025</span></b><span class="el">ΑΠΘ, Θεσσαλονίκη</span><span class="en">Aristotle University of Thessaloniki</span></li>
+ </ul>
+ <p class="el">Οι συμμετέχοντες γνώρισαν εφαρμογές της Τεχνητής Νοημοσύνης στη μεταγραφή ομιλίας και την ανάλυση κειμένου με νευρωνικά δίκτυα και Μεγάλα Γλωσσικά Μοντέλα, πειραματίστηκαν με σύγχρονα εργαλεία και εξοικειώθηκαν με τις βασικές αρχές των γλωσσικών μοντέλων. Τα εργαστήρια υποστηρίχθηκαν από τη μονάδα ΑΡΧΙΜΗΔΗΣ και υλοποιήθηκαν από τους Στέλλα Μαρκαντωνάτου, Βίβιαν Στάμου, Σταύρο Μπόμπολα, Αντώνη Δημάκη, Χριστίνα Χριστοδούλου και Αλεξάνδρα Ρουσοπούλου. <a href="https://www.del.auth.gr/files/thessaloniki.%CE%91%CE%99.pdf">Υλικό των εργαστηρίων</a></p>
+ <p class="en">Participants explored AI applications in speech transcription and text analysis with neural networks and Large Language Models, tried current language processing tools and learned the basic principles behind language models. The workshops were supported by ARCHIMEDES/ATHENA RC and delivered by Stella Markantonatou, Vivian Stamou, Stavros Bompolas, Antonis Dimakis, Christina Christodoulou and Alexandra Roussopoulou. <a href="https://www.del.auth.gr/files/thessaloniki.%CE%91%CE%99.pdf">Workshop materials</a></p>
+
+ <h3 style="margin-top:36px"><span class="el">Στα μέσα ενημέρωσης</span><span class="en">In the media</span></h3>
+ <p><a href="https://www.kathimerini.gr/culture/564064645/diasozontas-tin-ntopiolalia-me-ai/">«Διασώζοντας την ντοπιολαλιά με ΑΙ»</a> <span class="el">Η Καθημερινή, 8 Φεβρουαρίου 2026</span><span class="en">(Saving dialectal speech with AI), Kathimerini, 8 February 2026</span></p>
+</div></section>
+
+<style>
+#collab{background:var(--deep);color:#fff}
+#collab a{color:#fff}
+#collab .cards .card{background:#ffffff10;border-color:#ffffff30;color:#fff}
+#collab .card p{color:#d8e0ff}
+#collab .k{font-size:13px;color:#ffb3ad;font-weight:600}
+</style>
+<section id="collab" class="band"><div class="wrap">
+ <h2><span class="el">Συνεργασίες και έργα</span><span class="en">Collaborations and projects</span></h2>
+ <div class="cards">
+  <div class="card"><span class="k">LINGUA / Microsoft</span><h3><span class="el">ΛΑΛΙΕΣ (2026–2027)</span><span class="en">LALIES (2026–2027)</span></h3><p class="el">Το έργο του ΙΕΛ υποστηρίζεται από το <a href="https://www.microsoft.com/en-us/research/academic-program/lingua-expanding-europes-voices-in-ai/">LINGUA: Expanding Europe's Voices in AI</a> με υπολογιστικούς πόρους Azure, για πόρους και εργαλεία από προφορικό και γραπτό υλικό των διαλέκτων της Απεράθου, της Κύπρου και της Κεφαλονιάς.</p><p class="en">This ILSP project is supported by <a href="https://www.microsoft.com/en-us/research/academic-program/lingua-expanding-europes-voices-in-ai/">LINGUA: Expanding Europe's Voices in AI</a> with Azure compute, to build resources and tools from spoken and written material of the dialects of Apeiranthos, Cyprus and Kefalonia.</p><p style="font-size:14px">Markantonatou, Bompolas, Paraskevopoulos, Tsoukala, Katsouros, Anastasopoulos. <i>LALIES: Resources for the Endangered Dialects of Greece.</i> Lingua Community Gathering, Strasbourg, 15–16 June 2026.</p></div>
+  <div class="card"><span class="k">LINGUA / Microsoft</span><h3>CoDAG</h3><p class="el">Computational Dialectal Atlas of Greek: ψηφιοποίηση με OCR διαλεκτικών βιβλίων και γλωσσαρίων, μοντέλα προσαρμοσμένα σε κάθε διάλεκτο και το Διαλεκτόφωνο.</p><p class="en">Computational Dialectal Atlas of Greek: OCR digitisation of dialect books and glossaries, models adapted to each dialect, and Dialektofono.</p></div>
+  <div class="card"><span class="k">Mozilla Data Collective</span><h3>Common Voice Spontaneous Speech 4.0 (2025)</h3><p class="el">Σε συνεργασία με τη Mozilla, η μονάδα ΑΡΧΙΜΗΔΗΣ και το ΙΕΛ συνέλεξαν προφορικά δεδομένα για:</p><p class="en">With Mozilla, ARCHIMEDES and ILSP collected spoken data for:</p><p><a href="https://mozilladatacollective.com/datasets/cmqi2ixuj006gmf075elve53t"><span class="el">Κυπριακή</span><span class="en">Cypriot Greek</span></a> · <a href="https://mozilladatacollective.com/datasets/cmqi2ikzm006cmf07yam3i21d"><span class="el">Αλβανική Γκεγκ</span><span class="en">Albanian Gheg</span></a> · <a href="https://mozilladatacollective.com/datasets/cmqi2adru004ymf07gpvavy84"><span class="el">Αρβανίτικα</span><span class="en">Arvanitika</span></a></p></div>
+ </div>
+</div></section>
+
+<style>
+.join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,28px);margin-top:20px}
+.join>div{border-radius:14px;padding:clamp(20px,3vw,30px);background:var(--soft)}
+.join>div:first-child{background:var(--red);color:#fff}
+.join>div:first-child a{color:#fff}
+.join ul{padding-left:18px;margin:8px 0}
+.join li{margin:5px 0}
+.mail{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-weight:600}
+.note{font-size:14px;color:var(--mute)}
+.join>div:first-child .note{color:#ffe1de}
+@media(max-width:760px){.join{grid-template-columns:1fr}}
+</style>
+<section id="join" class="band"><div class="wrap">
+ <h2><span class="el">Συμμετέχετε</span><span class="en">Get involved</span></h2>
+ <p class="lead"><span class="el">Οι διάλεκτοι ζουν στους ομιλητές τους. Χωρίς ομιλητές, κοινότητες και βιβλιοθήκες δεν υπάρχουν δεδομένα.</span><span class="en">Dialects live in their speakers. Without speakers, communities and libraries there is no data.</span></p>
+ <div class="join">
+  <div>
+   <h3><span class="el">Μιλάτε διάλεκτο;</span><span class="en">Do you speak a dialect?</span></h3>
+   <ul class="el"><li>Ηχογραφήστε ή γράψτε κείμενα στη δική σας ποικιλία.</li><li>Μεταφέρετε διαλεκτικά αποσπάσματα στην Κοινή Νεοελληνική. Ζητούνται ιδιαίτερα ομιλητές της Ποντιακής και των βόρειων ιδιωμάτων.</li><li>Αξιολογήστε κείμενα που παράγουν γλωσσικά μοντέλα.</li></ul>
+   <ul class="en"><li>Record or write texts in your own variety.</li><li>Render dialect passages into Standard Modern Greek. Speakers of Pontic and Northern varieties are especially needed.</li><li>Rate texts produced by language models.</li></ul>
+   <a class="mail" href="https://stergioscha.github.io/Dialect_Trans/"><span class="el">Ξεκινήστε τη μετάφραση αποσπασμάτων</span><span class="en">Start rendering passages</span> →</a>
+   <p class="note"><span class="el">Η συμμετοχή γίνεται με ενημερωμένη συναίνεση. Τα στοιχεία των ομιλητών ψευδωνυμοποιούνται και κάθε υλικό αφαιρείται κατόπιν αιτήματος στο s.chatzikyriakidis@athenarc.gr.</span><span class="en">Participation is by informed consent. Speaker details are pseudonymised and any material is removed on request to s.chatzikyriakidis@athenarc.gr.</span></p>
+  </div>
+  <div>
+   <h3><span class="el">Σύλλογοι, βιβλιοθήκες, δήμοι</span><span class="en">Associations, libraries, municipalities</span></h3>
+   <p class="el">Πολιτιστικοί και τοπικοί σύλλογοι, βιβλιοθήκες και δήμοι διαθέτουν βιβλία, γλωσσάρια, λαογραφικές συλλογές και ηχογραφήσεις. Μπορούμε να τα ψηφιοποιήσουμε με OCR, να τα κάνουμε αναζητήσιμα και να τα αξιοποιήσουμε, με τους όρους που θα συμφωνήσουμε μαζί σας.</p>
+   <p class="en">Cultural and local associations, libraries and municipalities hold books, glossaries, folklore collections and recordings. We can digitise them with OCR, make them searchable and use them for research, on terms agreed with you.</p>
+   <span class="mail">marks@athenarc.gr · s.chatzikyriakidis@athenarc.gr</span>
+  </div>
+  <div>
+   <h3><span class="el">Φοιτητές: ανοιχτά θέματα</span><span class="en">Students: open topics</span></h3>
+   <ul class="el"><li>Αναγνώριση διαλέκτου στο GRDD+</li><li>Perplexity γλωσσικών μοντέλων ως μέτρο διαλεκτικής απόστασης</li><li>Διάλεκτοι και κειμενικά είδη του διαδικτύου</li><li>Προκαταλήψεις των μοντέλων απέναντι στις διαλέκτους στην εκπαίδευση</li><li>Δενδροτράπεζες UD για Γκρίκο και Κυπριακή</li><li>ASR για την Ποντιακή</li><li>OCR διαλεκτικών γλωσσαρίων και κειμένων</li></ul>
+   <ul class="en"><li>Dialect identification on GRDD+</li><li>LLM perplexity as a measure of dialect distance</li><li>Dialects and web registers</li><li>Model bias towards dialects in education</li><li>UD treebanks for Griko and Cypriot</li><li>ASR for Pontic</li><li>OCR of dialect glossaries and texts</li></ul>
+   <p class="note"><span class="el">Για διπλωματικές, πρακτική άσκηση και διδακτορικά.</span><span class="en">For MA/MSc theses, internships and PhDs.</span></p>
+   <span class="mail">s.chatzikyriakidis@athenarc.gr</span>
+  </div>
+  <div>
+   <h3><span class="el">Ερευνητικοί εταίροι</span><span class="en">Research partners</span></h3>
+   <p class="el">Αναζητούμε εταίρους για κοινοπραξίες Horizon Europe, δράσεις COST και αιτήματα υπολογιστικών πόρων EuroHPC σε διαλέκτους, γλώσσες χαμηλών πόρων, νευροσυμβολική ΕΦΓ και ανοιχτά γλωσσικά μοντέλα.</p>
+   <p class="en">We look for partners for Horizon Europe consortia, COST Actions and EuroHPC compute proposals on dialects, low-resource languages, neurosymbolic NLP and open language models.</p>
+   <span class="mail">s.chatzikyriakidis@athenarc.gr</span>
+  </div>
+ </div>
+</div></section>
+
+<style>
+#team{background:var(--soft)}
+.ppl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px;margin-top:20px}
+.p{display:flex;gap:14px;align-items:center;background:var(--bg);border-radius:12px;padding:14px;border:1px solid var(--line)}
+.ini{flex:none;width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 16px Commissioner,sans-serif}
+.p.me .ini{background:var(--red)}
+.p b{display:block;line-height:1.3}
+.p span{font-size:14px;color:var(--mute);line-height:1.35;display:block}
+.contact{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:28px}
+.contact div b{display:block}
+</style>
+<section id="team" class="band"><div class="wrap">
+ <h2><span class="el">Η ομάδα</span><span class="en">The team</span></h2>
+ <div id="ppl" class="ppl"></div>
+ <h3 style="margin-top:36px"><span class="el">Επικοινωνία</span><span class="en">Contact</span></h3>
+ <div class="contact">
+  <div><b><span class="el">Στέλλα Μαρκαντωνάτου</span><span class="en">Stella Markantonatou</span></b>marks@athenarc.gr</div>
+  <div><b><span class="el">Σταύρος Μπόμπολας</span><span class="en">Stavros Bompolas</span></b>s.bompolas@athenarc.gr</div>
+  <div><b><span class="el">Στέργιος Χατζηκυριακίδης</span><span class="en">Stergios Chatzikyriakidis</span></b>s.chatzikyriakidis@athenarc.gr</div>
+ </div>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#c9d3f5;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#fff}
+</style>
+<footer class="band" style="padding-block:28px"><div class="wrap">
+ <span class="el">Ινστιτούτο Επεξεργασίας του Λόγου και μονάδα ΑΡΧΙΜΗΔΗΣ, Ε.Κ. ΑΘΗΝΑ</span><span class="en">Institute for Language and Speech Processing and ARCHIMEDES Unit, ATHENA Research Center</span>
+ <a href="https://www.athenarc.gr">athenarc.gr</a>
+</div></footer>
+
+<script>
+{
+const V=[
+ {el:"Κοινή Νεοελληνική",en:"Standard Modern Greek",k:"smg",i:[["Δενδροτράπεζα GUD (UD) και πόροι πολυλεκτικών εκφράσεων","GUD treebank (UD) and multiword expression resources",1]]},
+ {el:"Κυπριακή",en:"Cypriot Greek",k:"cy",i:[["Προφορικά δεδομένα, Mozilla Common Voice","Spoken data, Mozilla Common Voice",1],["Πρώτα μοντέλα ASR","First ASR models",1],["Κείμενα στο GRDD και GRDD+","Texts in GRDD and GRDD+",1],["Δενδροτράπεζα UD","UD treebank",0]]},
+ {el:"Ποντιακή",en:"Pontic Greek",k:"po",i:[["Σώμα ομιλίας και ASR βάσης","Speech corpus and baseline ASR",1],["Κείμενα στο GRDD και GRDD+","Texts in GRDD and GRDD+",1],["Μοντέλο ASR","ASR model",0]]},
+ {el:"Κρητική",en:"Cretan",k:"cr",i:[["Δενδροτράπεζα Ανατολικής Κρήτης (UD)","East Cretan treebank (UD)",1],["Κείμενα στο GRDD και GRDD+","Texts in GRDD and GRDD+",1]]},
+ {el:"Λέσβος",en:"Lesbos",k:"le",i:[["Δενδροτράπεζα UD με μεταφορά γνώσης από την Κοινή","UD treebank via transfer from Standard Greek",1]]},
+ {el:"Γκρίκο",en:"Griko",k:"gr",i:[["Δενδροτράπεζα UD","UD treebank",1],["Κείμενα στο GRDD+","Texts in GRDD+",1],["Προδιαγραφές δενδροτράπεζας","Treebank specifications",0]]},
+ {el:"Πομάκικα",en:"Pomak",k:"pm",i:[["Μορφολογικά επισημειωμένα σώματα κειμένων","Morphologically annotated corpora",1],["Δενδροτράπεζα UD","UD treebank",1],["ASR","ASR",1]]},
+ {el:"Αρβανίτικα και Αλβανική Γκεγκ",en:"Arvanitika and Albanian Gheg",k:"al",i:[["Προφορικά δεδομένα, Mozilla Common Voice","Spoken data, Mozilla Common Voice",1]]},
+ {el:"Απείρανθος και Κεφαλονιά",en:"Apeiranthos and Kefalonia",k:"la",i:[["Πόροι και εργαλεία στο έργο ΛΑΛΙΕΣ","Resources and tools in LALIES",0]]},
+ {el:"Πολλές διάλεκτοι",en:"Many dialects",k:"all",i:[["Σύνολο αξιολόγησης ASR για ελληνικές διαλέκτους","ASR benchmark for Greek dialects",1],["Προσαρμογή του Whisper σε διαλέκτους","Whisper adapted to dialects",1],["GRDD+: 10 ποικιλίες, 6,37 εκατ. λέξεις","GRDD+: 10 varieties, 6.37M words",1]]}
+];
+const P=[
+ [2026,"Stavros Bompolas, Emanuela Pinna, Josep Quer, Marika Lekakou and Stella Markantonatou","Structural Divergence under Shared Language-Level Specifications: Griko in Universal Dependencies","Proceedings of the Workshop on Dialects in NLP: A Resource Perspective (DialRes) @ LREC 2026, Palma de Mallorca, Spain","http://lrec-conf.org/proceedings/lrec2026/workshops/dialres/2026.dialres-1.0.pdf",["gr"]],
+ [2026,"Stergios Chatzikyriakidis, Dimitrios Papadakis, Sevasti-Ioanna Papaioannou and Erofili Psaltaki","GRDD+: An Extended Greek Dialectal Dataset with Cross-Architecture Fine-tuning Evaluation","Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026), pages 3138–3146","https://aclanthology.org/2026.lrec-1.245/",["all","cy","po","cr","gr"]],
+ [2026,"Stergios Chatzikyriakidis, Erofili Psaltaki, Dimitrios Papadakis, Erik Henriksson and Veronika Laippala","Perplexity as a Metric for Dialectal Distance: A Computational Study of Greek Varieties","Proceedings of the 13th Workshop on NLP for Similar Languages, Varieties and Dialects (VarDial), Rabat, Morocco","https://aclanthology.org/2026.vardial-1.8/",["all","cy","po","cr","gr"]],
+ [2026,"Stergios Chatzikyriakidis","Svarna: An Open Corpus Workbench for Modern Greek","arXiv:2607.00970","https://arxiv.org/abs/2607.00970",["all","smg"]],
+ [2026,"Antigoni Klimi, Dimitrios Damianos, Stavros Bompolas, Vivian Stamou, Stella Markantonatou, Vassilis Katsouros and George Paraskevopoulos","Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning","Interspeech 2026, Sydney, Australia","",["all"]],
+ [2026,"Rodanna Konstantinidou, Chara Tsoukala, Vivian Stamou, Voula Giouli and Stella Markantonatou","A Speech Resource for the Pontic Greek Dialect: Transcription Choices and Baseline ASR Evaluation","Proceedings of the Workshop on Dialects in NLP: A Resource Perspective (DialRes) @ LREC 2026, Palma de Mallorca, Spain","http://lrec-conf.org/proceedings/lrec2026/workshops/dialres/2026.dialres-1.0.pdf",["po"]],
+ [2026,"Vivian Stamou, Spyros Armostis, Antigoni Klimi, George Paraskevopoulos, Vassilis Katsouros and Antonis Anastasopoulos","First Steps in ASR for Cypriot Greek: Challenges and Insights","Proceedings of the Workshop on Dialects in NLP: A Resource Perspective (DialRes) @ LREC 2026, Palma de Mallorca, Spain, pages 308–314","https://lrec.elra.info/lrec2026-ws-dialres-30",["cy"]],
+ [2026,"Chara Tsoukala, Stavros Bompolas, Antigoni Margariti, Konstantina Panagiotou, Maria Elisavet Plaiti, Nefeli Tzanakaki, Petros Karatsareas, Angela Ralli, Antonios Anastasopoulos and Stella Markantonatou","Extending ASR Evaluation Resources for Modern Greek Dialects","Proceedings of the 13th Workshop on NLP for Similar Languages, Varieties and Dialects (VarDial), Rabat, Morocco","",["all"]],
+ [2025,"Vasileios Arampatzakis, Vivian Stamou, Stella Markantonatou and George Pavlidis","Exploring Active Learning Approaches in Treebank Development","Transforming Heritage Research in a Transforming World: 5th CAA-GR Conference 2024, Springer, pages 417–425","https://link.springer.com/chapter/10.1007/978-3-032-06389-2_39",["pm"]],
+ [2025,"Stavros Bompolas, Stella Markantonatou, Angela Ralli and Antonios Anastasopoulos","Crossing Dialectal Boundaries: Building a Treebank for the Dialect of Lesbos through Knowledge Transfer from Standard Modern Greek","Proceedings of the Eighth Workshop on Universal Dependencies (UDW, SyntaxFest 2025), Ljubljana, pages 39–51","https://aclanthology.org/2025.udw-1.5/",["le"]],
+ [2025,"Nikolaos T. Kokkas, Stella Markantonatou and Vasileios Arampatzakis","Exploration and Digitization of the Pomak Linguistic Corpus","Transforming Heritage Research in a Transforming World: 5th CAA-GR Conference 2024, Springer, pages 407–415","https://link.springer.com/chapter/10.1007/978-3-032-06389-2_38",["pm"]],
+ [2025,"Stella Markantonatou, Vivian Stamou, Stavros Bompolas, Katerina Anastasopoulou, Irianna Linardaki Vasileiadi, Konstantinos Diamantopoulos, Yannis Kazos and Antonios Anastasopoulos","VMWE identification with models trained on GUD (a UDv.2 treebank of Standard Modern Greek)","Proceedings of the 21st Workshop on Multiword Expressions (MWE 2025), Albuquerque, pages 14–20","https://aclanthology.org/2025.mwe-1.3/",["smg"]],
+ [2025,"Socrates Vakirtzian, Vivian Stamou, Yannis Kazos and Stella Markantonatou","Dialectal treebanks and their relation with the standard variety: The case of East Cretan and Standard Modern Greek","Proceedings of NoDaLiDa/Baltic-HLT 2025, Tallinn, pages 776–784","https://aclanthology.org/2025.nodalida-1.77/",["cr","smg"]],
+ [2024,"Stella Markantonatou, Stavros Bompolas, Chara Tsoukala, Socrates Vakirtzian, Vivian Stamou, Angela Ralli and Antonios Anastasopoulos","Dialect-aware Modelling for Modern Greek","10th International Conference on Modern Greek Dialects and Linguistic Theory, Bova, Italy, 10–12 October 2024","",["all"]],
+ [2024,"Socrates Vakirtzian, Chara Tsoukala, Stavros Bompolas, Katerina Mouzou, Vivian Stamou, Georgios Paraskevopoulos, Antonios Dimakis, Stella Markantonatou, Angela Ralli and Antonios Anastasopoulos","Speech Recognition for Greek Dialects: A Challenging Benchmark","Interspeech 2024, pages 3974–3978","https://www.isca-archive.org/interspeech_2024/vakirtzian24_interspeech.pdf",["all"]],
+ [2023,"Stergios Chatzikyriakidis, Chatrine Qwaider, Ilias Kolokousis, Christina Koula, Dimitris Papadakis and Efthymia Sakellariou","GRDD: A Dataset for Greek Dialectal NLP","arXiv:2308.00802","https://arxiv.org/abs/2308.00802",["cy","po","cr","all"]],
+ [2023,"Stella Markantonatou, Nicolaos Th. Constantinides, Vivian Stamou, Vasileios Arampatzakis, Panagiotis G. Krimpas and George Pavlidis","Methodological issues regarding the semi-automatic UD treebank creation of under-resourced languages: the case of Pomak","Proceedings of the Sixth Workshop on Universal Dependencies (UDW, GURT/SyntaxFest 2023), Washington, D.C., pages 27–35","https://aclanthology.org/2023.udw-1.4/",["pm"]],
+ [2023,"Chara Tsoukala, Kosmas Kritsis, Ioannis Douros, Athanasios Katsamanis, Nikolaos Kokkas, Vasileios Arampatzakis, Vasileios Sevetlidis, Stella Markantonatou and George Pavlidis","ASR pipeline for low-resourced languages: A case study on Pomak","Proceedings of the Second Workshop on NLP Applications to Field Linguistics, Dubrovnik, pages 40–45","https://aclanthology.org/2023.fieldmatters-1.5/",["pm"]],
+ [2022,"Ritván Jusúf Karahóǧa, Panagiotis G. Krimpas, Vivian Stamou, Vasileios Arampatzakis, Dimitrios Karamatskos, Vasileios Sevetlidis, Nikolaos Constantinides, Nikolaos Kokkas, George Pavlidis and Stella Markantonatou","Morphologically annotated corpora of Pomak","Proceedings of the Fifth Workshop on the Use of Computational Methods in the Study of Endangered Languages, Dublin, pages 179–186","https://aclanthology.org/2022.computel-1.22/",["pm"]]
+];
+const T=[
+ ["Αντώνης Αναστασόπουλος","Antonis Anastasopoulos","Επίκουρος Καθηγητής, George Mason University & ΑΡΧΙΜΗΔΗΣ","Assistant Professor, George Mason University & ARCHIMEDES"],
+ ["Στέλλα Μαρκαντωνάτου","Stella Markantonatou","Ομότιμη Διευθύντρια Ερευνών, ΙΕΛ & ΑΡΧΙΜΗΔΗΣ","Emerita Research Director, ILSP & ARCHIMEDES"],
+ ["Αγγελική Ράλλη","Angeliki Ralli","Ομότιμη Καθηγήτρια Γλωσσολογίας, Πανεπιστήμιο Πατρών & ΑΡΧΙΜΗΔΗΣ","Emerita Professor of Linguistics, University of Patras & ARCHIMEDES"],
+ ["Στέργιος Χατζηκυριακίδης","Stergios Chatzikyriakidis","Διευθυντής Ερευνών, ΙΕΛ","Research Director, ILSP",1],
+ ["Γιώργος Παρασκευόπουλος","George Paraskevopoulos","Ερευνητής Γ΄, ΙΕΛ","Researcher C', ILSP"],
+ ["Σταύρος Μπόμπολας","Stavros Bompolas","Συνεργαζόμενος Ερευνητής, ΙΕΛ","Associate Researcher, ILSP"],
+ ["Βίβιαν Στάμου","Vivian Stamou","Συνεργαζόμενη Ερευνήτρια, ΙΕΛ","Associate Researcher, ILSP"],
+ ["Χαρά Τσουκαλά","Chara Tsoukala","Συνεργαζόμενη Ερευνήτρια, ΙΕΛ","Associate Researcher, ILSP"],
+ ["Αντώνης Δημάκης","Antonis Dimakis","Υποψήφιος Διδάκτορας, ΕΚΠΑ & ΑΡΧΙΜΗΔΗΣ","PhD Candidate, National and Kapodistrian University of Athens & ARCHIMEDES"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let L="el",F="any";
+const $=id=>document.getElementById(id);
+function draw(){
+ const e=L==="el"?0:1;
+ $("vars").innerHTML=V.map(v=>`<div class="var"><h3>${esc(v[L])}</h3><ul>${v.i.map(x=>`<li>${esc(x[e])}${x[2]?"":` <span class="tag wip">${L==="el"?"σε εξέλιξη":"in progress"}</span>`}</li>`).join("")}</ul></div>`).join("");
+ const f=[["any","Όλες","All"]].concat(V.filter(v=>P.some(p=>p[5].includes(v.k))).map(v=>[v.k,v.el,v.en]));
+ $("fil").innerHTML=f.map(x=>`<button data-k="${x[0]}" aria-pressed="${x[0]===F}">${esc(x[e+1])}</button>`).join("");
+ $("pubs").innerHTML=P.filter(p=>F==="any"||p[5].includes(F)).map(p=>`<li><span class="y">${p[0]}</span><div><div class="t">${p[4]?`<a href="${esc(p[4])}">${esc(p[2])}</a>`:esc(p[2])}</div><div class="a">${esc(p[1])}</div><div class="v">${esc(p[3])}</div></div></li>`).join("");
+ $("ppl").innerHTML=T.map(t=>{const n=t[e],ini=n.split(" ").map(w=>w[0]).join("").slice(0,2);return `<div class="p${t[4]?" me":""}"><span class="ini" aria-hidden="true">${esc(ini)}</span><div><b>${esc(n)}</b><span>${esc(t[e+2])}</span></div></div>`}).join("");
+}
+
+const EX=[["Ποντιακή","Εκείνα τα χρόνια πα, αθρώπ πολλά ινάνευαν τ αΐκα."],["Κρητική","μ ας έρθουν τ άλλα μάνα καλότυχα κι ας ήτονε κακότυχα τα πρώτα!"],["Κυπριακή","Δεν βρίσκω χρόνο να κάμουμεν κουβέντα."],["Τσακωνικά","Έντανη τα φορεσία αβάλητε νι έσι έχου ακόνη"],["Γκρίκο","Μα ' βό εφσερο πυ τά' χι ανια , ιπε κιο ;"],["Βόρεια","Φαντά γύρσαν , κειν μηλιά καημένν....ουρφάνιπσι...!"]];
+let M=null,IDX=null,LP=null;
+const nrm=s=>s.toLowerCase().normalize("NFD").replace(/\p{M}/gu,"").replace(/ς/g,"σ").replace(/[’΄]/g,"'").replace(/[^a-zα-ω' ]+/g," ").replace(/\s+/g," ").trim();
+function grams(t){const o=[];for(const w0 of t.split(" ")){if(!w0)continue;const w=" "+w0+" ",L=w.length;for(let n=1;n<=4;n++){let off=0;o.push(w.slice(off,off+n));while(off+n<L){off++;o.push(w.slice(off,off+n))}if(off===0)break}}return o}
+function classify(){
+ const v=$("didv"),r=$("didres"),note=$("didnote"),e=L==="el"?0:1;
+ if(!M){v.textContent=L==="el"?"Φόρτωση μοντέλου…":"Loading model…";return}
+ const t=nrm($("didtxt").value),C=M.classes.length;
+ if(t.length<8){v.textContent=L==="el"?"Γράψτε λίγο περισσότερο κείμενο":"Type a little more text";r.innerHTML="";note.textContent="";return}
+ const s=new Float64Array(C),sc=(M.hi-M.lo)/255;let n=0;
+ for(const g of grams(t)){const i=IDX.get(g);if(i===undefined)continue;n++;for(let c=0;c<C;c++)s[c]+=LP[i*C+c]*sc+M.lo}
+ if(!n){v.textContent=L==="el"?"Δεν αναγνωρίζω αυτό το κείμενο":"I can't read this text";r.innerHTML="";return}
+ const mx=Math.max(...s),rel=[...s].map((x,c)=>({c,p:Math.exp((x-mx)/n*4)})).sort((a,b)=>b.p-a.p);
+ v.textContent=M.labels[rel[0].c][e];
+ r.innerHTML=rel.map((o,k)=>`<li class="${k?"":"top"}"><span>${esc(M.labels[o.c][e])}</span><span class="tr"><span class="fi" style="width:${(o.p*100).toFixed(1)}%"></span></span><span class="pc">${Math.round(o.p*100)}</span></li>`).join("");
+ const a=M.acc[M.classes[rel[0].c]];note.textContent=(L==="el"?"Ακρίβεια του μοντέλου για αυτή την ποικιλία σε προτάσεις ελέγχου: ":"Model accuracy for this variety on test sentences: ")+Math.round(a*100)+"%";
+}
+$("didex").innerHTML=EX.map((x,i)=>`<button data-i="${i}">${esc(x[0])}</button>`).join("");
+$("didex").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){$("didtxt").value=EX[+b.dataset.i][1];classify()}});
+let tm;$("didtxt").addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(classify,150)});
+$("didtxt").value=EX[0][1];
+fetch("dialect_model.json").then(r=>r.json()).then(m=>{M=m;IDX=new Map(m.vocab.map((g,i)=>[g,i]));const b=atob(m.lp);LP=new Uint8Array(b.length);for(let i=0;i<b.length;i++)LP[i]=b.charCodeAt(i);classify()}).catch(()=>{$("didv").textContent=L==="el"?"Το μοντέλο δεν φορτώθηκε":"The model did not load"});
+function setLang(l){L=l;document.documentElement.lang=l;$("b-el").setAttribute("aria-pressed",l==="el");$("b-en").setAttribute("aria-pressed",l==="en");try{localStorage.setItem("lang",l)}catch(_){}draw();if(typeof classify==="function")classify()}
+$("demos").addEventListener("click",ev=>{const b=ev.target.closest("[data-embed]");if(!b)return;const box=$(b.dataset.embed);if(box.querySelector("iframe"))return;const keep=box.innerHTML,f=document.createElement("iframe");f.src=box.dataset.src;f.title="Svarna";
+ const blocked=e=>{if(e.blockedURI&&box.dataset.src.startsWith(e.blockedURI.replace(/\/$/,""))){document.removeEventListener("securitypolicyviolation",blocked);box.innerHTML=keep+`<p class="small" style="position:absolute;bottom:8px;left:12px;right:12px;margin:0">${L==="el"?"Η προεπισκόπηση δεν επιτρέπει ενσωμάτωση. Ανοίξτε την πλήρη εφαρμογή.":"This preview does not allow embedding. Open the full app."}</p>`}};
+ document.addEventListener("securitypolicyviolation",blocked);box.innerHTML="";box.appendChild(f)});
+$("fil").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){F=b.dataset.k;draw()}});
+$("b-el").addEventListener("click",()=>setLang("el"));
+$("b-en").addEventListener("click",()=>setLang("en"));
+let s=null;try{s=localStorage.getItem("lang")}catch(_){}
+setLang(s==="en"?"en":"el");
+addEventListener("claude:export",e=>e.detail.setRows("#pubs",P.map(p=>({Year:String(p[0]),Title:p[2],Authors:p[1],Venue:p[3],Link:p[4]}))));
+}
+</script>
+</body>
+</html>
