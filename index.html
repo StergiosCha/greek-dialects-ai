@@ -242,7 +242,7 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
    <h3 style="margin:0">Svarna</h3>
    <p class="el">Ανοιχτό εργαλείο σωμάτων κειμένων για τη Νέα Ελληνική, στον browser, χωρίς σύνδεση. Συμφραστικοί πίνακες, συχνότητες, συνάψεις, δείκτες λόγου και σύγκριση κειμενικών ειδών σε θεσμικά, λογοτεχνικά, διαλεκτικά και ιστορικά κείμενα.</p>
    <p class="en">An open corpus workbench for Modern Greek, in the browser, with no login. Concordances, frequencies, collocations, discourse markers and register comparison across institutional, literary, dialectal and historical texts.</p>
-   <div class="btns" style="margin-top:14px"><a class="btn pri" href="https://greek-corpus-workbench.wonderfulhill-e1c9f1a0.westeurope.azurecontainerapps.io"><span class="el">Άνοιγμα</span><span class="en">Open</span> ↗</a><a class="btn" href="https://arxiv.org/abs/2607.00970"><span class="el">Άρθρο</span><span class="en">Paper</span></a><a class="btn" href="https://github.com/StergiosCha/SVARNA_CORPUS_APP">GitHub</a></div>
+   <div class="btns" style="margin-top:14px"><button class="btn pri" id="svtry" aria-expanded="false" aria-controls="svframe"><span class="el">Δοκιμάστε εδώ</span><span class="en">Try it here</span></button><a class="btn" href="https://greek-corpus-workbench.wonderfulhill-e1c9f1a0.westeurope.azurecontainerapps.io"><span class="el">Νέο παράθυρο</span><span class="en">New window</span> ↗</a><a class="btn" href="https://arxiv.org/abs/2607.00970"><span class="el">Άρθρο</span><span class="en">Paper</span></a><a class="btn" href="https://github.com/StergiosCha/SVARNA_CORPUS_APP">GitHub</a></div>
   </div>
   <div class="svn">
    <div><b>507M+</b><span class="el">λέξεις</span><span class="en">words</span></div>
@@ -250,6 +250,12 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
    <div><b>93</b><span class="el">δείκτες λόγου</span><span class="en">discourse markers</span></div>
   </div>
  </div>
+ <style>
+ #svframe{margin-top:14px;border-radius:14px;overflow:hidden;border:1px solid #ffffff30;background:#fff;height:min(80vh,760px);position:relative}
+ #svframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+ #svframe p{color:#1f3a8f;padding:24px;margin:0}
+ </style>
+ <div id="svframe" hidden data-src="https://greek-corpus-workbench.wonderfulhill-e1c9f1a0.westeurope.azurecontainerapps.io"></div>
 
 
 </div></section>
@@ -500,7 +506,12 @@ $("didex").addEventListener("click",ev=>{const b=ev.target.closest("button");if(
 let tm;$("didtxt").addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(classify,150)});
 $("didtxt").value=EX[0][1];
 fetch("dialect_model.json").then(r=>r.json()).then(m=>{CI=new Map(m.cvocab.map((g,i)=>[g,i]));WI=new Map(m.wvocab.map((g,i)=>[g,i]));W=new Int8Array(b64(m.W).buffer);const f16=x=>{const u=b64(x),d=new DataView(u.buffer),o=new Float32Array(u.length/2);for(let i=0;i<o.length;i++)o[i]=h2f(d.getUint16(i*2,true));return o};CIDF=f16(m.cidf);WIDF=f16(m.widf);M=m;classify()}).catch(()=>{$("didv").textContent=L==="el"?"Το μοντέλο δεν φορτώθηκε":"The model did not load"});
-function setLang(l){L=l;document.documentElement.lang=l;$("b-el").setAttribute("aria-pressed",l==="el");$("b-en").setAttribute("aria-pressed",l==="en");try{localStorage.setItem("lang",l)}catch(_){}draw();if(typeof classify==="function")classify()}
+
+function extLinks(){document.querySelectorAll('a[href^="http"]').forEach(a=>{a.target="_blank";a.rel="noopener"})}
+$("svtry").addEventListener("click",()=>{const box=$("svframe"),open=box.hidden;box.hidden=!open;$("svtry").setAttribute("aria-expanded",open);if(open&&!box.querySelector("iframe,p")){const f=document.createElement("iframe");f.src=box.dataset.src;f.title="Svarna";
+ const blocked=e=>{if(e.blockedURI&&box.dataset.src.startsWith(e.blockedURI.replace(/\/$/,""))){document.removeEventListener("securitypolicyviolation",blocked);box.style.height="auto";box.innerHTML=`<p>${L==="el"?"Αυτή η προεπισκόπηση δεν επιτρέπει ενσωμάτωση. Πατήστε «Νέο παράθυρο».":"This preview does not allow embedding. Use New window."}</p>`}};
+ document.addEventListener("securitypolicyviolation",blocked);box.appendChild(f);setTimeout(()=>box.scrollIntoView({block:"nearest"}),50)}});
+function setLang(l){L=l;document.documentElement.lang=l;$("b-el").setAttribute("aria-pressed",l==="el");$("b-en").setAttribute("aria-pressed",l==="en");try{localStorage.setItem("lang",l)}catch(_){}draw();extLinks();if(typeof classify==="function")classify()}
 
 $("fil").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){F=b.dataset.k;draw()}});
 $("b-el").addEventListener("click",()=>setLang("el"));
