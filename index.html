@@ -228,7 +228,29 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
    <p class="small" id="didnote"></p>
   </div>
  </div>
- <p class="small"><span class="el">Μοντέλο χαρακτήρων (n-grams 1 έως 4, Naive Bayes) εκπαιδευμένο στο GRDD+ για τις διαλέκτους και την Καθαρεύουσα. Η Κοινή Νεοελληνική έχει τον ίδιο ανώτατο αριθμό προτάσεων με κάθε διάλεκτο, μοιρασμένο ανάμεσα σε πεζό λόγο (δενδροτράπεζες UD GDT και GUD), ποίηση του Μεσοπολέμου, νεότερη λογοτεχνία και υπότιτλους από το Svarna. Σε 7.494 προτάσεις που δεν είδε στην εκπαίδευση βρίσκει τη σωστή ποικιλία στο 82% των περιπτώσεων, από 50% για την Κοινή έως 100% για τα Γκρίκο. Η ποίηση στην Κοινή μένει δύσκολη: αναγνωρίζεται σωστά στο 29% των περιπτώσεων και συχνά παίρνεται για Επτανησιακά ή Μανιάτικα. Οι προτάσεις ελέγχου προέρχονται από τις ίδιες πηγές με τα δεδομένα εκπαίδευσης, οπότε σε εντελώς νέα κείμενα η ακρίβεια θα είναι μάλλον χαμηλότερη. Οι μπάρες δείχνουν σχετική ομοιότητα με την πιο πιθανή ποικιλία.</span><span class="en">A character model (1 to 4-grams, Naive Bayes) trained on GRDD+ for the dialects and Katharevousa. Standard Modern Greek has the same sentence cap as each dialect, split across prose (the UD GDT and GUD treebanks), interwar poetry, modern literature and subtitles from Svarna. On 7,494 sentences it did not see in training it picks the right variety 82% of the time, from 50% for Standard Greek to 100% for Griko. Standard Greek poetry stays hard: it is recognised 29% of the time and often taken for Heptanesian or Maniot. The test sentences come from the same sources as the training data, so on entirely new texts accuracy is likely lower. Bars show similarity relative to the most likely variety.</span></p>
+ <p class="small"><span class="el">Γραμμικό μοντέλο SVM με n-grams χαρακτήρων (1 έως 5) και λέξεις, εκπαιδευμένο στο GRDD+ για τις διαλέκτους και την Καθαρεύουσα. Η Κοινή Νεοελληνική έχει τον ίδιο ανώτατο αριθμό προτάσεων με κάθε διάλεκτο, μοιρασμένο ανάμεσα σε πεζό λόγο (δενδροτράπεζες UD GDT και GUD), ποίηση του Μεσοπολέμου, νεότερη λογοτεχνία και υπότιτλους από το Svarna. Σε 7.494 προτάσεις που δεν είδε στην εκπαίδευση βρίσκει τη σωστή ποικιλία στο 89% των περιπτώσεων, από 62% για τα Μανιάτικα και 69% για τα Επτανησιακά (τις δύο μικρότερες κατηγορίες) έως 100% για τα Γκρίκο. Οι προτάσεις ελέγχου προέρχονται από τις ίδιες πηγές με τα δεδομένα εκπαίδευσης, οπότε σε εντελώς νέα κείμενα η ακρίβεια θα είναι μάλλον χαμηλότερη. Οι μπάρες δείχνουν σχετική ομοιότητα με την πιο πιθανή ποικιλία.</span><span class="en">A linear SVM over character 1 to 5-grams and words, trained on GRDD+ for the dialects and Katharevousa. Standard Modern Greek has the same sentence cap as each dialect, split across prose (the UD GDT and GUD treebanks), interwar poetry, modern literature and subtitles from Svarna. On 7,494 sentences it did not see in training it picks the right variety 89% of the time, from 62% for Maniot and 69% for Heptanesian (the two smallest classes) to 100% for Griko. The test sentences come from the same sources as the training data, so on entirely new texts accuracy is likely lower. Bars show similarity relative to the most likely variety.</span></p>
+ <style>
+ .svc{margin-top:28px;background:#ffffff0d;border:1px solid #ffffff30;border-radius:14px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:center}
+ .svc p{color:#d8e0ff;margin:6px 0 0;max-width:62ch}
+ .svn{display:flex;flex-wrap:wrap;gap:clamp(14px,3vw,32px)}
+ .svn b{display:block;font:700 clamp(28px,4vw,40px)/1 Commissioner,sans-serif;color:#fff}
+ .svn span{font-size:14px;color:#b9c4ee}
+ @media(max-width:760px){.svc{grid-template-columns:1fr}}
+ </style>
+ <div class="svc">
+  <div>
+   <h3 style="margin:0">Svarna</h3>
+   <p class="el">Ανοιχτό εργαλείο σωμάτων κειμένων για τη Νέα Ελληνική, στον browser, χωρίς σύνδεση. Συμφραστικοί πίνακες, συχνότητες, συνάψεις, δείκτες λόγου και σύγκριση κειμενικών ειδών σε θεσμικά, λογοτεχνικά, διαλεκτικά και ιστορικά κείμενα.</p>
+   <p class="en">An open corpus workbench for Modern Greek, in the browser, with no login. Concordances, frequencies, collocations, discourse markers and register comparison across institutional, literary, dialectal and historical texts.</p>
+   <div class="btns" style="margin-top:14px"><a class="btn pri" href="https://greek-corpus-workbench.wonderfulhill-e1c9f1a0.westeurope.azurecontainerapps.io"><span class="el">Άνοιγμα</span><span class="en">Open</span> ↗</a><a class="btn" href="https://arxiv.org/abs/2607.00970"><span class="el">Άρθρο</span><span class="en">Paper</span></a><a class="btn" href="https://github.com/StergiosCha/SVARNA_CORPUS_APP">GitHub</a></div>
+  </div>
+  <div class="svn">
+   <div><b>507M+</b><span class="el">λέξεις</span><span class="en">words</span></div>
+   <div><b>29M</b><span class="el">προτάσεις</span><span class="en">sentences</span></div>
+   <div><b>93</b><span class="el">δείκτες λόγου</span><span class="en">discourse markers</span></div>
+  </div>
+ </div>
+
 
 </div></section>
 
@@ -364,9 +386,9 @@ nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
 
 <style>
 #team{background:var(--soft)}
-.ppl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px;margin-top:20px}
-.p{display:flex;gap:14px;align-items:center;background:var(--bg);border-radius:12px;padding:14px;border:1px solid var(--line)}
-.ini{flex:none;width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 16px Commissioner,sans-serif}
+.ppl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px;margin-top:20px}
+.p{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;background:var(--bg);border-radius:14px;padding:22px 16px;border:1px solid var(--line)}
+.ini{flex:none;width:112px;height:112px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 34px Commissioner,sans-serif;overflow:hidden;position:relative}.ini img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .p b{display:block;line-height:1.3}.p b a{color:inherit;text-decoration:none}.p b a:hover,.p b a:focus-visible{text-decoration:underline}
 .p div>span{font-size:14px;color:var(--mute);line-height:1.35;display:block}
 .contact{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:28px}
@@ -429,15 +451,15 @@ const P=[
  [2022,"Ritván Jusúf Karahóǧa, Panagiotis G. Krimpas, Vivian Stamou, Vasileios Arampatzakis, Dimitrios Karamatskos, Vasileios Sevetlidis, Nikolaos Constantinides, Nikolaos Kokkas, George Pavlidis and Stella Markantonatou","Morphologically annotated corpora of Pomak","Proceedings of the Fifth Workshop on the Use of Computational Methods in the Study of Endangered Languages, Dublin, pages 179–186","https://aclanthology.org/2022.computel-1.22/",["pm"]]
 ];
 const T=[
- ["Αντώνης Αναστασόπουλος","Antonis Anastasopoulos","Επίκουρος Καθηγητής, George Mason University & ΑΡΧΙΜΗΔΗΣ","Assistant Professor, George Mason University & ARCHIMEDES","https://antonisa.github.io"],
- ["Στέλλα Μαρκαντωνάτου","Stella Markantonatou","Ομότιμη Διευθύντρια Ερευνών, ΙΕΛ & ΑΡΧΙΜΗΔΗΣ","Emerita Research Director, ILSP & ARCHIMEDES","https://www.ilsp.gr/?p=3182"],
- ["Αγγελική Ράλλη","Angeliki Ralli","Ομότιμη Καθηγήτρια Γλωσσολογίας, Πανεπιστήμιο Πατρών & ΑΡΧΙΜΗΔΗΣ","Emerita Professor of Linguistics, University of Patras & ARCHIMEDES","https://www.angelaralli.gr"],
- ["Στέργιος Χατζηκυριακίδης","Stergios Chatzikyriakidis","Διευθυντής Ερευνών, ΙΕΛ","Research Director, ILSP","https://stergioschatzikyriakidis.org"],
- ["Γιώργος Παρασκευόπουλος","George Paraskevopoulos","Ερευνητής Γ΄, ΙΕΛ","Researcher C', ILSP","https://georgepar.github.io/"],
- ["Σταύρος Μπόμπολας","Stavros Bompolas","Συνεργαζόμενος Ερευνητής, ΙΕΛ","Associate Researcher, ILSP","https://archimedesai.gr/en/researchers/stavros-bompolas"],
- ["Βίβιαν Στάμου","Vivian Stamou","Συνεργαζόμενη Ερευνήτρια, ΙΕΛ","Associate Researcher, ILSP","https://www.ilsp.gr/en/members/stamou-akrivi/"],
- ["Χαρά Τσουκαλά","Chara Tsoukala","Συνεργαζόμενη Ερευνήτρια, ΙΕΛ","Associate Researcher, ILSP","https://www.ilsp.gr/en/members/tsoukala-chara-en/"],
- ["Αντώνης Δημάκης","Antonis Dimakis","Υποψήφιος Διδάκτορας, ΕΚΠΑ & ΑΡΧΙΜΗΔΗΣ","PhD Candidate, National and Kapodistrian University of Athens & ARCHIMEDES","https://archimedesai.gr/en/researchers/antonis-dimakis"]
+ ["Αντώνης Αναστασόπουλος","Antonis Anastasopoulos","Επίκουρος Καθηγητής, George Mason University & ΑΡΧΙΜΗΔΗΣ","Assistant Professor, George Mason University & ARCHIMEDES","https://antonisa.github.io","team/anastasopoulos.jpg"],
+ ["Στέλλα Μαρκαντωνάτου","Stella Markantonatou","Ομότιμη Διευθύντρια Ερευνών, ΙΕΛ & ΑΡΧΙΜΗΔΗΣ","Emerita Research Director, ILSP & ARCHIMEDES","https://www.ilsp.gr/?p=3182","team/markantonatou.jpg"],
+ ["Αγγελική Ράλλη","Angeliki Ralli","Ομότιμη Καθηγήτρια Γλωσσολογίας, Πανεπιστήμιο Πατρών & ΑΡΧΙΜΗΔΗΣ","Emerita Professor of Linguistics, University of Patras & ARCHIMEDES","https://www.angelaralli.gr","team/ralli.jpg"],
+ ["Στέργιος Χατζηκυριακίδης","Stergios Chatzikyriakidis","Διευθυντής Ερευνών, ΙΕΛ","Research Director, ILSP","https://stergioschatzikyriakidis.org","team/chatzikyriakidis.jpg"],
+ ["Γιώργος Παρασκευόπουλος","George Paraskevopoulos","Ερευνητής Γ΄, ΙΕΛ","Researcher C', ILSP","https://georgepar.github.io/","team/paraskevopoulos.jpg"],
+ ["Σταύρος Μπόμπολας","Stavros Bompolas","Συνεργαζόμενος Ερευνητής, ΙΕΛ","Associate Researcher, ILSP","https://archimedesai.gr/en/researchers/stavros-bompolas","team/bompolas.jpg"],
+ ["Βίβιαν Στάμου","Vivian Stamou","Συνεργαζόμενη Ερευνήτρια, ΙΕΛ","Associate Researcher, ILSP","https://www.ilsp.gr/en/members/stamou-akrivi/","team/stamou.jpg"],
+ ["Χαρά Τσουκαλά","Chara Tsoukala","Συνεργαζόμενη Ερευνήτρια, ΙΕΛ","Associate Researcher, ILSP","https://www.ilsp.gr/en/members/tsoukala-chara-en/","team/tsoukala.jpg"],
+ ["Αντώνης Δημάκης","Antonis Dimakis","Υποψήφιος Διδάκτορας, ΕΚΠΑ & ΑΡΧΙΜΗΔΗΣ","PhD Candidate, National and Kapodistrian University of Athens & ARCHIMEDES","https://archimedesai.gr/en/researchers/antonis-dimakis","team/dimakis.jpg"]
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let L="el",F="any";
@@ -448,23 +470,27 @@ function draw(){
  const f=[["any","Όλες","All"]].concat(V.filter(v=>P.some(p=>p[5].includes(v.k))).map(v=>[v.k,v.el,v.en]));
  $("fil").innerHTML=f.map(x=>`<button data-k="${x[0]}" aria-pressed="${x[0]===F}">${esc(x[e+1])}</button>`).join("");
  $("pubs").innerHTML=P.filter(p=>F==="any"||p[5].includes(F)).map(p=>`<li><span class="y">${p[0]}</span><div><div class="t">${p[4]?`<a href="${esc(p[4])}">${esc(p[2])}</a>`:esc(p[2])}</div><div class="a">${esc(p[1])}</div><div class="v">${esc(p[3])}</div></div></li>`).join("");
- $("ppl").innerHTML=T.map(t=>{const n=t[e],ini=n.split(" ").map(w=>w[0]).join("").slice(0,2);return `<div class="p"><span class="ini" aria-hidden="true">${esc(ini)}</span><div><b><a href="${esc(t[4])}">${esc(n)}</a></b><span>${esc(t[e+2])}</span></div></div>`}).join("");
+ $("ppl").innerHTML=T.map(t=>{const n=t[e],ini=n.split(" ").map(w=>w[0]).join("").slice(0,2);return `<div class="p"><span class="ini" aria-hidden="true">${esc(ini)}<img src="${esc(t[5])}" alt="" loading="lazy"></span><div><b><a href="${esc(t[4])}">${esc(n)}</a></b><span>${esc(t[e+2])}</span></div></div>`}).join("");
+ $("ppl").querySelectorAll(".ini img").forEach(im=>{const gone=()=>im.remove();if(im.complete&&!im.naturalWidth)gone();im.addEventListener("error",gone)});
 }
 
 const EX=[["Ποντιακή","Εκείνα τα χρόνια πα, αθρώπ πολλά ινάνευαν τ αΐκα."],["Κρητική","μ ας έρθουν τ άλλα μάνα καλότυχα κι ας ήτονε κακότυχα τα πρώτα!"],["Κυπριακή","Δεν βρίσκω χρόνο να κάμουμεν κουβέντα."],["Τσακωνικά","Έντανη τα φορεσία αβάλητε νι έσι έχου ακόνη"],["Γκρίκο","Μα ' βό εφσερο πυ τά' χι ανια , ιπε κιο ;"],["Βόρεια","Φαντά γύρσαν , κειν μηλιά καημένν....ουρφάνιπσι...!"]];
-let M=null,IDX=null,LP=null;
-const nrm=s=>s.toLowerCase().normalize("NFD").replace(/\p{M}/gu,"").replace(/ς/g,"σ").replace(/[’΄]/g,"'").replace(/[^a-zα-ω' ]+/g," ").replace(/\s+/g," ").trim();
-function grams(t){const o=[];for(const w0 of t.split(" ")){if(!w0)continue;const w=" "+w0+" ",L=w.length;for(let n=1;n<=4;n++){let off=0;o.push(w.slice(off,off+n));while(off+n<L){off++;o.push(w.slice(off,off+n))}if(off===0)break}}return o}
+let M=null,CI=null,WI=null,W=null,CIDF=null,WIDF=null;
+const nrm=s=>s.toLowerCase().normalize("NFD").replace(/\p{M}/gu,"").replace(/ς/g,"σ").replace(/[’΄᾿]/g,"'").replace(/[^a-zα-ω' ]+/g," ").replace(/\s+/g," ").trim();
+function cgrams(t){const o=[];for(const w0 of t.split(" ")){if(!w0)continue;const w=" "+w0+" ",L=w.length;for(let n=1;n<=5;n++){let off=0;o.push(w.slice(off,off+n));while(off+n<L){off++;o.push(w.slice(off,off+n))}if(off===0)break}}return o}
+function h2f(h){const s=h>>15?-1:1,e=(h>>10)&31,f=h&1023;return e===0?s*Math.pow(2,-14)*f/1024:e===31?(f?NaN:s*Infinity):s*Math.pow(2,e-15)*(1+f/1024)}
+function b64(s){const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u}
+function addPart(s,toks,IX,IDF,off,C){const cnt=new Map();for(const g of toks){const i=IX.get(g);if(i!==undefined)cnt.set(i,(cnt.get(i)||0)+1)}if(!cnt.size)return 0;const ids=[...cnt.keys()],v=ids.map(i=>(1+Math.log(cnt.get(i)))*IDF[i]);const nn=Math.hypot(...v)||1;ids.forEach((i,k)=>{const x=v[k]/nn,r=(i+off)*C;for(let c=0;c<C;c++)s[c]+=W[r+c]*M.scale[c]*x});return ids.length}
 function classify(){
  const v=$("didv"),r=$("didres"),note=$("didnote"),e=L==="el"?0:1;
  if(!M){v.textContent=L==="el"?"Φόρτωση μοντέλου…":"Loading model…";return}
  const t=nrm($("didtxt").value),C=M.classes.length;
  if(t.length<8){v.textContent=L==="el"?"Γράψτε λίγο περισσότερο κείμενο":"Type a little more text";r.innerHTML="";note.textContent="";return}
- const s=new Float64Array(C),sc=(M.hi-M.lo)/255;let n=0;
- for(const g of grams(t)){const i=IDX.get(g);if(i===undefined)continue;n++;for(let c=0;c<C;c++)s[c]+=LP[i*C+c]*sc+M.lo}
- if(!n){v.textContent=L==="el"?"Δεν αναγνωρίζω αυτό το κείμενο":"I can't read this text";r.innerHTML="";return}
- const mx=Math.max(...s),rel=[...s].map((x,c)=>({c,p:Math.exp((x-mx)/n*4)})).sort((a,b)=>b.p-a.p);
- const unsure=rel[1].p>=0.85;
+ const s=Float64Array.from(M.b);
+ const n=addPart(s,cgrams(t),CI,CIDF,0,C)+addPart(s,t.split(" "),WI,WIDF,M.cvocab.length,C);
+ if(!n){v.textContent=L==="el"?"Δεν αναγνωρίζω αυτό το κείμενο":"I can't read this text";r.innerHTML="";note.textContent="";return}
+ const mx=Math.max(...s),rel=[...s].map((x,c)=>({c,p:Math.exp((x-mx)*3)})).sort((a,b)=>b.p-a.p);
+ const unsure=rel[1].p>=0.75;
  v.textContent=unsure?(L==="el"?"Αβέβαιο: ":"Unsure: ")+M.labels[rel[0].c][e]+(L==="el"?" ή ":" or ")+M.labels[rel[1].c][e]:M.labels[rel[0].c][e];
  r.innerHTML=rel.map((o,k)=>`<li class="${k?"":"top"}"><span>${esc(M.labels[o.c][e])}</span><span class="tr"><span class="fi" style="width:${(o.p*100).toFixed(1)}%"></span></span><span class="pc">${Math.round(o.p*100)}</span></li>`).join("");
  const a=M.acc[M.classes[rel[0].c]];note.textContent=(L==="el"?"Ακρίβεια του μοντέλου για αυτή την ποικιλία σε προτάσεις ελέγχου: ":"Model accuracy for this variety on test sentences: ")+Math.round(a*100)+"%."+(unsure?(L==="el"?" Οι δύο πρώτες ποικιλίες είναι πολύ κοντά, οπότε το αποτέλεσμα δεν είναι αξιόπιστο.":" The top two varieties are very close, so the result is not reliable."):"");
@@ -473,7 +499,7 @@ $("didex").innerHTML=EX.map((x,i)=>`<button data-i="${i}">${esc(x[0])}</button>`
 $("didex").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){$("didtxt").value=EX[+b.dataset.i][1];classify()}});
 let tm;$("didtxt").addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(classify,150)});
 $("didtxt").value=EX[0][1];
-fetch("dialect_model.json").then(r=>r.json()).then(m=>{M=m;IDX=new Map(m.vocab.map((g,i)=>[g,i]));const b=atob(m.lp);LP=new Uint8Array(b.length);for(let i=0;i<b.length;i++)LP[i]=b.charCodeAt(i);classify()}).catch(()=>{$("didv").textContent=L==="el"?"Το μοντέλο δεν φορτώθηκε":"The model did not load"});
+fetch("dialect_model.json").then(r=>r.json()).then(m=>{CI=new Map(m.cvocab.map((g,i)=>[g,i]));WI=new Map(m.wvocab.map((g,i)=>[g,i]));W=new Int8Array(b64(m.W).buffer);const f16=x=>{const u=b64(x),d=new DataView(u.buffer),o=new Float32Array(u.length/2);for(let i=0;i<o.length;i++)o[i]=h2f(d.getUint16(i*2,true));return o};CIDF=f16(m.cidf);WIDF=f16(m.widf);M=m;classify()}).catch(()=>{$("didv").textContent=L==="el"?"Το μοντέλο δεν φορτώθηκε":"The model did not load"});
 function setLang(l){L=l;document.documentElement.lang=l;$("b-el").setAttribute("aria-pressed",l==="el");$("b-en").setAttribute("aria-pressed",l==="en");try{localStorage.setItem("lang",l)}catch(_){}draw();if(typeof classify==="function")classify()}
 
 $("fil").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){F=b.dataset.k;draw()}});
