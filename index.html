@@ -4,472 +4,518 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Διάλεκτοι και ΤΝ</title>
-<meta name="claude:search" content="Bilingual Greek and English website of a research team working on artificial intelligence for Modern Greek dialects and non-Greek Balkan language varieties. Visitors read news, browse resources, datasets, tools and publications by variety, see past workshops, and find ways to contribute speech, texts or ratings, propose theses or partner on projects. Deep blue and red institutional look with photos, a varieties grid and a filterable publication list.">
+<meta name="claude:search" content="Bilingual Greek and English website of a research team working on artificial intelligence for Modern Greek dialects and other language varieties spoken in Greece. Visitors click a map of data collection areas to see the resources for each variety, read news and highlights, browse data, models, specifications and publications, try a dialect identifier, and see events, collaborations, the team and contact details. White institutional look with deep blue headings, a red accent and a clickable map.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@500;600;700&family=Noto+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1330);--ink:light-dark(#121a33,#e8ecf7);--mute:light-dark(#4a5373,#a9b2d0);--blue:#1f3a8f;--deep:light-dark(#1f3a8f,#091031);--red:#e2362b;--soft:light-dark(#eef2fb,#131c45);--line:light-dark(#d5dcef,#26315f);--link:light-dark(#1f3a8f,#9fb6ff)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0f2e);--ink:light-dark(#40403b,#e6e7f2);--mute:light-dark(#5d5e66,#b3b6cf);--blue:#10069f;--head:light-dark(#10069f,#b9bcff);--red:#e2231a;--redt:light-dark(#c81e16,#ff8a84);--soft:light-dark(#edf2f6,#181a45);--line:light-dark(#d3dae3,#2c2f66)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Commissioner,"Noto Sans",sans-serif;line-height:1.08;margin:0 0 .5em}
-h2{font-size:clamp(28px,4vw,42px)}h3{font-size:20px;line-height:1.25}
-a{color:var(--link)}img{max-width:100%;display:block}
-.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.lead{font-size:18px;max-width:68ch;color:var(--mute)}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Roboto,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Roboto,system-ui,sans-serif;font-weight:700;color:var(--head);line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(26px,3.2vw,34px);text-align:center;margin-bottom:.9em}
+h3{font-size:21px;line-height:1.25}
+a{color:var(--head)}img{max-width:100%;display:block}
+.band{padding-block:clamp(32px,4.5vw,60px);padding-inline:max(5vw,16px)}
+.soft{background:var(--soft)}
+.wrap{max-width:1180px;margin:0 auto}
+.note{font-size:16px;color:var(--mute)}
+.tag{display:inline-block;font-size:13.5px;font-weight:500;border-radius:999px;padding:1px 9px;margin-left:4px;background:#e2231a1f;color:light-dark(#b3160f,#ff9c96);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;font:700 16px Roboto,sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--head);background:transparent;color:var(--head)}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn:focus-visible,button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.scroll{overflow-x:auto}
 html[lang=el] .en,html[lang=en] .el{display:none!important}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
-<style>
-/* larger text, asked by the team */
-body{font-size:18.5px;line-height:1.6}
-.lead{font-size:20px}
-#top p{font-size:20px}
-nav a{font-size:16.5px}
-h3{font-size:22px}
-.small,.note{font-size:16px!important}
-.facts span,.big span,.svn span{font-size:16px}
-.card p,.app p,.var li,.join li{font-size:17.5px}
-#pubs .a,#pubs .v{font-size:16.5px}
-#pubs .t{font-size:18px}
-.p b{font-size:19px}
-.p div>span{font-size:16px!important}
-.nl p{font-size:18.5px}
-.chips span,.ex button,.fil button{font-size:16px}
-#didres li{font-size:16.5px}
-.mail{font-size:16.5px}
-footer{font-size:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding-inline:max(5vw,16px)}
-header .wrap{display:flex;align-items:center;gap:16px;min-height:60px}
-.brand{font-family:Commissioner,sans-serif;font-weight:700;color:#fff;text-decoration:none;white-space:nowrap}
-.brand b{color:var(--red)}
-nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
-nav a{color:#dfe6ff;text-decoration:none;padding:10px;white-space:nowrap;font-size:15px;border-radius:6px}
-nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff}
-.lang{display:flex;border:1px solid #ffffff55;border-radius:8px;overflow:hidden;flex:none}
-.lang button{all:unset;cursor:pointer;padding:0 12px;min-height:40px;line-height:40px;color:#fff;font-size:14px;font-weight:600}
-.lang button[aria-pressed=true]{background:#fff;color:#1f3a8f}
-.lang button:focus-visible{outline:2px solid var(--red)}
+.hdr{background:#fff;padding-inline:max(5vw,16px);border-bottom:1px solid #e3e7ee}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px;flex-wrap:wrap}
+.hdr img{height:clamp(54px,7vw,78px);width:auto}
+.hdr .r{display:flex;align-items:center;gap:14px}
+.draft{font-size:14px;color:#5d5e66;border:1px solid #c9ced8;border-radius:999px;padding:3px 10px}
+.lang{display:flex;gap:2px}
+.lang button{all:unset;cursor:pointer;min-width:44px;min-height:44px;text-align:center;font:700 16px Roboto,sans-serif;color:#10069f;border-radius:6px}
+.lang button[aria-pressed=true]{color:#e2231a}
+.title{padding-block:clamp(18px,3vw,30px) clamp(14px,2vw,20px);text-align:center}
+.title h1{font-size:clamp(24px,3.4vw,36px);max-width:26em;margin:0 auto}
+#tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--line);padding-inline:max(5vw,16px)}
+#tabs .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:0 4px}
+#tabs a{flex:none;font:700 16.5px Roboto,sans-serif;color:var(--head);text-decoration:none;padding:0 12px;min-height:48px;display:inline-flex;align-items:center;border-bottom:3px solid transparent}
+#tabs a:hover,#tabs a:focus-visible{border-bottom-color:var(--red)}
+@media(max-width:760px){#tabs{position:static}#tabs a{min-height:44px;padding:0 10px;font-size:16px}}
+.hl{display:flex;align-items:stretch;background:var(--blue);color:#fff;font-size:16.5px}
+.hl-tag{flex:none;background:var(--red);font-weight:700;padding:9px 16px;display:flex;align-items:center}
+.hl-run{flex:1;overflow:hidden;display:flex;align-items:center}
+.hl-track{display:flex;flex:none;gap:56px;padding-left:28px;white-space:nowrap;animation:hl 38s linear infinite}
+.hl-run:hover .hl-track,.hl-run:focus-within .hl-track{animation-play-state:paused}
+.hl-track a{color:#fff;flex:none;padding-block:9px}
+@keyframes hl{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.hl-run{overflow-x:auto}.hl-track{animation:none}}
 </style>
-<header><div class="wrap">
- <a class="brand" href="#top">Διάλεκτοι <b>·</b> ΤΝ</a>
- <nav aria-label="Ενότητες">
-  <a href="#news"><span class="el">Νέα</span><span class="en">News</span></a>
-  <a href="#resources"><span class="el">Πόροι</span><span class="en">Resources</span></a>
-  <a href="#demos"><span class="el">Δοκιμάστε</span><span class="en">Try it</span></a>
-  <a href="#tools"><span class="el">Εργαλεία</span><span class="en">Tools</span></a>
-  <a href="#events"><span class="el">Διοργανώσεις</span><span class="en">Events</span></a>
-  <a href="#collab"><span class="el">Συνεργασίες</span><span class="en">Projects</span></a>
-  <a href="#join"><span class="el">Συμμετοχή</span><span class="en">Get involved</span></a>
-  <a href="#team"><span class="el">Ομάδα</span><span class="en">Team</span></a>
- </nav>
- <div class="lang" role="group" aria-label="Language"><button id="b-el" aria-pressed="true">ΕΛ</button><button id="b-en" aria-pressed="false">EN</button></div>
-</div></header>
+<div class="hdr"><div class="wrap">
+ <a href="https://www.ilsp.gr/"><img class="el" src="logos/ilsp_GR.png" alt="Ε.Κ. ΑΘΗΝΑ, Ινστιτούτο Επεξεργασίας του Λόγου" width="900" height="274"><img class="en" src="logos/ilsp_EN.png" alt="ATHENA RC, Institute for Language and Speech Processing" width="900" height="212"></a>
+ <div class="r">
+  <span class="draft"><span class="el">Δοκιμαστική έκδοση</span><span class="en">Draft version</span></span>
+  <div class="lang" role="group" aria-label="Language"><button id="b-el" aria-pressed="true">ΕΛ</button><button id="b-en" aria-pressed="false">EN</button></div>
+ </div>
+</div></div>
+<div class="title band" id="top" style="padding-inline:max(5vw,16px)"><h1><span class="el">Τεχνητή Νοημοσύνη για τις διαλέκτους της Νέας Ελληνικής και τις μη ελληνικές βαλκανικές γλωσσικές ποικιλίες</span><span class="en">Artificial Intelligence for Modern Greek dialects and non-Greek Balkan language varieties</span></h1></div>
+<nav id="tabs" aria-label="Ενότητες"><div class="wrap">
+ <a href="#news"><span class="el">Νέα</span><span class="en">News</span></a>
+ <a href="#resources"><span class="el">Πόροι</span><span class="en">Resources</span></a>
+ <a href="#pubsec"><span class="el">Δημοσιεύσεις</span><span class="en">Publications</span></a>
+ <a href="#demos"><span class="el">Δοκιμάστε</span><span class="en">Try it</span></a>
+ <a href="#events"><span class="el">Διοργανώσεις</span><span class="en">Events</span></a>
+ <a href="#collab"><span class="el">Συνεργασίες</span><span class="en">Collaborations</span></a>
+ <a href="#join"><span class="el">Συμμετέχετε</span><span class="en">Get involved</span></a>
+ <a href="#team"><span class="el">Ομάδα</span><span class="en">Team</span></a>
+ <a href="#contact"><span class="el">Επικοινωνία</span><span class="en">Contact</span></a>
+</div></nav>
+<div class="hl"><span class="hl-tag"><span class="el">Νέα</span><span class="en">News</span></span><div class="hl-run"><div class="hl-track" id="hl"></div></div></div>
 
 <style>
-#top{background:var(--deep);color:#fff}
-#top .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
-#top h1{font-size:clamp(32px,4.6vw,52px);color:#fff}
-#top p{color:#d8e0ff;font-size:18px;max-width:58ch}
-.pill{display:inline-flex;gap:8px;align-items:center;background:var(--red);color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;font-size:15px;font-weight:600;margin-bottom:22px}
-.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.acts a{color:#fff;text-decoration:none;border:1px solid #ffffff66;padding:10px 16px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
-.acts a:hover{background:#fff;color:#1f3a8f}
-.hero-img{position:relative}
-.hero-img img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:0 24px 50px #00000055}
-.hero-img figcaption{font-size:13px;color:#b9c4ee;margin-top:8px}
-@media(max-width:820px){#top .wrap{grid-template-columns:1fr}}
+.maphero{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:start}
+#mapsvg{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:10px}
+.sea{fill:light-dark(#f3f6fa,#141640)}.land{fill:light-dark(#d5d9e0,#34376e)}
+.ar{cursor:pointer;stroke:#fff;stroke-width:1}.ar:hover{stroke:#40403b;stroke-width:2}
+.ar.on{stroke:light-dark(#111,#fff);stroke-width:3}
+.pt rect{stroke:#fff;stroke-width:1.5}.pt.on rect{stroke:light-dark(#111,#fff);stroke-width:3}
+.hit{fill:transparent;stroke:none}
+.ctry{font:500 19px Roboto,sans-serif;fill:light-dark(#8a8f99,#8f93c4);pointer-events:none}
+#mapcap{margin:10px 0 0}
+#mapkeys{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#mapkeys button{font:500 16px Roboto,sans-serif;min-height:44px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+#mapkeys button[aria-pressed=true]{border-color:var(--head);box-shadow:inset 0 0 0 1px var(--head);color:var(--head);font-weight:700}
+#mapkeys i{width:13px;height:13px;border-radius:3px;flex:none}
+#mappanel{background:var(--soft);border-radius:10px;padding:clamp(18px,2.4vw,26px)}
+#mappanel h3{font-size:25px;margin-bottom:10px;text-align:left}
+#mappanel ul{margin:0 0 16px;padding-left:20px}#mappanel li{margin:6px 0}
+@media(max-width:900px){.maphero{grid-template-columns:1fr}}
 </style>
-<section id="top" class="band"><div class="wrap">
- <div>
-  <h1><span class="el">Τεχνητή Νοημοσύνη για τις διαλέκτους της Νέας Ελληνικής και τις μη ελληνικές βαλκανικές γλωσσικές ποικιλίες</span><span class="en">Artificial Intelligence for Modern Greek dialects and non-Greek Balkan language varieties</span></h1>
-  <p class="el">Το Ε.Κ. ΑΘΗΝΑ, μέσα από το Ινστιτούτο Επεξεργασίας του Λόγου (ΙΕΛ) και την ερευνητική μονάδα ΑΡΧΙΜΗΔΗΣ, αναπτύσσει τεχνολογίες Τεχνητής Νοημοσύνης για τη στήριξη των διαλέκτων της Νέας Ελληνικής και διαφόρων μη ελληνικών βαλκανικών γλωσσικών ποικιλιών.</p>
-  <p class="en">ATHENA Research Center, through the Institute for Language and Speech Processing (ILSP) and the ARCHIMEDES Unit, develops Artificial Intelligence technologies to support the dialects of Modern Greek and non-Greek Balkan language varieties.</p>
-  <div class="acts">
-   <a href="#resources"><span class="el">Μέθοδοι, πόροι και εργαλεία</span><span class="en">Methods, resources and tools</span></a>
-   <a href="#events"><span class="el">Επιστημονικές πρωτοβουλίες</span><span class="en">Scientific initiatives</span></a>
-   <a href="#collab"><span class="el">Συνεργασίες</span><span class="en">Collaborations</span></a>
+<section class="band" id="map" style="padding-top:clamp(22px,3vw,36px)"><div class="wrap">
+ <div class="maphero">
+  <div>
+<svg id="mapsvg" viewBox="0 0 1000 559" role="group" aria-labelledby="mapcap">
+<rect width="1000" height="559" class="sea"/>
+<path class="land" d="M0.0,61.0L32.4,73.6L47.1,86.6L61.7,92.3L66.9,95.9L72.9,97.5L72.8,99.1L75.6,98.9L77.6,102.2L77.3,105.3L88.1,112.1L98.8,125.0L103.0,133.8L103.0,136.1L97.4,144.7L96.2,155.8L95.1,157.2L93.5,156.9L90.4,154.7L86.6,154.2L79.1,149.3L75.0,143.6L76.4,142.6L76.1,140.8L73.5,139.4L75.9,136.7L71.3,131.3L69.9,126.3L70.6,125.9L67.9,123.8L49.0,122.6L43.0,120.7L32.3,114.6L34.6,113.2L33.7,110.9L37.4,111.0L38.9,109.3L35.6,109.9L34.8,109.0L31.7,110.4L29.9,108.3L24.2,107.9L20.2,109.7L9.8,122.7L7.0,129.6L1.3,135.9L0.0,139.1L0.0,61.0ZM0.0,141.1L1.7,145.6L0.0,147.7L0.0,141.1ZM0.0,168.3L9.8,169.8L13.2,173.8L22.1,178.3L26.3,182.7L30.0,183.8L27.7,192.2L29.3,197.1L28.2,205.3L30.0,208.7L32.6,209.5L30.8,211.1L30.8,214.2L27.1,218.4L26.6,217.0L22.7,217.9L20.5,215.8L18.0,215.7L6.9,219.8L0.0,224.6L0.0,168.3ZM362.0,427.8L358.7,422.7L361.9,425.4L362.0,427.8ZM347.6,400.7L346.9,406.3L343.6,406.8L339.2,402.1L338.8,393.1L341.1,389.6L344.7,395.1L349.2,398.8L349.7,400.0L347.6,400.7ZM277.6,367.1L276.9,367.6L277.6,364.7L278.5,365.2L278.4,368.5L277.6,367.1ZM275.8,362.4L275.1,362.9L274.0,365.7L274.2,362.2L275.8,362.4ZM352.9,330.6L351.1,331.3L349.2,329.2L351.0,328.3L352.2,329.1L352.9,330.6ZM370.8,326.1L364.2,327.3L369.0,323.6L375.7,322.7L371.2,324.1L370.8,326.1ZM372.3,311.9L370.0,313.2L367.5,312.4L370.0,310.0L372.3,311.9ZM372.3,300.7L370.1,301.6L368.7,300.7L369.3,299.2L367.4,297.9L367.0,295.5L374.4,295.5L372.3,300.7ZM230.1,298.3L228.1,300.1L228.3,303.4L226.6,303.5L216.1,291.8L216.1,289.0L219.7,284.5L220.9,284.8L222.7,289.1L230.4,292.4L232.1,295.7L235.9,298.2L236.4,300.2L234.1,298.6L230.1,298.3ZM369.3,284.4L370.8,282.0L366.8,282.5L368.7,281.5L367.2,280.6L369.4,281.1L369.8,279.8L371.9,279.8L373.4,283.0L374.9,283.0L373.1,283.9L371.9,286.6L369.2,287.6L365.7,286.1L366.8,284.3L369.3,284.4ZM213.2,273.6L209.5,271.2L208.0,266.6L210.2,267.5L206.7,260.9L205.8,261.9L205.7,267.8L203.2,269.4L201.0,266.1L203.9,259.3L204.3,254.9L204.7,256.3L205.8,254.9L208.5,258.6L211.3,256.7L211.3,253.0L212.4,253.5L211.7,247.4L213.5,247.4L216.5,256.3L215.0,259.1L217.4,262.4L219.4,260.5L219.1,261.5L223.2,266.3L226.2,272.9L225.5,275.2L222.2,275.5L215.8,271.6L214.0,271.9L213.2,273.6ZM222.4,254.4L223.9,257.7L221.5,258.2L219.8,256.8L216.1,246.9L217.0,247.5L218.0,245.5L218.9,245.8L218.3,248.3L220.9,249.3L219.1,254.0L222.5,253.5L223.5,254.4L222.4,254.4ZM428.3,280.6L423.5,282.3L421.0,278.3L418.6,280.0L419.5,281.1L417.8,281.6L414.7,277.7L415.4,276.8L413.2,273.8L408.8,273.6L409.2,271.2L407.7,270.5L409.2,268.4L407.8,264.9L404.6,264.9L406.6,261.5L406.1,260.5L403.7,262.2L404.0,260.9L403.3,260.9L404.4,258.6L399.2,257.2L401.4,255.8L400.1,252.3L379.0,252.1L377.1,248.3L376.0,248.8L378.3,245.6L377.1,241.7L371.2,239.0L370.8,236.7L368.1,233.6L355.0,223.1L351.8,221.7L347.8,222.0L346.0,220.1L342.4,219.1L341.7,219.8L343.7,220.7L343.1,222.1L335.1,223.6L335.3,221.4L346.0,216.5L346.6,215.1L348.8,214.6L349.2,212.3L350.9,211.1L360.2,208.6L364.1,210.8L364.8,213.7L367.0,214.6L369.9,222.6L376.0,225.9L376.0,227.2L382.9,227.7L384.6,230.7L390.2,233.2L401.8,233.4L406.2,235.2L404.6,236.4L404.6,238.9L410.3,244.1L408.0,247.4L407.8,249.7L408.8,251.6L407.8,251.9L411.4,259.8L411.4,264.2L416.4,268.9L419.0,268.5L423.5,270.3L429.4,268.9L429.0,274.0L429.8,275.5L428.3,280.6ZM233.4,238.5L231.6,242.3L230.9,242.3L232.9,238.6L233.4,238.5ZM234.0,235.4L229.6,240.0L231.4,235.9L234.0,235.4ZM223.8,236.1L225.8,239.1L223.2,237.0L222.4,235.2L224.9,233.7L226.1,234.6L223.8,236.1ZM214.3,228.9L216.8,224.0L219.7,221.7L221.4,223.6L222.0,226.4L222.0,229.9L220.3,232.7L220.8,233.3L221.6,231.5L221.5,236.2L220.9,237.0L220.2,236.2L220.5,237.6L219.8,237.1L219.4,238.5L217.7,238.2L217.6,239.9L215.2,237.0L212.1,240.9L214.3,228.9ZM507.3,91.6L505.7,88.0L508.3,87.6L508.3,86.6L506.0,87.0L505.3,86.0L505.3,87.5L501.0,85.1L480.5,83.9L467.7,78.3L465.9,80.0L461.3,79.0L458.8,77.6L460.7,75.3L459.1,74.4L453.7,74.6L453.7,75.8L451.2,77.2L451.1,79.0L445.8,80.5L441.0,85.0L439.0,84.2L436.0,85.2L433.5,83.3L431.6,84.7L428.3,78.3L425.0,77.7L422.8,79.1L420.2,78.8L414.7,83.3L415.7,84.9L414.3,85.8L416.2,86.6L403.8,93.6L397.1,93.3L389.4,89.8L384.6,91.2L381.6,94.1L381.7,97.3L384.7,99.2L386.7,103.2L389.6,105.0L391.9,104.8L393.3,106.5L388.3,108.7L388.5,111.8L390.8,115.1L395.9,117.4L398.0,116.9L397.4,112.7L398.5,112.6L402.5,118.3L407.5,119.3L408.8,121.6L410.4,121.7L419.0,132.9L414.0,134.5L406.9,124.5L398.9,122.1L394.4,118.4L383.4,118.8L381.4,122.2L382.6,125.9L385.9,129.4L392.3,131.6L397.4,135.2L396.6,137.1L398.1,138.7L397.1,140.4L398.5,140.3L398.9,142.2L397.2,144.0L397.8,145.0L396.2,145.5L397.4,146.4L394.6,146.5L389.5,141.6L388.5,142.7L386.3,138.7L386.7,136.9L380.4,128.4L367.7,124.2L363.7,125.4L362.2,129.1L363.6,133.0L365.6,133.5L370.9,140.4L380.1,144.2L381.6,147.3L384.3,148.0L381.9,149.2L369.4,145.2L363.5,145.9L364.6,143.1L360.5,136.1L361.5,131.3L360.2,127.2L345.7,121.1L342.1,117.4L338.1,116.9L338.2,114.7L334.5,109.0L340.9,108.0L343.2,105.6L339.3,99.3L336.2,99.6L336.1,102.8L334.2,104.3L331.1,104.5L329.9,108.1L326.5,107.3L325.6,108.9L326.6,109.4L325.3,111.0L321.5,111.3L322.9,115.1L325.9,118.1L320.0,131.9L321.0,139.6L322.6,142.2L328.4,145.9L329.6,151.1L336.0,157.6L340.8,171.9L349.3,177.3L350.8,180.5L358.7,189.5L362.6,199.2L360.3,201.2L355.4,202.5L356.5,203.4L355.0,204.4L350.3,205.5L346.9,204.8L348.4,201.5L350.2,200.6L349.5,204.4L353.3,202.3L353.8,200.7L354.8,201.2L355.8,199.2L351.3,191.2L345.2,189.8L344.0,187.1L340.6,186.9L341.0,190.8L335.6,191.8L334.7,192.9L334.7,196.4L336.2,200.6L337.5,198.5L338.8,199.2L339.8,203.0L342.0,203.4L344.0,206.7L344.0,208.1L341.9,209.8L342.1,210.9L348.0,209.0L345.3,210.9L343.3,214.6L338.6,217.0L335.8,216.5L335.3,218.6L332.9,219.8L327.4,219.8L323.7,217.3L318.6,219.3L318.6,221.2L321.1,220.8L320.1,221.9L321.7,223.0L322.6,222.1L322.2,223.1L328.1,221.7L332.2,226.4L334.9,226.1L336.9,228.2L339.5,226.8L346.3,228.8L349.7,236.2L353.9,235.1L354.6,234.3L353.1,233.4L354.1,232.9L360.5,235.2L362.0,238.5L359.9,240.2L359.4,241.8L360.6,240.9L364.6,243.2L362.4,244.1L362.1,245.4L372.0,246.3L373.3,244.8L376.4,247.4L374.9,248.8L380.3,255.4L382.3,256.8L386.1,256.3L395.2,259.9L401.8,266.3L402.2,268.4L401.0,270.8L399.9,269.9L397.3,271.4L399.6,279.2L398.5,284.8L400.3,286.1L398.5,287.1L401.4,289.0L400.7,291.8L402.5,294.4L401.0,297.9L401.7,300.9L399.6,303.5L395.1,301.7L394.8,298.3L393.7,298.8L392.6,294.6L391.9,295.1L388.1,291.4L386.0,293.2L381.6,283.9L377.9,284.3L378.6,283.0L373.8,281.1L376.2,278.3L375.3,276.6L368.3,278.3L365.3,280.6L367.2,281.1L366.1,281.5L356.3,281.5L349.1,285.8L344.9,284.8L343.8,287.8L344.8,290.1L350.2,289.9L353.9,292.8L353.9,295.1L351.0,296.1L350.6,297.4L353.5,298.8L353.2,306.1L362.2,311.4L363.5,310.6L363.4,308.8L360.9,305.8L365.5,304.4L365.8,307.1L364.2,310.0L366.8,311.9L365.3,312.8L372.3,316.6L372.3,318.0L368.1,319.7L358.2,320.6L356.5,322.4L359.0,324.1L354.1,324.7L355.0,327.3L353.2,327.5L351.7,326.8L352.8,325.9L348.0,323.7L348.0,320.6L349.2,321.4L350.2,318.9L351.7,319.9L351.2,317.3L346.6,316.6L347.3,316.1L346.6,314.7L344.3,316.6L343.0,313.2L339.9,311.1L336.2,312.8L332.2,307.2L329.4,309.3L329.6,314.2L331.4,318.5L331.1,320.8L334.4,324.5L334.4,326.4L339.1,334.7L338.9,339.7L341.7,339.5L341.7,341.4L343.1,342.3L342.1,342.3L344.1,345.7L344.7,348.9L343.6,348.9L344.7,349.8L344.7,352.1L349.1,360.4L348.4,362.4L350.2,362.9L348.9,366.2L346.9,365.2L345.7,366.7L345.8,368.9L347.3,368.9L345.9,370.1L346.0,371.9L348.4,376.7L352.4,379.3L351.3,381.6L355.0,385.1L354.6,386.7L349.2,385.9L346.8,380.5L342.6,380.7L340.3,375.5L337.3,373.2L337.9,371.5L335.3,369.3L334.1,370.4L334.3,367.2L332.6,362.0L327.2,361.0L321.4,362.8L321.5,365.7L318.6,369.4L319.9,369.9L320.0,371.8L318.1,370.7L318.6,374.4L317.9,375.1L317.5,373.6L316.3,374.8L316.5,380.4L317.8,384.3L316.7,389.5L315.6,385.3L312.3,382.9L310.8,383.4L309.4,381.3L311.2,378.2L310.4,376.4L311.2,375.1L310.1,375.1L310.3,372.3L311.2,372.2L310.1,371.4L311.2,368.0L309.6,368.3L306.0,360.2L302.2,354.9L299.7,355.4L297.7,353.6L298.6,346.5L292.9,345.6L287.3,348.4L286.1,357.3L286.5,360.1L288.7,361.9L284.0,366.6L280.8,361.0L277.6,361.9L274.6,360.4L273.6,355.4L274.7,351.9L273.6,350.4L272.5,350.7L273.2,349.8L272.1,350.7L271.8,348.3L267.7,342.7L267.2,340.0L267.4,334.8L273.2,328.6L274.0,326.4L272.8,320.9L266.1,309.6L258.2,303.2L255.0,302.3L253.3,304.4L252.6,302.1L253.3,298.4L251.9,294.4L242.6,290.4L242.3,288.0L243.7,283.4L245.4,284.5L247.7,283.4L254.1,278.3L253.7,277.3L251.8,278.7L256.3,271.5L256.7,264.7L258.5,267.0L258.1,265.1L264.7,268.4L270.0,269.2L274.3,265.7L277.6,259.5L282.2,256.4L288.0,256.8L291.4,258.4L292.9,261.0L296.4,261.5L299.0,265.2L302.1,266.9L308.1,267.5L312.6,270.3L317.8,270.9L326.9,275.2L336.9,283.9L341.2,283.4L342.8,281.2L338.0,277.4L336.2,277.3L337.4,276.4L341.0,274.0L347.8,275.7L353.4,274.3L355.7,272.7L353.5,269.8L356.1,268.9L351.0,268.0L352.1,267.0L350.7,265.5L347.7,267.2L345.8,267.0L346.9,266.6L345.4,265.0L341.5,264.4L339.9,265.6L342.4,266.6L339.2,266.6L338.4,263.3L333.6,264.2L331.4,262.8L333.3,260.5L327.8,258.1L326.6,256.3L327.1,255.1L325.1,253.1L324.0,254.4L325.1,255.0L323.2,254.9L321.9,256.8L322.9,257.7L322.6,259.1L320.6,259.7L315.5,251.0L311.9,248.8L312.3,251.4L310.4,253.0L311.8,254.1L310.9,256.4L302.4,255.2L300.5,257.7L297.5,254.3L288.1,251.6L283.8,253.9L281.2,252.7L277.6,257.3L275.1,255.3L268.8,255.8L264.4,259.5L259.6,257.2L262.9,258.6L262.2,256.3L262.9,255.3L261.8,255.3L262.2,254.4L259.3,254.9L258.9,252.8L256.9,252.5L255.9,247.8L253.9,245.9L253.2,246.0L255.6,250.2L254.8,250.2L254.7,252.7L251.1,254.6L250.0,256.8L246.8,256.4L246.3,257.2L247.3,257.7L245.9,259.1L244.9,259.0L244.1,256.8L241.1,256.3L242.2,255.6L242.3,254.4L241.5,254.9L242.3,253.5L242.7,254.2L244.1,252.5L241.7,252.2L241.0,251.0L241.1,249.7L242.3,250.7L243.0,249.7L242.3,250.2L242.3,246.9L240.8,246.5L241.9,246.0L241.1,245.5L241.7,243.4L238.2,244.8L237.9,238.2L235.4,233.8L232.0,232.9L229.8,225.5L228.2,225.2L226.4,227.7L224.4,227.8L222.0,224.5L223.1,221.2L226.1,220.5L223.4,217.9L224.2,214.3L226.7,216.9L229.0,214.2L229.4,216.5L231.4,216.4L232.3,214.6L238.0,216.1L237.9,218.5L241.1,220.8L242.1,217.6L246.1,220.0L244.1,215.5L245.2,211.7L241.1,207.2L240.8,209.0L238.6,210.0L239.7,210.9L234.1,209.2L233.1,207.6L233.8,206.7L231.3,206.2L229.4,207.9L230.5,209.0L228.2,209.0L228.9,207.5L228.3,206.2L227.2,206.7L227.9,205.2L227.0,203.7L224.6,205.3L225.4,206.0L224.9,208.1L223.5,210.0L222.8,209.5L227.5,214.0L224.0,213.0L222.3,214.9L220.5,211.6L221.3,210.5L219.7,206.6L214.8,203.1L208.5,196.1L208.7,192.2L200.3,190.8L197.3,185.1L195.5,184.3L194.4,181.5L197.2,181.0L194.4,177.7L196.5,177.9L197.0,176.8L190.0,175.4L190.7,172.6L192.2,172.1L192.6,168.9L187.6,165.6L182.2,164.7L182.9,160.5L181.8,159.8L183.6,154.7L183.3,152.4L177.8,149.7L179.6,147.4L175.5,140.2L172.4,139.7L170.8,138.0L170.5,138.9L168.4,135.8L154.6,128.7L149.5,123.1L147.5,117.7L144.6,114.6L146.0,113.4L147.8,113.9L151.8,120.8L154.6,119.5L154.8,112.3L151.5,109.7L150.1,107.7L149.8,106.2L152.3,108.8L153.5,105.5L151.4,103.5L150.1,103.8L149.8,105.7L145.4,98.7L148.4,94.8L148.9,88.5L150.9,87.3L150.2,85.6L151.3,84.0L149.5,81.3L152.7,78.6L152.0,79.4L152.0,83.8L152.6,82.8L152.7,83.8L157.2,80.5L155.7,74.9L153.4,80.2L154.6,75.3L152.7,73.6L153.6,67.8L152.8,65.2L154.0,64.7L156.6,56.2L155.3,54.1L151.6,53.0L150.2,46.8L152.1,47.7L152.7,45.0L155.3,43.2L156.8,40.0L152.7,35.1L157.4,35.7L159.4,35.1L160.5,32.8L162.0,33.8L161.3,31.4L159.0,30.0L160.1,28.1L159.7,22.5L160.7,22.8L161.3,20.5L160.8,19.2L152.3,15.8L148.7,16.9L145.7,14.0L138.2,11.1L136.4,7.8L136.5,3.9L133.0,0.3L610.0,0.0L613.3,4.2L615.4,13.8L611.7,14.5L611.4,18.9L617.7,28.9L617.0,30.0L618.1,32.3L622.5,37.0L633.6,44.5L661.7,56.9L672.5,59.0L671.3,62.0L668.9,63.8L670.5,66.2L668.9,70.5L666.1,72.9L666.3,74.5L663.8,74.4L657.1,77.7L654.3,76.5L644.9,76.6L645.4,74.4L643.8,73.4L643.7,70.5L641.3,69.2L643.1,72.5L642.0,75.8L636.3,72.1L621.8,69.2L613.6,72.3L609.7,77.0L598.8,74.2L587.3,75.8L584.5,79.0L582.0,86.6L576.9,91.4L574.6,95.3L568.7,100.1L561.7,101.5L558.6,104.8L554.4,105.7L542.1,112.2L537.7,119.7L528.3,127.6L524.0,129.6L525.6,132.8L518.4,138.4L514.9,139.8L514.0,138.7L520.0,127.6L519.7,125.7L517.1,123.0L517.8,122.1L516.7,121.3L517.2,120.7L522.6,118.4L535.7,109.2L542.1,108.1L544.8,104.8L547.8,104.9L549.9,102.2L547.9,98.2L538.1,99.6L532.6,102.4L529.3,101.0L526.9,102.1L510.3,102.0L508.3,98.2L507.3,91.6ZM375.7,197.3L383.4,201.5L383.2,202.5L386.7,203.4L383.9,206.0L379.9,205.2L380.1,203.4L375.7,197.3ZM365.3,201.5L369.4,196.9L371.7,199.3L368.8,202.5L365.3,201.5ZM190.2,197.2L189.5,195.4L190.3,195.0L193.7,199.2L190.2,197.2ZM388.9,201.5L394.6,192.4L395.5,191.8L395.2,192.7L396.4,193.0L392.2,200.5L388.9,201.5ZM189.1,186.2L176.3,180.6L173.6,172.5L169.3,169.2L167.7,165.6L165.7,165.1L165.1,162.1L164.1,162.7L164.0,160.9L162.7,160.5L164.9,157.4L172.0,156.7L174.8,155.2L180.0,157.6L179.2,160.9L174.3,163.5L174.1,165.1L175.2,166.0L174.5,167.0L178.9,168.8L178.7,170.3L177.4,170.3L179.4,179.2L184.6,181.5L187.2,181.0L189.1,186.2ZM400.3,494.7L402.2,493.4L404.8,493.8L405.1,497.0L400.3,494.7ZM522.6,470.9L518.3,481.7L512.5,484.5L504.6,481.7L495.1,484.0L483.9,483.5L478.8,485.5L470.3,485.0L457.4,488.6L437.6,489.1L438.7,481.6L436.5,478.0L428.2,477.2L424.8,474.0L419.6,472.5L419.5,471.4L413.6,472.0L408.8,470.4L400.5,471.4L397.2,468.5L392.6,468.6L388.5,467.2L380.8,469.0L376.9,468.4L371.9,463.4L373.8,462.5L373.0,458.9L374.9,454.7L374.2,453.6L375.3,445.1L376.6,442.6L377.4,448.7L379.5,450.2L382.7,449.4L383.4,446.6L382.3,440.1L384.4,437.6L386.0,438.6L386.0,445.1L388.0,447.9L399.2,448.9L400.9,446.7L402.9,446.6L402.2,444.2L404.0,443.4L407.7,444.5L408.8,447.4L407.7,449.4L402.2,449.3L401.7,450.4L407.9,453.6L411.4,451.7L412.1,459.2L416.1,460.6L436.6,455.3L443.1,456.8L446.0,455.4L449.3,456.8L450.1,455.4L454.5,456.8L454.6,460.2L455.8,460.9L471.8,461.0L476.0,464.3L487.1,460.6L492.8,461.5L490.6,464.3L490.8,466.4L492.0,465.0L492.4,466.7L491.0,467.6L489.9,471.9L490.8,475.3L494.4,476.6L496.3,476.1L499.8,471.8L504.2,471.1L508.6,468.5L511.8,469.7L511.2,470.4L512.4,471.0L515.0,470.3L519.3,465.0L521.2,464.8L521.2,462.9L522.6,462.9L522.2,464.2L519.7,466.7L521.5,471.8L522.6,470.9ZM475.6,393.2L471.1,391.8L473.6,391.4L475.1,389.5L474.3,385.4L471.4,383.9L474.1,384.1L477.4,387.2L477.9,390.4L475.6,393.2ZM444.3,372.6L443.1,370.8L448.8,373.6L449.7,375.5L444.3,372.6ZM457.2,368.5L459.5,367.1L461.6,367.1L458.6,371.1L455.2,372.7L457.2,368.5ZM423.9,370.8L415.4,371.8L416.2,367.6L415.4,367.1L416.9,364.7L419.1,366.0L419.7,367.9L422.6,368.5L422.5,366.6L420.8,366.1L419.8,364.3L420.4,363.6L423.4,365.2L426.5,363.8L427.2,369.2L423.9,370.8ZM465.4,366.0L465.7,363.8L468.1,361.9L473.6,367.6L471.7,371.6L465.4,366.0ZM431.3,361.9L433.6,363.3L433.3,365.0L430.5,362.9L431.3,361.9ZM426.0,360.9L427.3,358.7L430.5,359.2L428.6,362.8L426.9,362.7L426.0,360.9ZM477.3,359.2L475.0,360.1L474.4,359.4L476.9,356.8L477.3,359.2ZM436.1,354.5L433.8,349.4L434.2,347.9L432.4,346.1L432.4,344.6L435.7,345.6L438.3,348.9L439.0,351.4L436.1,354.5ZM456.3,345.1L454.8,349.8L456.0,351.2L454.1,350.1L453.0,347.4L456.3,345.1ZM483.0,345.2L481.3,350.1L475.8,353.5L474.4,350.2L472.5,348.9L472.2,345.6L470.0,342.3L480.3,334.3L482.5,335.8L483.5,338.2L483.0,345.2ZM462.6,348.7L459.8,348.9L457.2,347.1L457.7,343.7L461.2,339.1L464.5,337.6L463.7,338.8L465.6,339.5L465.9,337.6L467.4,337.6L465.7,341.8L466.7,344.6L462.6,348.7ZM425.8,334.0L426.5,339.1L425.7,338.1L424.6,340.4L422.6,338.6L420.6,339.5L421.3,335.3L425.8,334.0ZM421.2,317.2L423.8,319.8L423.5,321.3L422.8,321.0L420.0,325.9L417.6,326.8L419.5,322.7L419.1,319.9L417.6,319.9L418.0,318.0L421.7,314.7L421.2,317.2ZM449.8,320.1L445.3,323.2L445.6,320.8L444.2,320.8L445.3,318.9L444.5,318.5L446.1,317.3L446.0,313.1L447.8,313.3L449.8,320.1ZM468.1,319.9L469.2,316.4L468.1,315.7L468.4,314.6L470.3,313.3L471.9,316.1L472.9,314.3L476.6,316.3L476.2,317.5L473.5,318.2L473.3,319.4L468.1,319.9ZM412.6,310.7L413.4,303.9L415.5,302.6L415.6,301.3L418.0,301.1L419.5,303.2L419.1,305.3L414.7,311.2L413.6,312.1L412.6,310.7ZM450.8,301.6L454.5,301.6L456.3,304.0L464.8,305.4L465.6,307.7L463.8,311.3L460.7,311.2L451.5,304.4L450.8,301.6ZM433.3,306.6L437.3,304.8L437.7,307.3L433.3,306.6ZM449.7,301.1L445.8,295.5L441.8,291.7L440.9,292.3L440.5,290.4L437.6,287.1L436.4,288.0L434.6,284.3L435.1,282.1L439.7,279.7L442.5,282.2L443.1,285.3L449.7,286.8L448.6,290.4L450.8,292.3L449.3,295.1L451.3,296.5L449.3,299.7L449.7,301.1ZM434.6,225.1L431.5,227.2L429.8,225.7L428.3,227.7L426.5,225.4L428.7,224.5L427.8,222.0L425.0,222.1L423.5,219.8L421.3,219.8L422.7,217.6L422.6,213.7L424.3,212.8L428.7,216.1L429.0,220.0L433.5,223.3L434.6,225.1ZM401.2,191.2L400.1,189.0L401.5,186.7L402.9,189.0L402.3,190.7L401.2,191.2ZM451.3,173.4L454.2,174.3L450.8,179.6L450.2,176.4L451.3,173.4ZM475.7,143.7L472.3,147.1L472.5,148.8L470.3,149.7L471.4,150.2L469.9,151.9L471.5,155.8L470.4,157.8L467.5,156.4L467.2,154.8L464.5,153.0L466.7,150.8L465.1,148.8L462.2,150.6L463.7,151.1L461.1,153.8L462.5,154.1L463.1,156.7L459.3,155.8L460.5,152.9L458.9,154.4L458.2,153.0L454.1,154.4L455.2,153.0L454.1,151.6L455.3,148.7L453.4,143.6L463.7,142.7L466.9,146.5L470.3,144.5L472.2,141.7L475.8,140.8L475.1,141.7L475.7,143.7ZM475.5,110.4L482.6,108.2L487.7,110.0L489.1,111.8L489.0,113.8L482.1,116.0L475.5,110.4ZM439.0,97.6L439.8,101.5L438.5,101.0L432.4,104.3L429.4,100.8L425.6,99.7L425.4,97.8L428.3,91.7L432.4,88.4L437.2,89.8L439.9,92.6L438.7,93.9L440.1,95.0L439.0,97.6ZM559.5,457.3L552.5,460.6L551.0,459.0L553.8,455.4L559.8,454.5L559.5,457.3ZM567.7,455.2L568.3,455.0L566.5,456.8L566.8,455.7L564.1,453.6L565.5,451.5L565.3,446.8L562.9,443.3L565.3,440.6L566.0,437.1L567.4,435.4L567.6,429.7L571.0,427.8L570.9,434.9L567.8,440.0L567.6,442.2L571.0,446.8L570.1,448.4L571.9,450.7L571.6,452.2L568.9,452.4L567.7,455.2ZM625.6,390.7L619.9,403.5L618.5,403.5L616.2,408.2L618.1,409.1L617.0,411.0L617.7,412.4L612.5,412.0L609.3,414.5L603.6,422.1L601.1,423.7L598.5,422.0L597.4,419.4L599.7,413.6L599.8,410.4L595.9,405.4L600.6,402.7L602.6,397.5L607.5,393.0L619.3,387.0L622.8,387.2L624.9,385.1L625.8,386.3L625.0,387.7L625.6,390.7ZM591.9,401.4L587.7,401.7L587.0,400.4L592.4,399.9L591.9,401.4ZM497.6,391.4L491.7,391.8L490.9,390.2L492.9,388.8L497.6,391.4ZM583.0,388.6L580.6,390.3L578.8,389.3L577.9,386.8L576.1,388.1L575.0,386.5L575.3,383.9L575.8,385.0L578.3,383.5L580.5,386.3L580.6,388.2L582.7,387.7L583.0,388.6ZM530.4,376.4L525.4,377.1L523.7,381.4L521.6,381.2L519.7,378.8L519.7,375.5L523.7,377.4L527.1,376.0L524.8,372.7L528.5,374.0L530.4,376.4ZM606.2,378.9L603.7,380.2L604.8,378.8L601.7,377.5L602.6,376.9L600.0,376.9L601.5,374.1L605.4,372.1L603.0,374.6L604.1,375.1L605.9,373.6L606.2,378.9ZM565.9,376.6L568.1,374.2L570.2,376.1L568.5,377.9L565.9,376.6ZM565.0,364.4L561.7,363.3L558.7,364.8L557.3,368.0L557.7,369.9L554.7,367.3L555.2,363.9L556.9,362.9L558.4,363.8L562.4,358.9L568.0,355.4L574.2,354.2L578.3,357.3L570.7,360.0L565.0,364.4ZM509.0,355.4L505.7,355.4L498.9,361.9L492.2,363.7L491.3,361.9L497.1,361.0L498.0,359.2L497.1,358.2L503.9,354.9L502.7,353.5L505.3,352.1L509.0,355.4ZM488.4,355.4L485.6,356.0L484.3,355.9L486.5,354.0L488.4,355.4ZM554.4,351.7L556.6,345.6L554.7,345.1L553.2,341.8L558.4,344.6L557.7,345.1L559.5,347.9L561.4,347.4L561.3,351.7L558.8,351.2L558.2,352.8L556.2,353.0L554.4,351.7ZM496.5,338.6L496.2,341.3L494.7,341.4L493.6,339.5L496.5,338.6ZM551.7,341.3L550.4,340.8L551.2,339.5L549.3,339.8L549.3,338.0L546.9,335.5L548.8,334.3L551.1,335.2L550.8,336.9L553.1,340.0L551.7,341.3ZM536.2,324.3L534.9,325.7L535.8,326.9L535.3,329.5L533.8,327.4L534.2,322.5L536.6,322.7L538.0,324.8L536.2,324.3ZM509.6,312.0L504.9,312.9L503.9,311.4L509.4,304.4L516.0,304.8L520.5,301.9L524.8,301.1L517.8,309.0L512.3,310.0L509.6,312.0ZM553.8,302.0L552.1,304.0L548.2,304.0L546.3,300.9L543.5,299.3L537.5,301.8L536.6,297.4L540.8,293.9L546.9,292.4L550.6,292.8L557.3,296.9L556.2,294.1L558.8,293.6L562.8,295.1L560.9,296.6L562.6,298.2L562.4,299.7L559.2,299.7L553.8,302.0ZM511.9,246.5L513.7,247.8L512.9,251.2L514.2,259.1L511.5,260.3L511.4,264.5L507.5,266.1L505.9,269.0L503.5,268.0L500.6,264.2L499.5,264.7L499.5,262.8L498.2,263.0L498.7,260.9L503.5,259.1L505.0,256.3L504.6,253.0L502.7,252.1L502.4,248.8L498.7,246.7L496.5,243.7L497.3,240.1L505.1,238.5L508.8,239.5L511.2,242.7L511.6,241.3L513.1,241.2L514.2,242.7L513.1,246.1L511.9,246.5ZM484.1,243.2L481.8,243.2L481.8,241.3L479.9,238.5L483.3,238.0L485.1,239.9L484.1,243.2ZM1000.0,374.0L987.2,366.6L983.9,367.1L984.3,365.7L976.9,360.5L972.7,360.7L965.3,363.8L950.3,376.1L945.0,383.9L939.6,387.9L939.7,393.7L935.5,395.5L933.3,401.6L932.3,401.6L932.8,400.0L931.8,396.4L928.6,394.7L925.3,397.9L926.1,398.5L924.7,400.4L919.6,403.8L918.7,406.8L916.5,403.0L911.4,407.5L910.2,407.3L911.0,406.3L906.4,405.4L893.1,407.7L890.2,406.8L886.4,410.5L878.5,409.1L871.2,414.3L864.0,413.0L847.6,404.0L843.4,399.5L842.8,396.5L838.3,391.7L833.4,383.0L829.0,378.9L818.1,376.0L813.8,372.4L794.5,363.8L794.4,362.2L792.5,361.0L771.0,357.7L762.1,358.2L757.3,355.4L752.8,359.0L751.1,362.9L751.4,369.9L750.3,372.7L751.8,375.5L751.1,380.2L748.4,382.8L745.9,388.8L747.4,391.4L747.0,392.4L748.4,392.9L743.4,400.7L741.9,402.1L741.1,397.5L734.1,395.1L729.0,395.8L728.2,398.8L727.5,397.5L726.4,399.8L723.0,398.5L722.3,398.8L723.4,399.3L719.8,401.3L715.9,401.2L711.3,403.5L708.6,406.7L707.6,406.8L708.4,405.4L705.3,405.1L702.8,407.8L700.2,404.0L701.2,403.4L698.0,403.5L700.2,402.6L689.3,400.4L688.8,397.9L685.5,400.3L679.3,394.1L674.4,392.4L674.4,390.4L671.8,389.5L673.7,388.1L673.3,385.2L671.8,383.9L673.3,382.5L672.8,378.5L667.4,378.8L668.6,377.9L667.8,376.0L668.9,373.6L669.7,374.3L671.8,372.2L671.5,373.4L673.0,372.9L671.8,370.8L664.3,366.5L663.4,364.9L658.6,370.8L659.7,373.2L660.4,370.4L661.4,371.3L659.7,374.8L657.5,375.1L656.9,373.8L658.2,372.7L655.3,371.8L655.0,370.0L653.0,368.6L648.6,368.9L647.8,367.2L646.4,368.5L645.4,366.1L645.7,360.5L645.0,361.9L642.3,360.0L641.1,360.7L641.3,362.4L639.1,361.5L639.8,360.5L637.4,359.7L638.0,358.0L637.2,355.9L633.2,357.9L635.7,359.6L634.2,362.3L629.8,360.5L629.8,361.9L627.9,361.8L627.9,360.6L629.8,359.6L626.7,358.5L625.6,360.7L626.3,363.9L628.8,367.1L625.5,367.1L625.5,368.5L621.6,370.3L618.9,375.0L616.2,375.5L614.8,377.7L611.7,377.6L610.7,375.1L614.8,375.1L617.7,372.2L617.0,371.3L615.5,372.7L616.2,370.8L614.9,369.1L614.5,370.4L611.1,369.2L615.2,367.1L619.2,367.1L617.3,365.2L618.8,363.3L619.9,364.7L619.3,361.6L615.4,364.1L614.8,363.3L608.5,365.7L608.2,364.7L605.2,365.7L602.5,364.3L597.8,364.6L595.9,366.6L595.2,371.3L589.0,369.4L584.6,371.8L580.9,370.8L580.3,369.5L578.6,369.4L578.3,367.6L581.4,367.8L583.3,364.7L592.0,364.0L592.7,361.5L593.8,361.2L600.0,362.9L602.1,361.1L607.4,360.8L614.4,362.9L615.9,361.0L613.3,359.6L614.2,358.9L613.3,357.7L615.9,356.8L614.0,354.0L616.2,353.0L615.2,352.1L621.4,352.6L621.8,354.0L621.4,351.7L622.9,352.1L624.3,347.9L626.1,348.8L626.2,347.4L630.6,345.4L629.3,344.5L619.7,345.5L618.7,345.8L618.8,347.0L612.2,345.6L601.5,347.4L601.1,348.4L596.1,347.6L593.4,349.3L589.6,348.2L589.4,349.8L584.6,348.4L582.7,346.1L580.5,346.1L579.7,348.4L579.4,346.1L576.8,347.0L575.7,350.7L573.3,350.5L571.4,343.7L575.0,340.4L573.1,340.4L572.7,339.5L576.4,339.5L576.4,337.1L577.5,339.1L579.7,337.6L579.9,339.1L582.7,339.5L583.9,341.9L589.5,339.4L590.1,338.6L589.0,339.1L587.5,334.8L590.7,334.4L590.1,335.8L591.9,334.3L590.8,332.2L592.3,329.2L588.9,329.3L586.8,332.3L586.0,332.0L587.0,331.2L586.5,329.7L584.1,330.8L585.6,325.6L584.6,324.5L584.3,326.4L583.1,327.1L580.5,325.9L580.5,323.0L582.7,321.3L581.0,319.8L576.4,322.7L576.9,324.0L572.4,325.0L569.4,323.6L570.2,320.8L571.3,320.3L571.1,315.4L568.7,316.1L568.8,310.8L570.4,309.5L570.3,307.2L559.8,302.5L560.3,301.1L566.0,301.0L570.6,299.3L572.6,297.2L573.2,293.1L572.0,289.0L573.9,284.6L572.0,280.6L566.7,280.7L562.9,278.4L562.1,276.6L557.8,275.3L553.4,275.9L552.3,277.3L550.6,274.5L550.3,270.8L548.0,268.0L547.1,268.5L546.3,264.9L539.6,265.8L538.9,270.3L538.1,269.8L537.4,272.6L535.9,269.8L535.3,271.4L533.5,269.7L533.3,267.5L531.8,267.9L527.8,264.7L527.8,266.1L526.4,264.5L526.4,261.9L524.4,264.2L518.0,261.0L518.2,259.5L519.6,260.2L521.9,257.7L520.9,256.5L521.2,254.5L521.9,255.3L522.6,254.0L522.3,256.8L526.1,258.0L526.0,256.3L527.8,256.8L531.0,254.7L529.7,250.7L531.7,252.0L533.0,250.2L529.1,247.5L526.2,248.7L527.1,246.5L525.2,243.2L524.1,236.4L524.5,234.6L527.0,233.5L532.6,235.2L539.3,244.3L540.0,247.8L537.0,248.3L537.9,248.8L537.0,251.2L538.8,252.1L541.6,258.8L543.0,257.5L541.8,256.3L541.4,253.5L543.1,250.4L544.4,250.2L546.6,254.9L548.1,255.3L555.1,254.0L559.9,251.6L563.9,252.3L568.0,248.8L560.3,248.2L555.7,250.1L556.2,249.3L553.6,246.0L551.0,244.8L549.2,242.7L553.2,245.1L550.3,242.3L551.0,239.0L548.0,239.0L548.4,238.0L545.9,237.6L546.2,236.2L544.0,235.2L545.9,234.3L544.0,230.5L549.4,228.2L554.0,229.6L553.6,228.7L555.6,227.2L553.6,224.0L555.8,223.1L557.0,224.7L556.9,222.1L559.9,220.3L560.9,221.0L562.5,219.2L561.4,218.9L562.3,217.1L561.4,215.6L558.2,217.0L557.1,215.6L555.1,215.6L551.9,217.4L548.7,214.9L548.3,211.6L549.2,210.0L548.0,210.0L552.3,207.2L552.4,205.3L549.7,201.3L545.0,198.0L544.0,193.6L538.1,192.7L540.1,189.8L540.5,190.6L539.6,191.2L541.4,192.2L541.4,190.6L549.2,184.3L548.4,181.9L551.1,181.5L552.0,179.3L555.4,178.2L555.8,172.3L553.4,171.6L550.2,173.5L548.8,172.6L529.9,175.9L524.8,178.7L520.8,178.2L518.8,179.7L511.4,180.2L509.4,179.1L511.3,170.7L513.8,167.2L514.2,163.5L512.7,159.9L513.7,155.1L512.7,154.4L513.6,147.2L516.0,142.7L518.9,143.6L524.4,139.7L525.2,136.3L526.9,135.0L527.3,130.1L532.3,128.7L544.9,115.7L553.6,115.6L558.7,116.8L564.3,112.4L570.7,112.7L574.6,111.3L576.8,115.1L575.0,115.6L583.5,121.3L588.8,122.2L592.1,120.7L600.1,121.8L606.6,116.9L601.7,116.5L599.5,112.1L595.9,109.4L600.0,106.6L601.1,108.1L611.3,109.0L614.8,110.9L607.7,116.0L608.0,117.7L609.9,118.3L618.9,116.3L631.6,115.7L639.1,116.0L637.6,117.4L642.2,116.6L647.2,118.4L654.4,115.8L663.4,118.4L668.5,118.4L670.2,117.6L671.5,114.1L674.8,113.7L670.2,110.4L665.0,111.8L662.2,111.1L654.5,107.6L655.5,105.5L665.9,99.3L681.8,97.8L687.7,95.0L689.1,96.4L693.0,93.7L695.0,94.1L696.8,96.1L707.2,93.8L716.4,94.4L717.2,93.1L716.6,91.6L708.4,92.2L702.5,89.8L689.7,90.3L687.0,91.7L684.4,89.4L684.9,88.2L683.6,87.0L680.4,88.0L682.5,86.0L680.9,83.9L668.2,76.3L667.1,73.0L670.0,69.8L671.5,65.4L670.4,64.6L675.8,59.1L679.1,58.6L714.2,64.9L727.8,65.2L732.1,63.6L735.6,60.3L740.3,62.7L765.2,69.6L786.6,68.8L795.3,62.2L796.8,55.9L795.5,54.9L795.9,53.5L799.5,52.9L801.0,51.0L809.6,47.9L821.1,40.6L836.7,33.3L842.1,25.9L846.9,25.3L848.5,23.5L849.4,24.4L860.9,17.8L864.5,18.0L877.7,14.9L899.2,5.5L953.3,10.4L961.4,8.5L965.7,10.1L972.8,10.5L978.4,9.4L983.3,6.3L986.5,0.1L990.5,0.5L991.6,3.3L994.9,5.3L999.3,3.9L1000.0,5.6L995.5,6.4L994.2,11.7L996.0,15.3L1000.0,19.3L1000.0,374.0ZM533.3,209.0L533.7,205.8L531.7,203.7L528.9,204.4L534.8,210.9L534.8,212.3L528.2,213.7L513.7,209.8L510.1,205.8L517.5,202.5L521.2,199.4L520.4,198.1L515.4,197.7L508.8,205.3L499.4,201.6L496.5,199.2L497.6,196.4L496.9,195.9L500.9,191.2L502.0,192.6L507.2,192.2L507.9,190.8L508.6,191.8L514.1,189.4L514.2,185.7L524.8,185.7L524.4,187.2L527.8,189.0L525.9,192.6L534.4,200.2L533.9,201.2L538.3,208.1L537.5,210.7L533.3,209.0ZM504.5,155.4L504.6,154.0L509.5,153.9L509.8,156.9L508.6,157.9L504.5,155.4ZM492.8,136.6L487.3,134.7L490.3,130.5L500.7,126.8L503.9,128.2L503.4,132.6L506.0,131.9L506.0,133.3L503.6,134.4L492.8,136.6ZM590.4,111.5L591.8,108.8L593.6,109.6L593.3,111.4L594.4,112.6L590.4,111.5ZM592.7,103.5L588.0,102.2L587.7,98.9L593.1,98.0L598.3,99.4L598.5,100.6L592.7,103.5Z"/>
+<path class="land" d="M883.3,513.8L878.5,513.8L877.1,507.8L872.8,506.9L863.8,508.1L850.5,501.6L848.3,494.7L845.3,491.3L845.8,489.6L842.8,481.2L842.8,478.2L847.0,481.1L850.2,481.5L853.7,478.8L857.7,472.3L862.9,471.6L872.5,474.3L874.5,473.7L877.9,468.5L878.3,461.4L877.4,457.3L885.5,459.9L904.7,462.0L917.2,459.9L923.8,456.0L926.6,456.4L937.4,452.2L942.5,449.5L945.3,446.6L952.7,444.4L967.3,437.2L966.3,440.5L942.9,456.1L938.7,462.3L933.9,462.5L931.4,465.4L930.1,473.2L938.2,482.2L940.8,486.8L936.1,485.3L933.2,485.6L928.1,488.6L922.6,485.8L918.3,486.7L916.5,489.1L915.7,494.5L914.3,496.6L911.0,497.0L909.3,499.0L905.3,500.6L903.2,499.9L903.2,501.8L895.7,504.8L886.4,505.2L882.3,510.0L883.3,513.8Z"/>
+<path class="ar" data-k="cr" tabindex="0" role="button" fill="#b7a57a" d="M404.5,497.8L401.7,496.3L400.2,494.5L402.3,493.4L404.4,493.9L403.9,495.9L404.5,497.8ZM483.2,461.8L487.1,460.7L488.6,461.5L493.0,461.7L492.6,462.6L490.7,463.8L491.2,465.2L492.3,464.8L492.0,466.7L491.1,466.9L491.0,469.0L490.2,470.2L489.9,473.0L491.0,475.7L495.3,476.9L497.0,474.1L498.8,473.6L500.0,472.0L502.9,471.9L503.2,470.8L505.3,470.8L506.7,468.8L509.1,469.4L511.7,469.2L511.3,470.4L513.9,470.9L517.5,467.4L517.3,466.7L518.6,465.2L520.0,465.3L520.1,464.3L522.2,462.8L521.9,464.3L519.6,466.2L520.2,469.1L519.8,469.8L520.4,471.1L522.5,472.0L520.4,473.0L520.5,476.5L520.0,478.3L517.7,482.1L511.3,484.7L510.0,483.1L505.7,483.1L504.1,481.7L497.1,483.3L495.3,484.4L488.5,483.4L487.2,484.1L483.5,484.0L478.6,485.6L476.0,485.0L474.0,485.3L471.7,484.5L469.4,485.6L467.0,485.4L465.5,486.7L461.9,488.1L461.5,487.5L459.0,487.6L456.8,488.9L454.0,488.3L452.6,489.2L445.7,489.1L442.9,488.4L441.4,488.7L440.5,489.6L437.7,489.5L438.3,487.4L438.0,484.2L438.7,483.8L438.3,480.4L437.7,479.0L436.7,478.1L428.0,477.4L425.8,474.6L422.4,474.2L418.3,471.1L416.4,471.9L415.3,471.5L413.3,472.4L410.2,472.0L408.7,470.8L405.8,471.3L405.0,470.6L402.4,470.6L400.6,471.2L399.0,470.9L397.9,469.2L396.7,468.6L394.0,469.3L388.6,467.5L385.2,468.8L384.9,468.2L381.6,468.1L380.6,468.8L379.8,468.1L375.5,468.5L375.3,466.7L371.9,464.8L372.1,463.2L373.5,462.6L372.6,461.3L372.6,458.4L373.7,457.4L373.4,456.3L374.6,455.5L374.7,454.2L373.9,452.7L375.2,451.3L374.6,449.6L375.4,445.2L376.5,444.1L377.0,445.9L377.0,449.0L379.3,450.4L382.9,449.4L383.3,447.2L382.1,440.8L382.2,439.4L384.0,437.4L385.6,438.7L385.1,440.2L385.9,443.5L385.9,447.1L389.4,448.5L397.5,449.5L400.4,448.7L400.6,446.8L402.5,446.7L401.6,444.5L403.8,443.5L407.3,444.4L408.7,447.7L407.6,450.1L406.3,450.6L402.1,449.7L401.1,450.8L404.5,452.3L405.9,452.2L407.3,453.6L408.8,453.7L410.9,452.1L411.7,453.4L412.1,459.8L417.3,460.4L417.9,459.8L420.7,459.3L424.2,459.4L429.2,458.3L432.7,455.8L435.1,455.8L435.4,455.3L439.7,455.7L440.2,456.7L444.8,456.5L445.0,455.7L449.5,456.9L450.0,455.5L454.0,457.5L453.6,458.5L454.1,460.9L456.1,461.4L461.6,460.9L462.4,461.7L464.2,461.9L471.6,461.3L475.3,464.5L478.0,464.1L481.0,462.5L482.3,462.6L483.2,461.8ZM463.3,452.6L464.6,453.7L463.8,455.1L461.9,453.7L463.3,452.6Z"/>
+<path class="ar" data-k="cy" tabindex="0" role="button" fill="#ffd966" d="M883.8,513.0L883.5,514.5L878.4,514.5L878.2,512.3L876.6,508.4L872.8,507.5L868.3,509.0L863.7,508.8L857.7,505.6L853.3,504.6L850.2,502.2L847.9,495.2L845.8,493.4L844.8,491.6L845.1,489.6L844.2,488.0L843.9,484.6L842.3,481.3L842.3,477.8L843.5,477.1L847.2,480.5L850.1,480.8L853.4,478.3L855.9,473.3L857.6,471.6L858.9,472.1L863.0,470.9L868.2,471.6L872.5,473.6L874.3,473.1L876.7,470.3L877.4,468.3L877.7,461.5L876.9,457.2L877.3,456.6L885.5,459.3L889.3,459.0L904.7,461.3L917.1,459.2L923.7,455.3L926.6,455.7L937.2,451.6L942.3,448.9L945.0,446.0L952.5,443.8L964.5,437.5L967.8,436.8L966.6,441.1L964.8,441.6L959.5,445.2L954.7,449.5L943.2,456.7L940.5,459.6L939.1,462.7L938.1,463.5L934.0,463.2L931.8,465.8L931.0,468.0L930.7,472.8L933.4,475.6L934.7,477.9L938.6,481.7L939.9,484.8L941.3,486.5L941.1,487.3L938.6,487.4L936.0,486.0L933.3,486.3L930.8,487.1L928.1,489.3L924.8,486.9L920.4,486.6L918.6,487.3L917.0,489.4L916.2,494.7L914.6,497.2L911.2,497.7L909.5,499.7L903.7,501.4L903.5,502.3L901.9,503.4L897.8,504.3L895.8,505.5L891.1,505.2L886.6,505.9L883.5,508.7L882.8,510.2L882.8,511.6L883.8,513.0Z"/>
+<path class="ar" data-k="le" tabindex="0" role="button" fill="#e3b33c" d="M524.6,186.3L524.6,187.9L527.0,188.1L528.2,189.0L525.7,192.5L525.9,193.2L529.7,195.3L531.7,197.7L532.3,199.2L534.0,200.5L533.9,202.0L534.8,202.1L535.3,204.8L537.4,206.9L538.3,208.6L538.4,210.3L537.2,210.9L535.8,210.2L534.3,210.6L533.0,207.6L533.9,207.0L533.8,205.8L531.7,203.4L530.1,203.6L529.1,204.5L529.6,205.9L531.5,207.2L533.9,209.9L534.6,212.3L533.4,213.4L531.8,213.1L527.9,214.1L522.9,213.0L520.8,211.4L518.1,210.5L514.4,210.6L513.3,209.8L511.8,207.3L509.9,206.5L511.0,205.1L512.6,205.6L514.5,204.6L515.5,202.9L520.4,201.0L521.3,199.1L519.0,197.5L516.2,197.4L514.2,198.3L513.8,200.4L509.1,205.5L505.1,204.1L502.9,204.3L501.7,202.4L498.7,201.3L498.3,200.1L497.0,199.6L497.5,198.6L497.3,196.2L499.0,192.6L505.5,192.4L511.4,190.7L515.0,188.8L514.5,187.8L515.2,185.6L516.4,185.9L517.5,185.4L522.4,186.0L523.9,185.4L524.6,186.3Z"/>
+<path class="ar" data-k="ke" tabindex="0" role="button" fill="#7fd3f7" d="M214.3,249.2L216.6,257.6L215.0,259.2L216.8,262.5L218.0,262.2L219.1,260.5L221.1,263.4L221.1,264.5L226.7,272.1L225.7,275.3L220.6,275.1L215.5,271.7L212.5,273.4L210.6,272.8L209.0,271.5L209.4,270.5L208.4,269.1L209.6,267.0L207.6,263.1L207.0,260.8L205.7,260.8L206.5,268.7L203.3,269.5L202.5,268.1L201.0,267.5L202.0,264.4L201.8,262.7L203.7,260.8L204.3,256.2L206.4,255.3L206.6,256.9L208.3,258.5L209.2,258.5L212.2,255.3L211.2,253.9L212.1,252.7L211.6,250.4L211.9,247.4L213.0,247.3L214.3,249.2Z"/>
+<path class="ar" data-k="me" tabindex="0" role="button" fill="#e41a1c" d="M303.9,336.4L305.3,340.2L306.3,340.4L306.6,341.8L306.1,343.2L305.0,343.9L304.9,344.9L307.4,345.1L308.0,347.1L309.2,348.5L308.9,352.4L309.8,353.5L309.5,355.6L311.8,359.6L311.7,362.2L311.1,362.4L309.8,365.3L308.1,365.8L306.3,360.7L304.3,358.6L302.5,355.2L300.6,354.6L300.1,355.5L299.0,355.3L297.1,353.8L298.2,352.1L297.9,350.3L298.7,348.3L298.5,346.9L294.4,346.0L288.7,347.7L286.5,349.2L286.8,352.6L286.1,357.2L287.0,361.1L288.2,362.0L286.8,363.0L286.8,364.2L284.1,366.7L282.1,364.6L280.0,361.1L278.3,361.7L275.7,361.6L274.3,360.2L273.1,355.6L274.7,352.9L274.3,351.4L272.2,350.2L270.7,347.3L267.4,344.0L267.7,343.0L267.0,336.9L268.7,333.3L272.6,330.4L274.1,326.2L273.2,322.2L274.7,321.0L282.1,321.3L285.0,320.4L284.1,317.8L285.0,317.4L285.7,315.9L287.7,314.9L288.5,315.0L287.6,315.6L290.0,319.6L289.0,321.8L288.0,322.5L291.3,325.6L291.7,326.7L291.4,328.6L292.7,330.1L293.8,330.3L294.5,332.3L296.0,332.4L296.5,333.8L297.7,334.8L297.7,335.7L299.7,336.6L300.2,338.6L303.9,336.4ZM278.6,366.1L277.8,368.3L276.9,367.5L277.3,364.6L278.6,366.1ZM275.2,364.0L274.0,364.4L273.9,362.7L275.1,362.5L275.2,364.0Z"/>
+<path class="ar" data-k="pm" tabindex="0" role="button" fill="#9b7fc4" d="M461.6,58.4L460.9,59.7L459.9,59.4L459.0,57.7L457.9,58.4L457.7,59.9L458.1,60.8L456.7,61.6L457.0,62.7L454.3,64.7L454.8,67.6L457.5,69.8L458.0,71.9L460.0,74.1L460.1,75.0L459.5,75.5L457.3,74.7L455.3,74.8L451.6,77.7L450.9,79.4L445.2,81.2L441.6,84.8L437.3,73.7L439.5,69.0L435.2,67.0L435.1,65.5L433.9,63.8L435.2,63.5L435.6,62.5L435.1,61.2L431.7,61.2L428.8,62.1L427.1,61.2L425.6,61.8L424.4,61.5L423.3,59.7L425.4,59.6L425.2,57.2L426.8,57.0L428.7,58.2L430.0,56.9L430.2,54.0L432.3,54.1L433.4,52.9L434.8,53.0L435.6,52.2L435.9,50.6L437.4,51.9L440.0,50.5L441.8,50.9L441.9,47.8L445.3,48.3L446.3,47.2L450.4,49.4L455.1,50.5L456.1,52.0L458.2,52.2L458.7,53.0L461.4,54.1L461.8,55.0L463.6,56.0L463.6,57.0L461.6,58.4Z"/>
+<g class="ar pt" data-k="gk" tabindex="0" role="button"><circle class="hit" cx="90.3" cy="128.3" r="20"/><rect x="82.3" y="120.3" width="16" height="16" rx="2" fill="#4e8f5a"/></g>
+<g class="ar pt" data-k="ai" tabindex="0" role="button"><circle class="hit" cx="542.5" cy="190.4" r="20"/><rect x="534.5" y="182.4" width="16" height="16" rx="2" fill="#2e3192"/></g>
+<g class="ar pt" data-k="ap" tabindex="0" role="button"><circle class="hit" cx="479.6" cy="343.2" r="20"/><rect x="471.6" y="335.2" width="16" height="16" rx="2" fill="#2fe32f"/></g>
+<g class="ar pt" data-k="ka" tabindex="0" role="button"><circle class="hit" cx="302.7" cy="105.8" r="20"/><rect x="294.7" y="97.8" width="16" height="16" rx="2" fill="#f04fb0"/></g>
+<g class="ar pt" data-k="ar" tabindex="0" role="button"><circle class="hit" cx="347.3" cy="305.7" r="20"/><rect x="339.3" y="297.7" width="16" height="16" rx="2" fill="#f58a1f"/></g>
+<g class="ar pt" data-k="gh" tabindex="0" role="button"><circle class="hit" cx="363.4" cy="312.5" r="20"/><rect x="355.4" y="304.5" width="16" height="16" rx="2" fill="#19c3e6"/></g>
+<text class="ctry el" x="16" y="82">ΙΤΑΛΙΑ</text><text class="ctry en" x="16" y="82">ITALY</text>
+<text class="ctry el" x="253" y="174">ΕΛΛΑΔΑ</text><text class="ctry en" x="253" y="174">GREECE</text>
+<text class="ctry el" x="699" y="239">ΤΟΥΡΚΙΑ</text><text class="ctry en" x="699" y="239">TURKEY</text>
+</svg>
+   <p class="note" id="mapcap"><span class="el">Περιοχές συλλογής υλικού. Πατήστε σε μια περιοχή του χάρτη ή σε ένα όνομα για να δείτε τους πόρους που υπάρχουν για κάθε ποικιλία και να περάσετε σε αυτούς.</span><span class="en">Data collection areas. Click an area on the map or a name to see the resources for each variety and go to them.</span></p>
   </div>
+  <div id="mappanel" aria-live="polite"></div>
  </div>
- <figure class="hero-img" style="margin:0">
-  <img src="workshops.jpg" alt="Μέλη της ομάδας σε βιωματικό εργαστήριο του Ε.Κ. ΑΘΗΝΑ" width="1280" height="720">
-  <figcaption><span class="el">Βιωματικό εργαστήριο για φοιτητές ανθρωπιστικών επιστημών, 2025</span><span class="en">Hands-on workshop for humanities students, 2025</span></figcaption>
- </figure>
+ <div id="mapkeys" role="group" aria-label="Ποικιλίες"></div>
+ <p class="note" style="margin-bottom:0"><span class="el">Χάρτης με βάση την αφίσα «AI for Greek Language Varieties and Other Varieties Spoken in Greece», 2nd HCSTG Workshop, 5 Νοεμβρίου 2026. Οι θέσεις είναι κατά προσέγγιση. Γεωγραφικά δεδομένα: Natural Earth, geodata.gov.gr.</span><span class="en">Map based on the poster "AI for Greek Language Varieties and Other Varieties Spoken in Greece", 2nd HCSTG Workshop, 5 November 2026. Positions are approximate. Map data: Natural Earth, geodata.gov.gr.</span></p>
 </div></section>
 
 <style>
-.why{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-.why p{max-width:68ch}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-self:start}
-.facts div{background:var(--soft);border-radius:12px;padding:18px}
-.facts b{display:block;font:700 clamp(30px,4vw,44px)/1 Commissioner,sans-serif;color:var(--red)}
-.facts span{font-size:14px;color:var(--mute)}
-@media(max-width:820px){.why{grid-template-columns:1fr}}
+#purpose .wrap{max-width:860px}
+#purpose p{margin:0 0 1em}
+#purpose .why{font-weight:700;color:var(--head);font-size:20px;margin-top:1.3em}
 </style>
-<section class="band"><div class="wrap why">
- <div>
-  <h2><span class="el">Προφορικές ποικιλίες, σπάνια δεδομένα</span><span class="en">Oral varieties, scarce data</span></h2>
-  <p class="el">Η Ελληνιστική Κοινή κληροδότησε σχεδόν όλες τις σημερινές ελληνικές διαλέκτους. Κάθε διάλεκτος έχει δικά της γλωσσικά χαρακτηριστικά, μακρά ιστορία και μεγάλη πολιτισμική αξία. Στα Βαλκάνια, και στην Ελλάδα, μιλιούνται επίσης μη ελληνικές γλωσσικές ποικιλίες με διακριτή ιστορία και γλωσσικά χαρακτηριστικά. Σχεδόν όλες είναι κυρίως προφορικές, και η έλλειψη δεδομένων τις κάνει δύσκολη περίπτωση για την Τεχνητή Νοημοσύνη και τη Γλωσσική Τεχνολογία. Η τεκμηρίωση και η επιβίωσή τους αφορούν όλους μας.</p>
-  <p class="en">Hellenistic Koine is the ancestor of almost all present-day Greek dialects. Each has distinctive linguistic features, a long history and great cultural value. Across the Balkans, Greece included, non-Greek varieties are also spoken, each with its own history and features. Almost all of them are primarily oral, and the scarcity of data makes them a hard case for Artificial Intelligence and Language Technology. Documenting them and ensuring their survival concerns all of us.</p>
+<section class="band soft" id="purpose"><div class="wrap">
+ <h2><span class="el">Το Ε.Κ. ΑΘΗΝΑ βάζει την Τεχνητή Νοημοσύνη στην υπηρεσία των διαλεκτόφωνων κοινοτήτων</span><span class="en">ATHENA RC puts Artificial Intelligence at the service of dialect-speaking communities</span></h2>
+ <div class="el">
+  <p>Η Ελληνιστική Κοινή κληροδότησε σχεδόν όλες τις σημερινές ελληνικές διαλέκτους. Κάθε διάλεκτος έχει δικά της γλωσσικά χαρακτηριστικά και μεγάλη πολιτισμική αξία. Σήμερα, πολλές από αυτές είναι η μητρική γλώσσα μεγάλων τμημάτων του ελληνόφωνου πληθυσμού. Στα Βαλκάνια, και στην Ελλάδα, μιλιούνται επίσης μη ελληνικές γλωσσικές ποικιλίες με διακριτή ιστορία και γλωσσικά χαρακτηριστικά.</p>
+  <p>Σχεδόν όλες οι ελληνικές και οι μη ελληνικές ποικιλίες είναι κυρίως προφορικές, και η έλλειψη δεδομένων δυσκολεύει την ένταξή τους στον κόσμο της Τεχνητής Νοημοσύνης και της Γλωσσικής Τεχνολογίας.</p>
+  <p>Το Ινστιτούτο Επεξεργασίας του Λόγου (ΙΕΛ) και η ερευνητική μονάδα ΑΡΧΙΜΗΔΗΣ του Ε.Κ. ΑΘΗΝΑ αναπτύσσουν τεχνολογίες Τεχνητής Νοημοσύνης για να υποστηρίξουν τη χρήση και την τεκμηρίωση αυτών των προφορικών ποικιλιών.</p>
+  <p class="why">Γιατί η επιβίωση των προφορικών ποικιλιών είναι δικαίωμα των κοινοτήτων που τις μιλούν και πλεονέκτημα για τις κοινωνίες μας.</p>
  </div>
- <div class="facts">
-  <div><b>35</b><span class="el">εργασίες στο DialRes 2026</span><span class="en">papers at DialRes 2026</span></div>
-  <div><b>21</b><span class="el">δημοσιεύσεις 2022–2026</span><span class="en">publications 2022–2026</span></div>
-  <div><b>4</b><span class="el">πανεπιστήμια, εργαστήρια 2025</span><span class="en">universities, 2025 workshops</span></div>
+ <div class="en">
+  <p>Hellenistic Koine is the ancestor of almost all present-day Greek dialects. Each dialect has its own linguistic features and great cultural value. Today, many of them are the mother tongue of large parts of the Greek-speaking population. In the Balkans, and in Greece, non-Greek language varieties are also spoken, with a distinct history and linguistic features.</p>
+  <p>Almost all Greek and non-Greek varieties are primarily oral, and the lack of data makes it hard to bring them into the world of Artificial Intelligence and Language Technology.</p>
+  <p>The Institute for Language and Speech Processing (ILSP) and the ARCHIMEDES research unit of ATHENA RC develop Artificial Intelligence technologies to support the use and documentation of these oral varieties.</p>
+  <p class="why">Because the survival of oral varieties is a right of the communities that speak them and an asset for our societies.</p>
  </div>
 </div></section>
 
 <style>
-#news{background:var(--soft)}
-.nl{list-style:none;margin:0;padding:0;display:grid;gap:2px}
-.nl li{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
-.nl .d{font:600 15px Commissioner,sans-serif;color:var(--red)}
-.nl p{margin:0;max-width:75ch}
-@media(max-width:600px){.nl li{grid-template-columns:1fr;gap:2px}}
+.counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:8px}
+.counts div{background:var(--soft);border-radius:10px;padding:18px;text-align:center}
+.counts b{display:block;font:700 clamp(34px,4.6vw,48px)/1 Roboto,sans-serif;color:var(--redt)}
+.counts span{font-size:16px}
+.nl{list-style:none;margin:18px 0 0;padding:0}
+.nl li{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.nl .d{font-weight:700;color:var(--redt)}
+.nl p{margin:0;max-width:78ch}
+details.arch{margin-top:16px}details.arch summary{cursor:pointer;font-weight:700;color:var(--head);min-height:44px;display:flex;align-items:center}
+@media(max-width:700px){.counts{grid-template-columns:repeat(2,minmax(0,1fr))}.nl li{grid-template-columns:1fr;gap:2px}}
 </style>
-<section id="news" class="band"><div class="wrap">
+<section class="band" id="news"><div class="wrap">
  <h2><span class="el">Νέα</span><span class="en">News</span></h2>
- <ul class="nl">
-  <li><span class="d"><span class="el">Δεκ. 2026</span><span class="en">Dec 2026</span></span><p><span class="el">Ο Στέργιος Χατζηκυριακίδης αναλαμβάνει Διευθυντής Ερευνών στο ΙΕΛ, με αντικείμενο τη νευροσυμβολική επεξεργασία φυσικής γλώσσας και τα μεγάλα γλωσσικά μοντέλα, και εντάσσεται στην ομάδα.</span><span class="en">Stergios Chatzikyriakidis joins ILSP as Research Director in neurosymbolic NLP and large language models, and joins the team.</span></p></li>
-  <li><span class="d"><span class="el">Σεπτ. 2026</span><span class="en">Sep 2026</span></span><p><span class="el">Η εργασία «Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning» παρουσιάζεται στο INTERSPEECH 2026 στο Σίδνεϊ.</span><span class="en">"Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning" is presented at INTERSPEECH 2026 in Sydney.</span></p></li>
-  <li><span class="d"><span class="el">Ιούν. 2026</span><span class="en">Jun 2026</span></span><p><span class="el">Ενδιάμεση παρουσίαση του έργου ΛΑΛΙΕΣ στο Lingua Community Gathering, στο Συμβούλιο της Ευρώπης στο Στρασβούργο.</span><span class="en">Interim presentation of LALIES at the Lingua Community Gathering, Council of Europe, Strasbourg.</span></p></li>
-  <li><span class="d"><span class="el">Μάιος 2026</span><span class="en">May 2026</span></span><p><span class="el">Πρώτο εργαστήριο DialRes στο LREC 2026: 35 δεκτές εργασίες και 70 συμμετέχοντες.</span><span class="en">First DialRes workshop at LREC 2026: 35 accepted papers and 70 participants.</span> <a href="#events"><span class="el">Περισσότερα</span><span class="en">More</span></a></p></li>
-  <li><span class="d">2026</span><p><span class="el">Δύο εργασίες της ομάδας στο VarDial 2026 στο Ραμπάτ: νέοι πόροι αξιολόγησης ASR για τις διαλέκτους και το perplexity ως μέτρο διαλεκτικής απόστασης.</span><span class="en">Two team papers at VarDial 2026 in Rabat: new ASR evaluation resources for the dialects, and perplexity as a measure of dialect distance.</span></p></li>
-  <li><span class="d"><span class="el">Φεβρ. 2026</span><span class="en">Feb 2026</span></span><p><a href="https://www.kathimerini.gr/culture/564064645/diasozontas-tin-ntopiolalia-me-ai/">«Διασώζοντας την ντοπιολαλιά με ΑΙ»</a><span class="el">, Η Καθημερινή.</span><span class="en"> (Saving dialectal speech with AI), Kathimerini.</span></p></li>
- </ul>
+ <div class="counts">
+  <div><b>12</b><span class="el">σώματα ομιλίας</span><span class="en">speech corpora</span></div>
+  <div><b>10</b><span class="el">μοντέλα ASR σε 7 ποικιλίες</span><span class="en">ASR models in 7 varieties</span></div>
+  <div><b>7</b><span class="el">δενδροτράπεζες και συντακτικοί αναλυτές UD</span><span class="en">UD treebanks and parsers</span></div>
+  <div><b id="npubs"></b><span class="el">δημοσιεύσεις</span><span class="en">publications</span></div>
+ </div>
+ <p class="note" style="margin:0"><span class="el">Οι τρεις πρώτοι αριθμοί είναι από την αφίσα του HCSTG 2026.</span><span class="en">The first three numbers are from the HCSTG 2026 poster.</span></p>
+ <ul class="nl" id="newslist"></ul>
+ <details class="arch" id="archwrap"><summary><span class="el">Αρχείο παλαιότερων νέων</span><span class="en">Archive of older news</span></summary><ul class="nl" id="archlist" style="margin-top:0"></ul></details>
 </div></section>
 
 <style>
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:28px 0 8px;padding:0;list-style:none;counter-reset:s}
-.steps li{border-top:3px solid var(--blue);padding-top:12px}
-.steps li::before{counter-increment:s;content:counter(s);font:700 28px/1 Commissioner,sans-serif;color:var(--red);display:block;margin-bottom:6px}
-.vars{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px;margin-top:22px}
-.var{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--bg)}
-.var h3{margin-bottom:8px}
-.var ul{margin:0;padding-left:18px}.var li{margin:4px 0;font-size:15px}
-.tag{display:inline-block;font-size:12.5px;font-weight:600;border-radius:999px;padding:2px 9px;margin-left:4px;vertical-align:1px}
-.tag.ok{background:#1f3a8f1a;color:var(--link)}.tag.wip{background:#e2362b1f;color:var(--red)}
-.fil{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
-.fil button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:0 14px;min-height:40px;cursor:pointer}
-.fil button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
-.fil button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
-#pubs{list-style:none;padding:0;margin:0}
-#pubs li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
-#pubs .y{font:700 18px Commissioner,sans-serif;color:var(--red)}
-#pubs .t{font-weight:600}
-#pubs .a,#pubs .v{font-size:15px;color:var(--mute)}
+.sub{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 0 26px}
+.sub a{flex:none;font-weight:700;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:44px;display:inline-flex;align-items:center;background:var(--bg)}
+.fig{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;margin:18px 0 6px}
+.fig img{min-width:760px;height:auto}
+.rl{list-style:none;margin:0;padding:0}
+.rl li{padding:15px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr);gap:6px 24px}
+.rl b{color:var(--head);font-size:19px}
+.rl p{margin:0}
+.rl .lk{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px;font-weight:500}
+@media(max-width:760px){.rl li{grid-template-columns:1fr}}
+.vars{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.var{border:1px solid var(--line);border-radius:10px;padding:18px;background:var(--bg);border-top:5px solid var(--c,var(--line))}
+.var h3{margin-bottom:8px}.var ul{margin:0;padding-left:19px}.var li{margin:5px 0;font-size:17px}
+h3.sec{font-size:25px;text-align:center;margin:46px 0 16px}
 </style>
-<section id="resources" class="band"><div class="wrap">
- <h2><span class="el">Μέθοδοι, πόροι και εργαλεία</span><span class="en">Methods, resources and tools</span></h2>
- <p class="lead"><span class="el">Για κάθε γλωσσική ποικιλία η ομάδα δουλεύει σε μια αλυσίδα που ξεκινά από το πεδίο και φτάνει στα Μεγάλα Γλωσσικά Μοντέλα.</span><span class="en">For each variety the team works along a chain that starts in the field and ends with Large Language Models.</span></p>
- <ol class="steps">
-  <li><span class="el">Συλλογή αυθεντικού προφορικού λόγου, κυρίως με έρευνα πεδίου.</span><span class="en">Collecting authentic spoken language, mainly through fieldwork.</span></li>
-  <li><span class="el">Μοντέλα μετατροπής ομιλίας σε κείμενο (ASR) και κειμένου σε ομιλία (TTS).</span><span class="en">Automatic speech recognition (ASR) and text-to-speech (TTS) models.</span></li>
-  <li><span class="el">Κανονικοποίηση μεταγραφών και ψηφιοποιημένων κειμένων, με σεβασμό στην ιστορία κάθε ποικιλίας.</span><span class="en">Normalising transcriptions and digitised texts, respecting the history of each variety.</span></li>
-  <li><span class="el">Δενδροτράπεζες με λεπτομερή μορφοσυντακτική και μορφοφωνολογική επισημείωση, κατά Universal Dependencies.</span><span class="en">Treebanks with detailed morphosyntactic and morphophonological annotation, following Universal Dependencies.</span></li>
-  <li><span class="el">Νευρωνικά μοντέλα μορφοσυντακτικής ανάλυσης.</span><span class="en">Neural models for morphosyntactic analysis.</span></li>
-  <li><span class="el">Έρευνα με Μεγάλα Γλωσσικά Μοντέλα, κυρίως για παραγωγή συνθετικών δεδομένων.</span><span class="en">Research with Large Language Models, mainly for synthetic data generation.</span></li>
- </ol>
- <p><span class="el">Οι δενδροτράπεζες και οι μορφοσυντακτικές τους προδιαγραφές βρίσκονται στο αποθετήριο των <a href="https://universaldependencies.org/">Universal Dependencies</a>. Για τη δενδροτράπεζα GUD της Κοινής Νεοελληνικής διατίθενται επίσης λίστες παγιωμένων λειτουργικών εκφράσεων και scripts για τον εντοπισμό πολυλεκτικών εκφράσεων με νευρωνικά μοντέλα.</span><span class="en">The treebanks and their morphosyntactic specifications are in the <a href="https://universaldependencies.org/">Universal Dependencies</a> repository. For GUD, the treebank of Standard Modern Greek, we also provide lists of fixed functional expressions and scripts for identifying multiword expressions with neural models.</span></p>
+<section class="band soft" id="resources"><div class="wrap">
+ <h2><span class="el">Πόροι</span><span class="en">Resources</span></h2>
+ <div class="sub">
+  <a href="#r-data"><span class="el">Δεδομένα</span><span class="en">Data</span></a>
+  <a href="#r-models"><span class="el">Μοντέλα και εργαλεία</span><span class="en">Models and tools</span></a>
+  <a href="#r-specs"><span class="el">Προδιαγραφές</span><span class="en">Specifications</span></a>
+  <a href="#r-vars"><span class="el">Ανά γλωσσική ποικιλία</span><span class="en">By language variety</span></a>
+ </div>
+ <p style="text-align:center;max-width:70ch;margin:0 auto"><span class="el">Για κάθε γλωσσική ποικιλία η ομάδα δουλεύει σε μια αλυσίδα που ξεκινά από το πεδίο και φτάνει στα Μεγάλα Γλωσσικά Μοντέλα.</span><span class="en">For each variety the team works along a chain that starts in the field and ends with Large Language Models.</span></p>
+ <figure class="fig scroll" style="margin-inline:0"><img src="methodology_el.png" alt="Σχήμα: από τα προφορικά δεδομένα, τα έντυπα και αρχειακά κείμενα και τα διαδικτυακά κείμενα, μέσα από έρευνα πεδίου, ASR, OCR και συλλογή από τον ιστό, στα επιμελημένα πολυτροπικά σώματα δεδομένων, και από εκεί στις δενδροτράπεζες και τους αναλυτές UD, τις ενσωματώσεις, τα μοντέλα ASR και τα Μεγάλα Γλωσσικά Μοντέλα." width="1375" height="488" loading="lazy"></figure>
+ <p class="note" style="text-align:center;margin:0"><span class="el">Από τα ετερογενή δεδομένα στους γλωσσικούς πόρους.</span><span class="en">From heterogeneous data to language resources. The figure is in Greek.</span></p>
 
- <h3 style="margin-top:36px"><span class="el">Ανά γλωσσική ποικιλία</span><span class="en">By language variety</span></h3>
+ <h3 class="sec" id="r-data"><span class="el">Δεδομένα</span><span class="en">Data</span></h3>
+ <ul class="rl" id="rl-data"></ul>
+ <h3 class="sec" id="r-models"><span class="el">Μοντέλα και εργαλεία</span><span class="en">Models and tools</span></h3>
+ <ul class="rl" id="rl-models"></ul>
+ <h3 class="sec" id="r-specs"><span class="el">Προδιαγραφές</span><span class="en">Specifications</span></h3>
+ <p style="text-align:center;margin:0 0 6px"><span class="el">Οι προδιαγραφές αφορούν τη συλλογή υλικού και τις μεταγραφές.</span><span class="en">The specifications cover data collection and transcription.</span></p>
+ <ul class="rl" id="rl-specs"></ul>
+ <h3 class="sec" id="r-vars"><span class="el">Ανά γλωσσική ποικιλία</span><span class="en">By language variety</span></h3>
  <div id="vars" class="vars"></div>
+</div></section>
 
- <h3 style="margin-top:44px"><span class="el">Δημοσιεύσεις</span><span class="en">Publications</span></h3>
- <div id="fil" class="fil" role="group" aria-label="Filter"></div>
+<style>
+#pubs{list-style:none;padding:0;margin:0}
+#pubs li{display:grid;grid-template-columns:60px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+#pubs .y{font-weight:700;font-size:19px;color:var(--redt)}
+#pubs .t{font-weight:700}
+#pubs .a,#pubs .v{font-size:16.5px;color:var(--mute)}
+</style>
+<section class="band" id="pubsec"><div class="wrap">
+ <h2><span class="el">Δημοσιεύσεις</span><span class="en">Publications</span></h2>
  <ol id="pubs"></ol>
 </div></section>
 
 <style>
-#demos{background:var(--deep);color:#fff}
-#demos a{color:#fff}
-.sv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px);align-items:center}
-.sv p{color:#d8e0ff;max-width:60ch}
-.svn{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,36px);margin:18px 0}
-.svn b{display:block;font:700 clamp(34px,5vw,52px)/1 Commissioner,sans-serif;color:#fff}
-.svn span{font-size:14px;color:#b9c4ee}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;font:600 15px "Noto Sans",sans-serif;text-decoration:none;cursor:pointer;border:1px solid #ffffff66;background:transparent;color:#fff}
-.btn.pri{background:var(--red);border-color:var(--red)}
-.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
-.screen{background:#0b1434;border:1px solid #ffffff30;border-radius:14px;overflow:hidden;aspect-ratio:16/10;display:grid;place-items:center;position:relative}
-.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
-.mock{width:88%;font:14px/1.5 "Noto Sans",sans-serif;color:#d8e0ff}
-.mock .bar{display:flex;gap:8px;margin-bottom:12px}
-.mock .q{flex:1;background:#ffffff14;border:1px solid #ffffff30;border-radius:8px;padding:10px 12px;color:#fff}
-.mock .go2{background:var(--red);border-radius:8px;padding:10px 14px;color:#fff;font-weight:600}
-.mock .row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;padding:6px 0;border-bottom:1px solid #ffffff1a}
-.mock .row b{color:#ffb3ad;font-weight:600}
-.mock .row span:first-child{text-align:right;opacity:.8}
-.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:40px}
-.app{background:#ffffff10;border:1px solid #ffffff30;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:6px}
-.app p{margin:0;color:#d8e0ff;font-size:15.5px}
-.app .btns{margin-top:auto;padding-top:12px}
-.small{font-size:13.5px;color:#b9c4ee}
-@media(max-width:860px){.sv{grid-template-columns:1fr}}
+.trylist{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:26px}
+.did{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
+.did textarea{width:100%;min-height:130px;font:18px/1.5 Roboto,sans-serif;padding:12px 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
+.ex{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.ex button{font:16px Roboto,sans-serif;min-height:44px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+#didres{list-style:none;margin:0;padding:0}
+#didres li{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3em;gap:10px;align-items:center;padding:5px 0;font-size:16.5px}
+#didres .tr{display:block;height:12px;background:var(--soft);border-radius:6px;overflow:hidden}
+#didres .fi{display:block;height:100%;background:var(--head);border-radius:6px;transition:width .3s}
+#didres li.top{font-weight:700}#didres li.top .fi{background:var(--red)}
+#didres .pc{text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
+.verdict{font:700 clamp(22px,3vw,30px)/1.2 Roboto,sans-serif;color:var(--head);margin:0 0 12px;min-height:1.2em}
+.svc{margin-top:28px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:clamp(18px,3vw,30px)}
+.svc p{margin:6px 0 0;max-width:72ch}
+#svframe{margin-top:14px;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#fff;height:min(80vh,760px);position:relative}
+#svframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#svframe p{color:#10069f;padding:24px;margin:0}
+@media(max-width:860px){.did{grid-template-columns:1fr}}
 </style>
-<section id="demos" class="band"><div class="wrap">
+<section class="band soft" id="demos"><div class="wrap">
  <h2><span class="el">Δοκιμάστε</span><span class="en">Try it</span></h2>
-
- <style>
- .did{margin-top:44px;background:#ffffff0d;border:1px solid #ffffff30;border-radius:14px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
- .did textarea{width:100%;min-height:130px;font:17px/1.5 "Noto Sans",sans-serif;padding:12px 14px;border-radius:10px;border:1px solid #ffffff55;background:#08102c;color:#fff;resize:vertical}
- .did textarea:focus-visible{outline:2px solid var(--red)}
- .ex{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
- .ex button{font:14px "Noto Sans",sans-serif;min-height:40px;padding:0 12px;border-radius:999px;border:1px solid #ffffff55;background:transparent;color:#fff;cursor:pointer}
- .ex button:focus-visible{outline:2px solid #fff}
- #didres{list-style:none;margin:0;padding:0}
- #didres li{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3em;gap:10px;align-items:center;padding:5px 0;font-size:15px}
- #didres .tr{display:block;height:12px;background:#ffffff1a;border-radius:6px;overflow:hidden}
- #didres .fi{display:block;height:100%;background:#9fb6ff;border-radius:6px;transition:width .3s}
- #didres li.top{font-weight:600}#didres li.top .fi{background:var(--red)}
- #didres .pc{text-align:right;color:#b9c4ee;font-variant-numeric:tabular-nums}
- .verdict{font:700 clamp(22px,3vw,30px)/1.2 Commissioner,sans-serif;margin:0 0 12px;min-height:1.2em}
- @media(max-width:860px){.did{grid-template-columns:1fr}}
- </style>
- <div class="did" id="did" style="margin-top:8px">
+ <div class="trylist">
+  <a class="btn" href="#did"><span class="el">Αναγνώριση διαλέκτου</span><span class="en">Dialect identifier</span></a>
+  <a class="btn" href="#svarna"><span class="el">Svarna: σώματα κειμένων</span><span class="en">Svarna: text corpora</span></a>
+ </div>
+ <div class="did" id="did">
   <div>
    <h3><span class="el">Ποια διάλεκτος είναι;</span><span class="en">Which dialect is it?</span></h3>
-   <p class="small" style="margin-top:0"><span class="el">Γράψτε ή επικολλήστε μια φράση. Το μοντέλο τρέχει εξ ολοκλήρου στον browser σας και δεν στέλνει το κείμενο πουθενά.</span><span class="en">Type or paste a sentence. The model runs entirely in your browser and sends your text nowhere.</span></p>
-   <label for="didtxt" class="small"><span class="el">Κείμενο</span><span class="en">Text</span></label>
+   <p class="note" style="margin-top:0"><span class="el">Γράψτε ή επικολλήστε μια φράση. Το μοντέλο αναγνωρίζει σε ποια από δέκα ποικιλίες είναι γραμμένη. Τρέχει εξ ολοκλήρου στον browser σας και δεν στέλνει το κείμενο πουθενά.</span><span class="en">Type or paste a sentence. The model tells which of ten varieties it is written in. It runs entirely in your browser and sends your text nowhere.</span></p>
+   <label for="didtxt" class="note"><span class="el">Κείμενο</span><span class="en">Text</span></label>
    <textarea id="didtxt" spellcheck="false"></textarea>
    <div class="ex" id="didex"></div>
   </div>
   <div aria-live="polite">
    <p class="verdict" id="didv"></p>
    <ol id="didres"></ol>
-   <p class="small" id="didnote"></p>
+   <p class="note" id="didnote"></p>
   </div>
  </div>
- <p class="small"><span class="el">Γραμμικό μοντέλο SVM με n-grams χαρακτήρων (1 έως 5) και λέξεις, εκπαιδευμένο στο GRDD+ για τις διαλέκτους και την Καθαρεύουσα. Η Κοινή Νεοελληνική έχει τον ίδιο ανώτατο αριθμό προτάσεων με κάθε διάλεκτο, μοιρασμένο ανάμεσα σε πεζό λόγο (δενδροτράπεζες UD GDT και GUD), ποίηση του Μεσοπολέμου, νεότερη λογοτεχνία και υπότιτλους από το Svarna. Σε 7.494 προτάσεις που δεν είδε στην εκπαίδευση βρίσκει τη σωστή ποικιλία στο 89% των περιπτώσεων, από 62% για τα Μανιάτικα και 69% για τα Επτανησιακά (τις δύο μικρότερες κατηγορίες) έως 100% για τα Γκρίκο. Οι προτάσεις ελέγχου προέρχονται από τις ίδιες πηγές με τα δεδομένα εκπαίδευσης, οπότε σε εντελώς νέα κείμενα η ακρίβεια θα είναι μάλλον χαμηλότερη. Οι μπάρες δείχνουν σχετική ομοιότητα με την πιο πιθανή ποικιλία.</span><span class="en">A linear SVM over character 1 to 5-grams and words, trained on GRDD+ for the dialects and Katharevousa. Standard Modern Greek has the same sentence cap as each dialect, split across prose (the UD GDT and GUD treebanks), interwar poetry, modern literature and subtitles from Svarna. On 7,494 sentences it did not see in training it picks the right variety 89% of the time, from 62% for Maniot and 69% for Heptanesian (the two smallest classes) to 100% for Griko. The test sentences come from the same sources as the training data, so on entirely new texts accuracy is likely lower. Bars show similarity relative to the most likely variety.</span></p>
- <style>
- .svc{margin-top:28px;background:#ffffff0d;border:1px solid #ffffff30;border-radius:14px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:center}
- .svc p{color:#d8e0ff;margin:6px 0 0;max-width:62ch}
- .svn{display:flex;flex-wrap:wrap;gap:clamp(14px,3vw,32px)}
- .svn b{display:block;font:700 clamp(28px,4vw,40px)/1 Commissioner,sans-serif;color:#fff}
- .svn span{font-size:14px;color:#b9c4ee}
- @media(max-width:760px){.svc{grid-template-columns:1fr}}
- </style>
- <div class="svc">
-  <div>
-   <h3 style="margin:0">Svarna</h3>
-   <p class="el">Ανοιχτό εργαλείο σωμάτων κειμένων για τη Νέα Ελληνική, στον browser, χωρίς σύνδεση. Συμφραστικοί πίνακες, συχνότητες, συνάψεις, δείκτες λόγου και σύγκριση κειμενικών ειδών σε θεσμικά, λογοτεχνικά, διαλεκτικά και ιστορικά κείμενα.</p>
-   <p class="en">An open corpus workbench for Modern Greek, in the browser, with no login. Concordances, frequencies, collocations, discourse markers and register comparison across institutional, literary, dialectal and historical texts.</p>
-   <div class="btns" style="margin-top:14px"><button class="btn pri" id="svtry" aria-expanded="false" aria-controls="svframe"><span class="el">Δοκιμάστε εδώ</span><span class="en">Try it here</span></button><a class="btn" href="https://greek-corpus-workbench.wonderfulhill-e1c9f1a0.westeurope.azurecontainerapps.io"><span class="el">Νέο παράθυρο</span><span class="en">New window</span> ↗</a><a class="btn" href="https://arxiv.org/abs/2607.00970"><span class="el">Άρθρο</span><span class="en">Paper</span></a><a class="btn" href="https://github.com/StergiosCha/SVARNA_CORPUS_APP">GitHub</a></div>
-  </div>
-  <div class="svn">
-   <div><b>507M+</b><span class="el">λέξεις</span><span class="en">words</span></div>
-   <div><b>29M</b><span class="el">προτάσεις</span><span class="en">sentences</span></div>
-   <div><b>93</b><span class="el">δείκτες λόγου</span><span class="en">discourse markers</span></div>
-  </div>
- </div>
- <style>
- #svframe{margin-top:14px;border-radius:14px;overflow:hidden;border:1px solid #ffffff30;background:#fff;height:min(80vh,760px);position:relative}
- #svframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
- #svframe p{color:#1f3a8f;padding:24px;margin:0}
- </style>
- <div id="svframe" hidden data-src="https://greek-corpus-workbench.wonderfulhill-e1c9f1a0.westeurope.azurecontainerapps.io"></div>
-
-
-</div></section>
-
-<style>
-#tools{background:var(--soft)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:20px}
-.card{background:var(--bg);border-radius:12px;padding:20px;border:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
-.card p{margin:0;font-size:15.5px;color:var(--mute)}
-.card a.go{margin-top:auto;padding-top:10px;font-weight:600}
-</style>
-<section id="tools" class="band"><div class="wrap">
- <h2><span class="el">Εργαλεία, δεδομένα και επιδείξεις</span><span class="en">Tools, data and demos</span></h2>
- <div class="cards">
-  <div class="card"><h3><span class="el">Δενδροτράπεζες UD</span><span class="en">UD treebanks</span></h3><p class="el">Δενδροτράπεζες κατά Universal Dependencies για την Κοινή (GUD), τη Λέσβο, την Ανατολική Κρήτη, τα Γκρίκο και τα Πομάκικα.</p><p class="en">Universal Dependencies treebanks for Standard Greek (GUD), Lesbos, East Cretan, Griko and Pomak.</p><a class="go" href="https://universaldependencies.org/">Universal Dependencies</a></div>
-  <div class="card"><h3><span class="el">Σώμα ομιλίας Ποντιακής</span><span class="en">Pontic speech corpus</span></h3><p class="el">Προφορικά δεδομένα της Ποντιακής με μεταγραφές και αξιολόγηση ASR βάσης.</p><p class="en">Spoken Pontic data with transcriptions and a baseline ASR evaluation.</p><a class="go" href="https://huggingface.co/datasets/ilsp/pontic-speech-corpus">Hugging Face</a></div>
-  <div class="card"><h3><span class="el">Σύνολο αξιολόγησης ASR</span><span class="en">ASR benchmark</span></h3><p class="el">Σύνολο αξιολόγησης αναγνώρισης ομιλίας για ελληνικές διαλέκτους, με επέκταση στο VarDial 2026.</p><p class="en">A speech recognition benchmark for Greek dialects, extended at VarDial 2026.</p><a class="go" href="https://www.isca-archive.org/interspeech_2024/vakirtzian24_interspeech.pdf">Interspeech 2024</a></div>
-  <div class="card"><h3>Common Voice</h3><p class="el">Αυθόρμητη ομιλία σε Κυπριακή, Αλβανική Γκεγκ και Αρβανίτικα, σε συνεργασία με τη Mozilla.</p><p class="en">Spontaneous speech in Cypriot Greek, Albanian Gheg and Arvanitika, with Mozilla.</p><a class="go" href="#collab"><span class="el">Σύνολα δεδομένων</span><span class="en">Datasets</span></a></div>
-  <div class="card"><h3>GRDD / GRDD+</h3><p class="el">Σώματα κειμένων για ελληνικές διαλέκτους. Το GRDD+ έχει 6,37 εκατ. λέξεις σε 10 ποικιλίες.</p><p class="en">Text corpora for Greek dialects. GRDD+ has 6.37M words in 10 varieties.</p><a class="go" href="https://github.com/StergiosCha/GRDD_plus">GitHub</a></div>
-  <div class="card"><h3><span class="el">Perplexity και διαλεκτική απόσταση</span><span class="en">Perplexity and dialect distance</span></h3><p class="el">Κώδικας και δεδομένα για τη μέτρηση της απόστασης οκτώ διαλέκτων από την Κοινή με το perplexity επτά γλωσσικών μοντέλων.</p><p class="en">Code and data for measuring how far eight dialects lie from Standard Greek, using the perplexity of seven language models.</p><a class="go" href="https://github.com/TurkuNLP/Greek_dialects_perplexity">GitHub</a></div>
+ <p class="note"><span class="el">Γραμμικό μοντέλο SVM με n-grams χαρακτήρων (1 έως 5) και λέξεις, εκπαιδευμένο στο GRDD+ για τις διαλέκτους και την Καθαρεύουσα. Η Κοινή Νεοελληνική έχει τον ίδιο ανώτατο αριθμό προτάσεων με κάθε διάλεκτο, μοιρασμένο ανάμεσα σε πεζό λόγο (δενδροτράπεζες UD GDT και GUD), ποίηση του Μεσοπολέμου, νεότερη λογοτεχνία και υπότιτλους από το Svarna. Σε 7.494 προτάσεις που δεν είδε στην εκπαίδευση βρίσκει τη σωστή ποικιλία στο 89% των περιπτώσεων, από 62% για τα Μανιάτικα και 69% για τα Επτανησιακά (τις δύο μικρότερες κατηγορίες) έως 100% για τα Γκρίκο. Οι προτάσεις ελέγχου προέρχονται από τις ίδιες πηγές με τα δεδομένα εκπαίδευσης, οπότε σε εντελώς νέα κείμενα η ακρίβεια θα είναι μάλλον χαμηλότερη. Οι μπάρες δείχνουν σχετική ομοιότητα με την πιο πιθανή ποικιλία.</span><span class="en">A linear SVM over character 1 to 5-grams and words, trained on GRDD+ for the dialects and Katharevousa. Standard Modern Greek has the same sentence cap as each dialect, split across prose (the UD GDT and GUD treebanks), interwar poetry, modern literature and subtitles from Svarna. On 7,494 sentences it did not see in training it picks the right variety 89% of the time, from 62% for Maniot and 69% for Heptanesian (the two smallest classes) to 100% for Griko. The test sentences come from the same sources as the training data, so on entirely new texts accuracy is likely lower. Bars show similarity relative to the most likely variety.</span></p>
+ <div class="svc" id="svarna">
+  <h3 style="margin:0">Svarna</h3>
+  <p class="el">Ανοιχτό εργαλείο σωμάτων κειμένων για τη Νέα Ελληνική, στον browser, χωρίς σύνδεση. Περιλαμβάνει διαλεκτικό σώμα κειμένων 547 χιλ. προτάσεων, μαζί με θεσμικά, λογοτεχνικά και ιστορικά κείμενα. Δίνει συμφραστικούς πίνακες, συχνότητες, συνάψεις και σύγκριση κειμενικών ειδών.</p>
+  <p class="en">An open corpus workbench for Modern Greek, in the browser, with no login. It includes a dialectal corpus of 547 thousand sentences, alongside institutional, literary and historical texts. It gives concordances, frequencies, collocations and register comparison.</p>
+  <div class="btns" style="margin-top:14px"><button class="btn pri" id="svtry" aria-expanded="false" aria-controls="svframe"><span class="el">Δοκιμάστε εδώ</span><span class="en">Try it here</span></button><a class="btn" href="https://greek-corpus-workbench.wonderfulhill-e1c9f1a0.westeurope.azurecontainerapps.io"><span class="el">Νέο παράθυρο</span><span class="en">New window</span> ↗</a><a class="btn" href="https://arxiv.org/abs/2607.00970"><span class="el">Άρθρο</span><span class="en">Paper</span></a><a class="btn" href="https://github.com/StergiosCha/SVARNA_CORPUS_APP">GitHub</a></div>
+  <div id="svframe" hidden data-src="https://greek-corpus-workbench.wonderfulhill-e1c9f1a0.westeurope.azurecontainerapps.io"></div>
  </div>
 </div></section>
 
 <style>
-.dial{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:start}
-.dial img.ph{border-radius:14px;aspect-ratio:3/4;object-fit:cover;width:100%}
-.big{display:flex;gap:clamp(16px,4vw,40px);flex-wrap:wrap;margin:18px 0}
-.big b{display:block;font:700 clamp(40px,6vw,60px)/1 Commissioner,sans-serif;color:var(--blue)}
-:root[data-theme=dark] .big b{color:#9fb6ff}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .big b{color:#9fb6ff}}
-.big span{font-size:14px;color:var(--mute)}
-.map{margin:34px 0 0;background:#fff;border-radius:14px;padding:8px;border:1px solid var(--line)}
-.map figcaption{color:#4a5373;font-size:13px;padding:4px 8px}
-.when{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
-.when li{background:var(--soft);border-radius:10px;padding:14px}
-.when b{display:block;color:var(--red);font-family:Commissioner,sans-serif}
-@media(max-width:820px){.dial{grid-template-columns:1fr}.dial img.ph{aspect-ratio:4/3}}
+.el2{list-style:none;margin:0;padding:0}
+.el2>li{padding:15px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:4px 24px}
+.el2 .d{font-weight:700;color:var(--redt)}
+.el2 p{margin:0 0 .5em}.el2 p:last-child{margin:0}
+.el2 b.t{color:var(--head);font-size:19px}
+.el2 ul{margin:4px 0;padding-left:20px}
+.evph{margin:10px 0 4px;max-width:520px}.evph img{border-radius:10px;height:auto}.evph.tall{max-width:300px}
+.dmap{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;margin:10px 0 4px}.dmap img{height:auto}
+@media(max-width:760px){.el2>li{grid-template-columns:1fr}}
 </style>
-<section id="events" class="band"><div class="wrap">
+<section class="band" id="events"><div class="wrap">
  <h2><span class="el">Διοργανώσεις</span><span class="en">Events</span></h2>
- <div class="dial">
-  <img class="ph" src="dialres.jpg" alt="Συμμετέχοντες του DialRes 2026" loading="lazy" width="1050" height="1400">
-  <div>
-   <h3>DialRes @ LREC 2026: Dialects in NLP, A Resource Perspective</h3>
-   <p class="date"><span class="el">16 Μαΐου 2026, Πάλμα ντε Μαγιόρκα</span><span class="en">16 May 2026, Palma de Mallorca</span></p>
-   <p class="el">Το Ε.Κ. ΑΘΗΝΑ και το George Mason University διοργάνωσαν για πρώτη φορά το εργαστήριο DialRes στο συνέδριο LREC 2026, με έμφαση στη δημιουργία και την αξιολόγηση διαλεκτικών γλωσσικών πόρων. Το DialRes υποστηρίχθηκε από τη δράση <a href="https://unidive.lisn.upsaclay.fr/">UniDive COST Action CA21167</a> και τη μονάδα ΑΡΧΙΜΗΔΗΣ. Προσκεκλημένη ομιλήτρια ήταν η Καθ. Barbara Plank (LMU Munich, Visiting Professor στο ITU Copenhagen).</p>
-   <p class="en">ATHENA RC and George Mason University organised the first edition of DialRes, co-located with LREC 2026, with a focus on creating and evaluating dialectal resources. DialRes was endorsed by <a href="https://unidive.lisn.upsaclay.fr/">UniDive COST Action CA21167</a> and ARCHIMEDES/ATHENA RC. Prof. Barbara Plank (LMU Munich, Visiting Professor at ITU Copenhagen) gave the invited talk.</p>
-   <div class="big">
-    <div><b>43</b><span class="el">υποβολές</span><span class="en">submissions</span></div>
-    <div><b>35</b><span class="el">δεκτές εργασίες</span><span class="en">accepted papers</span></div>
-    <div><b>70</b><span class="el">συμμετέχοντες</span><span class="en">participants</span></div>
-   </div>
-   <p class="el">Οι εργασίες κάλυψαν ζωντανές και ιστορικές ποικιλίες από σχεδόν όλες τις ηπείρους, από τη συλλογή προφορικών και γραπτών πόρων (σώματα κειμένων, δενδροτράπεζες UD, σύνολα αξιολόγησης, βάσεις δεδομένων) έως τη διαλεκτομετρία και την ταξινόμηση διαλέκτων, συχνά με ASR, νευρωνική συντακτική ανάλυση και Μεγάλα Γλωσσικά Μοντέλα.</p>
-   <p class="en">Papers covered living and historical varieties from nearly every continent, from collecting oral and written resources (corpora, UD treebanks, benchmarks, databases) to dialectometry and dialect classification, often with ASR, neural parsing and Large Language Models.</p>
-   <p><a href="https://dialres.github.io/dialres/index.html"><span class="el">Ιστότοπος DialRes</span><span class="en">DialRes website</span></a> · <a href="http://lrec.elra.info/conference/2026/workshop/dialres"><span class="el">Πρακτικά</span><span class="en">Proceedings</span></a></p>
-  </div>
- </div>
- <figure class="map"><img src="map.png" alt="Χάρτης των γλωσσικών ποικιλιών των εργασιών του DialRes 2026" loading="lazy" width="1400" height="875"><figcaption><span class="el">Οι γλωσσικές ποικιλίες των εργασιών του DialRes 2026</span><span class="en">Language varieties covered by DialRes 2026 papers</span></figcaption></figure>
 
- <h3 style="margin-top:44px"><span class="el">Βιωματικά εργαστήρια για φοιτητές ανθρωπιστικών επιστημών</span><span class="en">Hands-on workshops for humanities students</span></h3>
- <ul class="when">
-  <li><b><span class="el">6 Μαΐου 2025</span><span class="en">6 May 2025</span></b><span class="el">Δημοκρίτειο Πανεπιστήμιο Θράκης</span><span class="en">Democritus University of Thrace</span></li>
-  <li><b><span class="el">19 Μαΐου 2025</span><span class="en">19 May 2025</span></b><span class="el">Πανεπιστήμιο Αιγαίου, Ρόδος</span><span class="en">University of the Aegean, Rhodes</span></li>
-  <li><b><span class="el">22 Μαΐου 2025</span><span class="en">22 May 2025</span></b><span class="el">ΕΚΠΑ, Αθήνα</span><span class="en">National and Kapodistrian University of Athens</span></li>
-  <li><b><span class="el">14 Ιουνίου 2025</span><span class="en">14 June 2025</span></b><span class="el">ΑΠΘ, Θεσσαλονίκη</span><span class="en">Aristotle University of Thessaloniki</span></li>
- </ul>
- <p class="el">Οι συμμετέχοντες γνώρισαν εφαρμογές της Τεχνητής Νοημοσύνης στη μεταγραφή ομιλίας και την ανάλυση κειμένου με νευρωνικά δίκτυα και Μεγάλα Γλωσσικά Μοντέλα, πειραματίστηκαν με σύγχρονα εργαλεία και εξοικειώθηκαν με τις βασικές αρχές των γλωσσικών μοντέλων. Τα εργαστήρια υποστηρίχθηκαν από τη μονάδα ΑΡΧΙΜΗΔΗΣ και υλοποιήθηκαν από τους Στέλλα Μαρκαντωνάτου, Βίβιαν Στάμου, Σταύρο Μπόμπολα, Αντώνη Δημάκη, Χριστίνα Χριστοδούλου και Αλεξάνδρα Ρουσοπούλου. <a href="https://www.del.auth.gr/files/thessaloniki.%CE%91%CE%99.pdf">Υλικό των εργαστηρίων</a></p>
- <p class="en">Participants explored AI applications in speech transcription and text analysis with neural networks and Large Language Models, tried current language processing tools and learned the basic principles behind language models. The workshops were supported by ARCHIMEDES/ATHENA RC and delivered by Stella Markantonatou, Vivian Stamou, Stavros Bompolas, Antonis Dimakis, Christina Christodoulou and Alexandra Roussopoulou. <a href="https://www.del.auth.gr/files/thessaloniki.%CE%91%CE%99.pdf">Workshop materials</a></p>
-
- <h3 style="margin-top:36px"><span class="el">Επικοινωνία της επιστήμης</span><span class="en">Science communication</span></h3>
- <ul class="when">
-  <li><b><span class="el">18 Μαΐου 2025, TEDxEleusis</span><span class="en">18 May 2025, TEDxEleusis</span></b><span class="el">Εργαστήριο «The Lasting Echo: How sounds shape the future of endangered languages», από τους Βίβιαν Στάμου, Σταύρο Μπόμπολα και Αντώνη Δημάκη.</span><span class="en">Workshop "The Lasting Echo: How sounds shape the future of endangered languages", by Vivian Stamou, Stavros Bompolas and Antonis Dimakis.</span> <a href="https://archimedesai.gr/en/news/archimedes-researchers-at-tedxeleusis-2025"><span class="el">Περισσότερα</span><span class="en">More</span></a></li>
-  <li><b><span class="el">21 Δεκεμβρίου 2025, Athens Science Festival</span><span class="en">21 December 2025, Athens Science Festival</span></b><span class="el">«Ίντα λαλείς;»: η Τεχνητή Νοημοσύνη μαθαίνει ελληνικές διαλέκτους. Διαδραστική δράση για ηλικίες 12+, στο Ωδείο Αθηνών, στο πλαίσιο της συμμετοχής του Ε.Κ. ΑΘΗΝΑ.</span><span class="en">"Ίντα λαλείς;": AI learns Greek dialects. An interactive session for ages 12+ at the Athens Conservatoire, part of ATHENA RC's programme at the festival.</span> <a href="https://www.athenarc.gr/el/events/ereynitiko-kentro-athina-sto-athens-science-festival"><span class="el">Περισσότερα</span><span class="en">More</span></a></li>
+ <h3 class="sec" style="margin-top:0"><span class="el">Επιστημονικά εργαστήρια</span><span class="en">Scientific workshops</span></h3>
+ <ul class="el2">
+  <li><span class="d"><span class="el">16 Μαΐου 2026, Πάλμα ντε Μαγιόρκα</span><span class="en">16 May 2026, Palma de Mallorca</span></span><div>
+   <p><b class="t">DialRes @ LREC 2026: Dialects in NLP, A Resource Perspective</b></p>
+   <p class="el">Το Ε.Κ. ΑΘΗΝΑ και το George Mason University διοργάνωσαν για πρώτη φορά το εργαστήριο DialRes στο συνέδριο LREC 2026, με έμφαση στη δημιουργία και την αξιολόγηση διαλεκτικών γλωσσικών πόρων. Υποβλήθηκαν 43 εργασίες, έγιναν δεκτές 35 και συμμετείχαν 70 άτομα. Το DialRes υποστηρίχθηκε από τη δράση <a href="https://unidive.lisn.upsaclay.fr/">UniDive COST Action CA21167</a> και τη μονάδα ΑΡΧΙΜΗΔΗΣ. Προσκεκλημένη ομιλήτρια ήταν η Καθ. Barbara Plank (LMU Munich, Visiting Professor στο ITU Copenhagen).</p>
+   <p class="en">ATHENA RC and George Mason University organised the first edition of DialRes, co-located with LREC 2026, with a focus on creating and evaluating dialectal resources. There were 43 submissions, 35 accepted papers and 70 participants. DialRes was endorsed by <a href="https://unidive.lisn.upsaclay.fr/">UniDive COST Action CA21167</a> and ARCHIMEDES/ATHENA RC. Prof. Barbara Plank (LMU Munich, Visiting Professor at ITU Copenhagen) gave the invited talk.</p>
+   <p><a href="https://dialres.github.io/dialres/"><span class="el">Ιστότοπος</span><span class="en">Website</span></a> · <a href="https://lrec.elra.info/conference/2026/workshop/dialres"><span class="el">Πρακτικά</span><span class="en">Proceedings</span></a> · <a href="https://dialres.github.io/dialres/DialRes-2026-bplank.pdf"><span class="el">Ομιλία της Barbara Plank</span><span class="en">Barbara Plank's talk</span></a></p>
+   <figure class="evph tall" style="margin-inline:0"><img src="dialres.jpg" alt="Συμμετέχοντες του DialRes 2026" loading="lazy" width="1050" height="1400"></figure>
+   <figure class="dmap" style="margin-inline:0"><img src="map.png" alt="Χάρτης των γλωσσικών ποικιλιών των εργασιών του DialRes 2026" loading="lazy" width="1400" height="875"></figure>
+   <p class="note"><span class="el">DialRes 2026: οι γλωσσικές ποικιλίες που εξετάζουν οι εργασίες του εργαστηρίου.</span><span class="en">DialRes 2026: the language varieties studied in the workshop's papers.</span></p>
+  </div></li>
  </ul>
 
- <h3 style="margin-top:36px"><span class="el">Στα μέσα ενημέρωσης</span><span class="en">In the media</span></h3>
- <p><a href="https://www.kathimerini.gr/culture/564064645/diasozontas-tin-ntopiolalia-me-ai/">«Διασώζοντας την ντοπιολαλιά με ΑΙ»</a> <span class="el">Η Καθημερινή, 8 Φεβρουαρίου 2026</span><span class="en">(Saving dialectal speech with AI), Kathimerini, 8 February 2026</span></p>
+ <h3 class="sec"><span class="el">Βιωματικά εργαστήρια και εκπαιδευτικές δράσεις</span><span class="en">Hands-on workshops and training</span></h3>
+ <ul class="el2">
+  <li><span class="d"><span class="el">24 Σεπτεμβρίου 2026</span><span class="en">24 September 2026</span></span><div>
+   <p class="el">Θερινό σχολείο «Language Technology and Artificial Intelligence for Digital Humanities», CLARIN:EL και ΙΕΛ/Ε.Κ. ΑΘΗΝΑ, Αθήνα, 21–25 Σεπτεμβρίου 2026</p>
+   <p class="en">Summer school "Language Technology and Artificial Intelligence for Digital Humanities", CLARIN:EL and ILSP/ATHENA RC, Athens, 21–25 September 2026</p>
+   <ul class="el"><li>«AI Applications for Language Analysis»: ομιλία και πρακτική άσκηση (hands-on), Στέργιος Χατζηκυριακίδης</li><li>«AI and low-resource language varieties»: ομιλία, Στέλλα Μαρκαντωνάτου, Σταύρος Μπόμπολας, Βίβιαν Στάμου και Αντώνης Δημάκης</li></ul>
+   <ul class="en"><li>"AI Applications for Language Analysis": talk and hands-on session, Stergios Chatzikyriakidis</li><li>"AI and low-resource language varieties": talk, Stella Markantonatou, Stavros Bompolas, Vivian Stamou and Antonis Dimakis</li></ul>
+   <p><a href="https://atrium-athenarc.github.io/atrium-summer-school-2026/programme"><span class="el">Πρόγραμμα</span><span class="en">Programme</span></a></p>
+  </div></li>
+  <li><span class="d"><span class="el">Μάιος και Ιούνιος 2025</span><span class="en">May and June 2025</span></span><div>
+   <p class="el">Βιωματικά εργαστήρια για φοιτητές ανθρωπιστικών επιστημών: Δημοκρίτειο Πανεπιστήμιο Θράκης (6 Μαΐου), Πανεπιστήμιο Αιγαίου στη Ρόδο (19 Μαΐου), ΕΚΠΑ (22 Μαΐου) και ΑΠΘ (14 Ιουνίου). Οι συμμετέχοντες γνώρισαν εφαρμογές της Τεχνητής Νοημοσύνης στη μεταγραφή ομιλίας και την ανάλυση κειμένου και πειραματίστηκαν με σύγχρονα εργαλεία. Τα εργαστήρια υποστηρίχθηκαν από τη μονάδα ΑΡΧΙΜΗΔΗΣ και υλοποιήθηκαν από τους Στέλλα Μαρκαντωνάτου, Βίβιαν Στάμου, Σταύρο Μπόμπολα, Αντώνη Δημάκη, Χριστίνα Χριστοδούλου και Αλεξάνδρα Ρουσοπούλου.</p>
+   <p class="en">Hands-on workshops for humanities students: Democritus University of Thrace (6 May), University of the Aegean in Rhodes (19 May), National and Kapodistrian University of Athens (22 May) and Aristotle University of Thessaloniki (14 June). Participants explored AI applications in speech transcription and text analysis and tried current tools. The workshops were supported by ARCHIMEDES/ATHENA RC and delivered by Stella Markantonatou, Vivian Stamou, Stavros Bompolas, Antonis Dimakis, Christina Christodoulou and Alexandra Roussopoulou.</p>
+   <figure class="evph" style="margin-inline:0"><img src="workshops.jpg" alt="Μέλη της ομάδας σε βιωματικό εργαστήριο του Ε.Κ. ΑΘΗΝΑ" loading="lazy" width="1280" height="720"></figure>
+   <p><a href="https://www.del.auth.gr/files/thessaloniki.%CE%91%CE%99.pdf"><span class="el">Υλικό των εργαστηρίων</span><span class="en">Workshop materials</span></a></p>
+  </div></li>
+ </ul>
+
+ <h3 class="sec"><span class="el">Επικοινωνία της επιστήμης</span><span class="en">Science communication</span></h3>
+ <ul class="el2">
+  <li><span class="d"><span class="el">18 Μαΐου 2025, TEDxEleusis</span><span class="en">18 May 2025, TEDxEleusis</span></span><div><p><span class="el">Εργαστήριο «The Lasting Echo: How sounds shape the future of endangered languages», από τους Βίβιαν Στάμου, Σταύρο Μπόμπολα και Αντώνη Δημάκη.</span><span class="en">Workshop "The Lasting Echo: How sounds shape the future of endangered languages", by Vivian Stamou, Stavros Bompolas and Antonis Dimakis.</span> <a href="https://archimedesai.gr/en/news/archimedes-researchers-at-tedxeleusis-2025"><span class="el">Περισσότερα</span><span class="en">More</span></a> · <a href="https://www.facebook.com/61570148782122/posts/the-lasting-echo-%CE%BF-%CE%B1%CE%BD%CF%84%CF%8E%CE%BD%CE%B7%CF%82-%CE%B4%CE%B7%CE%BC%CE%AC%CE%BA%CE%B7%CF%82-%CE%B7-%CE%B2%CE%AF%CE%B2%CE%B9%CE%B1%CE%BD-%CF%83%CF%84%CE%AC%CE%BC%CE%BF%CF%85-vistamou-%CE%BA%CE%B1%CE%B9-%CE%BF-%CF%83%CF%84%CE%B1%CF%8D%CF%81%CE%BF%CF%82-%CE%BC%CF%80%CF%8C%CE%BC%CF%80%CE%BF/122134363910671626/">Facebook</a></p></div></li>
+  <li><span class="d"><span class="el">21 Νοεμβρίου 2025, Good Stories Summit 2025</span><span class="en">21 November 2025, Good Stories Summit 2025</span></span><div><p><span class="el">Ομιλία του Σταύρου Μπόμπολα για την εργασία που γίνεται στο ΕΚ Αθηνά σχετικά με την τεκμηρίωση και τη μελέτη των Νεοελληνικών Διαλέκτων με τη χρήση της Τεχνητής Νοημοσύνης. Ωδείο Αθηνών.</span><span class="en">Talk by Stavros Bompolas on the work done at ATHENA RC on documenting and studying the Modern Greek dialects with Artificial Intelligence. Athens Conservatoire.</span> <a href="https://goodstoriessummit.gr/gss2025/"><span class="el">Περισσότερα</span><span class="en">More</span></a></p></div></li>
+  <li><span class="d"><span class="el">21 Δεκεμβρίου 2025, Athens Science Festival</span><span class="en">21 December 2025, Athens Science Festival</span></span><div><p><span class="el">«Ίντα λαλείς;»: η Τεχνητή Νοημοσύνη μαθαίνει ελληνικές διαλέκτους. Διαδραστική δράση για ηλικίες 12+, στο Ωδείο Αθηνών, στο πλαίσιο της συμμετοχής του Ε.Κ. ΑΘΗΝΑ.</span><span class="en">"Ίντα λαλείς;": AI learns Greek dialects. An interactive session for ages 12+ at the Athens Conservatoire, part of ATHENA RC's programme at the festival.</span> <a href="https://www.athenarc.gr/el/events/ereynitiko-kentro-athina-sto-athens-science-festival"><span class="el">Περισσότερα</span><span class="en">More</span></a></p></div></li>
+ </ul>
+
+ <h3 class="sec"><span class="el">Στα μέσα ενημέρωσης</span><span class="en">In the media</span></h3>
+ <ul class="el2">
+  <li><span class="d"><span class="el">30 Δεκεμβρίου 2026</span><span class="en">30 December 2026</span></span><div><p><a href="https://www.kathimerini.gr/society/reportaz/564617599/oi-lexeis-poy-den-xerei-akomi-i-techniti-noimosyni/">«Οι λέξεις που δεν ξέρει ακόμη η τεχνητή νοημοσύνη»</a><span class="el">, Η Καθημερινή</span><span class="en"> (The words artificial intelligence does not know yet), Kathimerini</span></p></div></li>
+  <li><span class="d"><span class="el">8 Φεβρουαρίου 2026</span><span class="en">8 February 2026</span></span><div><p><a href="https://www.kathimerini.gr/culture/564064645/diasozontas-tin-ntopiolalia-me-ai/">«Διασώζοντας την ντοπιολαλιά με ΑΙ»</a><span class="el">, Η Καθημερινή</span><span class="en"> (Saving dialectal speech with AI), Kathimerini</span></p></div></li>
+ </ul>
 </div></section>
 
-<style>
-#collab{background:var(--deep);color:#fff}
-#collab a{color:#fff}
-#collab .cards .card{background:#ffffff10;border-color:#ffffff30;color:#fff}
-#collab .card p{color:#d8e0ff}
-#collab .k{font-size:13px;color:#ffb3ad;font-weight:600}
-</style>
-<section id="collab" class="band"><div class="wrap">
+<section class="band soft" id="collab"><div class="wrap">
  <h2><span class="el">Συνεργασίες και έργα</span><span class="en">Collaborations and projects</span></h2>
- <div class="cards">
-  <div class="card"><span class="k">LINGUA / Microsoft</span><h3><span class="el">ΛΑΛΙΕΣ (2026–2027)</span><span class="en">LALIES (2026–2027)</span></h3><p class="el">Το έργο του ΙΕΛ υποστηρίζεται από το <a href="https://www.microsoft.com/en-us/research/academic-program/lingua-expanding-europes-voices-in-ai/">LINGUA: Expanding Europe's Voices in AI</a> με υπολογιστικούς πόρους Azure, για πόρους και εργαλεία από προφορικό και γραπτό υλικό των διαλέκτων της Απεράθου, της Κύπρου και της Κεφαλονιάς.</p><p class="en">This ILSP project is supported by <a href="https://www.microsoft.com/en-us/research/academic-program/lingua-expanding-europes-voices-in-ai/">LINGUA: Expanding Europe's Voices in AI</a> with Azure compute, to build resources and tools from spoken and written material of the dialects of Apeiranthos, Cyprus and Kefalonia.</p><p style="font-size:14px">Markantonatou, Bompolas, Paraskevopoulos, Tsoukala, Katsouros, Anastasopoulos. <i>LALIES: Resources for the Endangered Dialects of Greece.</i> Lingua Community Gathering, Strasbourg, 15–16 June 2026.</p></div>
-  <div class="card"><span class="k">LINGUA / Microsoft</span><h3>CoDAG</h3><p class="el">Computational Dialectal Atlas of Greek: ψηφιοποίηση με OCR διαλεκτικών βιβλίων και γλωσσαρίων, μοντέλα προσαρμοσμένα σε κάθε διάλεκτο και το Διαλεκτόφωνο.</p><p class="en">Computational Dialectal Atlas of Greek: OCR digitisation of dialect books and glossaries, models adapted to each dialect, and Dialektofono.</p></div>
-  <div class="card"><span class="k">Mozilla Data Collective</span><h3>Common Voice Spontaneous Speech 4.0 (2025)</h3><p class="el">Σε συνεργασία με τη Mozilla, η μονάδα ΑΡΧΙΜΗΔΗΣ και το ΙΕΛ συνέλεξαν προφορικά δεδομένα για:</p><p class="en">With Mozilla, ARCHIMEDES and ILSP collected spoken data for:</p><p><a href="https://mozilladatacollective.com/datasets/cmqi2ixuj006gmf075elve53t"><span class="el">Κυπριακή</span><span class="en">Cypriot Greek</span></a> · <a href="https://mozilladatacollective.com/datasets/cmqi2ikzm006cmf07yam3i21d"><span class="el">Αλβανική Γκεγκ</span><span class="en">Albanian Gheg</span></a> · <a href="https://mozilladatacollective.com/datasets/cmqi2adru004ymf07gpvavy84"><span class="el">Αρβανίτικα</span><span class="en">Arvanitika</span></a></p></div>
- </div>
+ <ul class="el2">
+  <li><b class="t"><span class="el">ElevenLabs: η κρητική διάλεκτος στην Τεχνητή Νοημοσύνη</span><span class="en">ElevenLabs: the Cretan dialect in Artificial Intelligence</span></b><div>
+   <p class="el">Το ΙΕΛ συνεργάζεται με την ElevenLabs για την κρητική διάλεκτο. Η ερευνητική ομάδα ταξίδεψε σε διάφορες περιοχές της Κρήτης και κατέγραψε αυθόρμητες συζητήσεις, ιστορίες και μαντινάδες από ομιλητές και ομιλήτριες. Στόχος είναι η ανάπτυξη μοντέλων αναγνώρισης (speech-to-text) και σύνθεσης ομιλίας (text-to-speech), η διάθεση ανοιχτών γλωσσικών πόρων και μια πρότυπη μεθοδολογία για την καταγραφή και άλλων νεοελληνικών διαλέκτων.</p>
+   <p class="en">ILSP works with ElevenLabs on the Cretan dialect. The research team travelled to different parts of Crete and recorded spontaneous conversations, stories and mantinades from speakers. The aim is to develop speech recognition (speech-to-text) and speech synthesis (text-to-speech) models, to release open language resources, and to set a model methodology for recording other Modern Greek dialects as well.</p>
+  </div></li>
+  <li><b class="t"><span class="el">ΛΑΛΙΕΣ: πόροι για τις απειλούμενες διαλέκτους της Ελλάδας (2026–2027)</span><span class="en">LALIES: resources for the endangered dialects of Greece (2026–2027)</span></b><div>
+   <div class="el"><p>Το έργο του ΙΕΛ υποστηρίζεται από το πρόγραμμα <a href="https://www.microsoft.com/en-us/research/academic-program/lingua-expanding-europes-voices-in-ai/">LINGUA</a> της Microsoft με υπολογιστικούς πόρους Azure. Καλύπτει την Κυπριακή, την Κρητική, τα Απεραθίτικα και τα Κεφαλονίτικα.</p>
+   <p>Για την Κυπριακή αναπτύσσονται διανυσματικές αναπαραστάσεις (embeddings), συνθετικά δεδομένα με Μεγάλα Γλωσσικά Μοντέλα, δενδροτράπεζα UD με μεταφορά γνώσης από την Κοινή Νεοελληνική και μορφοσυντακτικά μοντέλα αυτόματης ανάλυσης, σε συνεργασία με το Πανεπιστήμιο Κύπρου. Για τις υπόλοιπες διαλέκτους, φυσικοί ομιλητές και ομιλήτριες συλλέγουν με έρευνα πεδίου αφηγήσεις και αναγνώσεις, και αναπτύσσονται παράλληλα σώματα κειμένων με την Κοινή Νεοελληνική και συστήματα αναγνώρισης.</p>
+   <p>Τα δεδομένα, οι προδιαγραφές και τα εργαλεία θα είναι ανοιχτά διαθέσιμα.</p></div>
+   <div class="en"><p>The ILSP project is supported by Microsoft's <a href="https://www.microsoft.com/en-us/research/academic-program/lingua-expanding-europes-voices-in-ai/">LINGUA</a> programme with Azure compute. It covers Cypriot, Cretan, Aperathiot and Cephalonian.</p>
+   <p>For Cypriot the project develops embeddings, synthetic data with Large Language Models, a UD treebank through knowledge transfer from Standard Modern Greek, and morphosyntactic models for automatic analysis, in collaboration with the University of Cyprus. For the other dialects, native speakers collect narratives and readings through fieldwork, and parallel corpora with Standard Modern Greek and recognition systems are developed.</p>
+   <p>The data, specifications and tools will be openly available.</p></div>
+   <p class="note">Markantonatou, Bompolas, Paraskevopoulos, Tsoukala, Katsouros, Anastasopoulos. <i>LALIES: Resources for the Endangered Dialects of Greece.</i> Lingua Community Gathering, Strasbourg, 15–16 June 2026.</p>
+  </div></li>
+  <li><b class="t">CoDAG: Computational Dialectal Atlas of Greek</b><div>
+   <p class="el">Υποστηρίζεται από το πρόγραμμα <a href="https://www.microsoft.com/en-us/research/academic-program/lingua-expanding-europes-voices-in-ai/">LINGUA</a> της Microsoft. Ψηφιοποίηση με OCR διαλεκτικών βιβλίων και γλωσσαρίων και μοντέλα προσαρμοσμένα σε κάθε διάλεκτο.</p>
+   <p class="en">Supported by Microsoft's <a href="https://www.microsoft.com/en-us/research/academic-program/lingua-expanding-europes-voices-in-ai/">LINGUA</a> programme. OCR digitisation of dialect books and glossaries, and models adapted to each dialect.</p>
+  </div></li>
+  <li><b class="t">Mozilla Data Collective: Common Voice Spontaneous Speech 4.0 (2025)</b><div>
+   <p><span class="el">Σε συνεργασία με τη Mozilla, η μονάδα ΑΡΧΙΜΗΔΗΣ και το ΙΕΛ συνέλεξαν προφορικά δεδομένα για:</span><span class="en">With Mozilla, ARCHIMEDES and ILSP collected spoken data for:</span> <a href="https://mozilladatacollective.com/datasets/cmqi2ixuj006gmf075elve53t"><span class="el">Κυπριακή</span><span class="en">Cypriot Greek</span></a> · <a href="https://mozilladatacollective.com/datasets/cmqi2ikzm006cmf07yam3i21d"><span class="el">Αλβανική Γκεγκ</span><span class="en">Albanian Gheg</span></a> · <a href="https://mozilladatacollective.com/datasets/cmqi2adru004ymf07gpvavy84"><span class="el">Αρβανίτικα</span><span class="en">Arvanitika</span></a></p>
+  </div></li>
+ </ul>
+ <h3 class="sec"><span class="el">Συλλογικότητες για τις διαλέκτους</span><span class="en">Communities working on dialects</span></h3>
+ <ul class="el2">
+  <li><b class="t">DialRes</b><div><p><span class="el">Εργαστήριο για τους διαλεκτικούς γλωσσικούς πόρους.</span><span class="en">Workshop on dialectal language resources.</span> <a href="https://dialres.github.io/dialres/">DialRes 2026</a></p></div></li>
+  <li><b class="t">SIGVAR</b><div><p>ACL Special Interest Group on Similar Languages, Varieties, and Dialects. <a href="https://aclsigvar.org/">aclsigvar.org</a></p></div></li>
+  <li><b class="t">variation-aware-NLP</b><div><p><span class="el">Χώρος συζήτησης στο Slack.</span><span class="en">Slack workspace.</span> <a href="https://varnlpworkspace.slack.com">varnlpworkspace.slack.com</a></p></div></li>
+ </ul>
 </div></section>
 
 <style>
-.join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,28px);margin-top:20px}
-.join>div{border-radius:14px;padding:clamp(20px,3vw,30px);background:var(--soft)}
-.join>div:first-child{background:var(--red);color:#fff}
-.join>div:first-child a{color:#fff}
-.join ul{padding-left:18px;margin:8px 0}
-.join li{margin:5px 0}
-.mail{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-weight:600}
-.note{font-size:14px;color:var(--mute)}
-.join>div:first-child .note{color:#ffe1de}
+.join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.4vw,24px)}
+.join>div{border-radius:10px;padding:clamp(18px,2.6vw,28px);background:var(--soft)}
+.join ul{padding-left:20px;margin:8px 0}.join li{margin:5px 0}
+.mail{display:block;margin-top:10px;font-weight:500;overflow-wrap:anywhere}
 @media(max-width:760px){.join{grid-template-columns:1fr}}
 </style>
-<section id="join" class="band"><div class="wrap">
+<section class="band" id="join"><div class="wrap">
  <h2><span class="el">Συμμετέχετε</span><span class="en">Get involved</span></h2>
- <p class="lead"><span class="el">Οι διάλεκτοι ζουν στους ομιλητές τους. Χωρίς ομιλητές, κοινότητες και βιβλιοθήκες δεν υπάρχουν δεδομένα.</span><span class="en">Dialects live in their speakers. Without speakers, communities and libraries there is no data.</span></p>
  <div class="join">
   <div>
    <h3><span class="el">Μιλάτε διάλεκτο;</span><span class="en">Do you speak a dialect?</span></h3>
-   <ul class="el"><li>Ηχογραφήστε ή γράψτε κείμενα στη δική σας ποικιλία.</li><li>Μεταφέρετε διαλεκτικά αποσπάσματα στην Κοινή Νεοελληνική. Ζητούνται ιδιαίτερα ομιλητές της Ποντιακής και των βόρειων ιδιωμάτων.</li><li>Αξιολογήστε κείμενα που παράγουν γλωσσικά μοντέλα.</li></ul>
-   <ul class="en"><li>Record or write texts in your own variety.</li><li>Render dialect passages into Standard Modern Greek. Speakers of Pontic and Northern varieties are especially needed.</li><li>Rate texts produced by language models.</li></ul>
-   <a class="mail" href="https://stergioscha.github.io/Dialect_Trans/"><span class="el">Ξεκινήστε τη μετάφραση αποσπασμάτων</span><span class="en">Start rendering passages</span> →</a>
-   <p class="note"><span class="el">Η συμμετοχή γίνεται με ενημερωμένη συναίνεση. Τα στοιχεία των ομιλητών ψευδωνυμοποιούνται και κάθε υλικό αφαιρείται κατόπιν αιτήματος σε όποιον από τους υπεύθυνους επικοινωνίας.</span><span class="en">Participation is by informed consent. Speaker details are pseudonymised and any material is removed on request to any of the contacts.</span></p>
+   <p class="el">Η φόρμα για την υποβολή υλικού ετοιμάζεται, μαζί με το κείμενο συναίνεσης και τις οδηγίες. Ως τότε, γράψτε μας.</p>
+   <p class="en">The form for submitting material is being prepared, together with the consent text and instructions. Until then, write to us.</p>
+   <a class="mail" href="#contact"><span class="el">Επικοινωνία</span><span class="en">Contact</span> →</a>
   </div>
   <div>
    <h3><span class="el">Σύλλογοι, βιβλιοθήκες, δήμοι</span><span class="en">Associations, libraries, municipalities</span></h3>
-   <p class="el">Πολιτιστικοί και τοπικοί σύλλογοι, βιβλιοθήκες και δήμοι διαθέτουν βιβλία, γλωσσάρια, λαογραφικές συλλογές και ηχογραφήσεις. Μπορούμε να τα ψηφιοποιήσουμε με OCR, να τα κάνουμε αναζητήσιμα και να τα αξιοποιήσουμε, με τους όρους που θα συμφωνήσουμε μαζί σας.</p>
-   <p class="en">Cultural and local associations, libraries and municipalities hold books, glossaries, folklore collections and recordings. We can digitise them with OCR, make them searchable and use them for research, on terms agreed with you.</p>
-   <span class="mail">marks@athenarc.gr · s.chatzikyriakidis@athenarc.gr</span>
+   <p class="el">Πολιτιστικοί και τοπικοί σύλλογοι, βιβλιοθήκες και δήμοι διαθέτουν βιβλία, γλωσσάρια, λαογραφικές συλλογές και ηχογραφήσεις. Γράψτε μας για να συζητήσουμε πώς μπορούν να ψηφιοποιηθούν και να αξιοποιηθούν, με τους όρους που θα συμφωνήσουμε μαζί σας.</p>
+   <p class="en">Cultural and local associations, libraries and municipalities hold books, glossaries, folklore collections and recordings. Write to us to discuss how they can be digitised and used, on terms agreed with you.</p>
+   <a class="mail" href="#contact"><span class="el">Επικοινωνία</span><span class="en">Contact</span> →</a>
   </div>
   <div>
    <h3><span class="el">Φοιτητές: ανοιχτά θέματα</span><span class="en">Students: open topics</span></h3>
    <ul class="el"><li>Δενδροτράπεζες UD για τα Γκρίκο και την Κυπριακή</li><li>ASR για την Ποντιακή</li><li>Κανονικοποίηση μεταγραφών προφορικού λόγου</li><li>Συνθετικά δεδομένα για διαλέκτους με Μεγάλα Γλωσσικά Μοντέλα</li><li>Αναγνώριση διαλέκτου στο GRDD+</li><li>Perplexity γλωσσικών μοντέλων ως μέτρο διαλεκτικής απόστασης</li><li>Διάλεκτοι και κειμενικά είδη του διαδικτύου</li><li>Προκαταλήψεις των μοντέλων απέναντι στις διαλέκτους στην εκπαίδευση</li><li>OCR διαλεκτικών γλωσσαρίων και κειμένων</li></ul>
    <ul class="en"><li>UD treebanks for Griko and Cypriot</li><li>ASR for Pontic</li><li>Normalising transcriptions of spoken data</li><li>Synthetic dialect data with Large Language Models</li><li>Dialect identification on GRDD+</li><li>LLM perplexity as a measure of dialect distance</li><li>Dialects and web registers</li><li>Model bias towards dialects in education</li><li>OCR of dialect glossaries and texts</li></ul>
    <p class="note"><span class="el">Για διπλωματικές, πρακτική άσκηση και διδακτορικά.</span><span class="en">For MA/MSc theses, internships and PhDs.</span></p>
-   <span class="mail">marks@athenarc.gr · s.bompolas@athenarc.gr · s.chatzikyriakidis@athenarc.gr</span>
+   <a class="mail" href="#contact"><span class="el">Επικοινωνία</span><span class="en">Contact</span> →</a>
   </div>
   <div>
    <h3><span class="el">Ερευνητικοί εταίροι</span><span class="en">Research partners</span></h3>
    <p class="el">Αναζητούμε εταίρους για κοινοπραξίες Horizon Europe, δράσεις COST και αιτήματα υπολογιστικών πόρων EuroHPC σε διαλέκτους, γλώσσες χαμηλών πόρων, τεχνολογίες ομιλίας, δενδροτράπεζες και ανοιχτά γλωσσικά μοντέλα.</p>
    <p class="en">We look for partners for Horizon Europe consortia, COST Actions and EuroHPC compute proposals on dialects, low-resource languages, speech technology, treebanks and open language models.</p>
-   <span class="mail">marks@athenarc.gr · s.bompolas@athenarc.gr · s.chatzikyriakidis@athenarc.gr</span>
+   <a class="mail" href="#contact"><span class="el">Επικοινωνία</span><span class="en">Contact</span> →</a>
   </div>
  </div>
 </div></section>
 
 <style>
-#team{background:var(--soft)}
-.ppl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px;margin-top:20px}
-.p{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;background:var(--bg);border-radius:14px;padding:22px 16px;border:1px solid var(--line)}
-.ini{flex:none;width:112px;height:112px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 34px Commissioner,sans-serif;overflow:hidden;position:relative}.ini img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.p b{display:block;line-height:1.3}.p b a{color:inherit;text-decoration:none}.p b a:hover,.p b a:focus-visible{text-decoration:underline}
-.p div>span{font-size:14px;color:var(--mute);line-height:1.35;display:block}
-.contact{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:28px}
-.contact div b{display:block}
+.ppl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px}
+.p{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;background:var(--bg);border-radius:10px;padding:22px 16px;border:1px solid var(--line)}
+.ini{flex:none;width:112px;height:112px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 34px Roboto,sans-serif;overflow:hidden;position:relative}
+.ini img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.p b{display:block;line-height:1.3;font-size:19px}.p b a{text-decoration:none}.p b a:hover,.p b a:focus-visible{text-decoration:underline}
+.p div>span{font-size:16px;color:var(--mute);line-height:1.35;display:block}
 </style>
-<section id="team" class="band"><div class="wrap">
+<section class="band soft" id="team"><div class="wrap">
  <h2><span class="el">Η ομάδα</span><span class="en">The team</span></h2>
  <div id="ppl" class="ppl"></div>
- <h3 style="margin-top:36px"><span class="el">Επικοινωνία</span><span class="en">Contact</span></h3>
- <div class="contact">
-  <div><b><a href="https://www.ilsp.gr/?p=3182"><span class="el">Στέλλα Μαρκαντωνάτου</span><span class="en">Stella Markantonatou</span></a></b>marks@athenarc.gr</div>
-  <div><b><a href="https://archimedesai.gr/en/researchers/stavros-bompolas"><span class="el">Σταύρος Μπόμπολας</span><span class="en">Stavros Bompolas</span></a></b>s.bompolas@athenarc.gr</div>
-  <div><b><a href="https://stergioschatzikyriakidis.org"><span class="el">Στέργιος Χατζηκυριακίδης</span><span class="en">Stergios Chatzikyriakidis</span></a></b>s.chatzikyriakidis@athenarc.gr</div>
- </div>
 </div></section>
 
 <style>
-footer{background:var(--deep);color:#c9d3f5;font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-footer a{color:#fff}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.contact div{background:var(--soft);border-radius:10px;padding:18px;overflow-wrap:anywhere}
+.contact b{display:block;color:var(--head)}
 </style>
-<footer class="band" style="padding-block:28px"><div class="wrap">
+<section class="band" id="contact"><div class="wrap">
+ <h2><span class="el">Επικοινωνία</span><span class="en">Contact</span></h2>
+ <p style="text-align:center;max-width:70ch;margin:0 auto 20px"><span class="el">Για οτιδήποτε αφορά τη δουλειά της ομάδας, γράψτε σε οποιονδήποτε από τους παρακάτω.</span><span class="en">For anything about the team's work, write to any of the people below.</span></p>
+ <div class="contact">
+  <div><b><span class="el">Στέλλα Μαρκαντωνάτου</span><span class="en">Stella Markantonatou</span></b>marks@athenarc.gr</div>
+  <div><b><span class="el">Σταύρος Μπόμπολας</span><span class="en">Stavros Bompolas</span></b>s.bompolas@athenarc.gr</div>
+  <div><b><span class="el">Στέργιος Χατζηκυριακίδης</span><span class="en">Stergios Chatzikyriakidis</span></b>s.chatzikyriakidis@athenarc.gr</div>
+ </div>
+ <h3 class="sec" style="margin-top:34px"><span class="el">Πείτε μας τη γνώμη σας</span><span class="en">Tell us what you think</span></h3>
+ <p style="text-align:center;max-width:70ch;margin:0 auto"><span class="el">Τα σχόλιά σας για τους πόρους, τα εργαλεία και τις προδιαγραφές μάς βοηθούν. Στείλτε τα στις παραπάνω διευθύνσεις.</span><span class="en">Your comments on the resources, tools and specifications help us. Send them to the addresses above.</span></p>
+</div></section>
+
+<style>
+footer{background:var(--soft);color:var(--mute);font-size:16px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+<footer class="band" style="padding-block:26px"><div class="wrap">
  <span class="el">Ινστιτούτο Επεξεργασίας του Λόγου και μονάδα ΑΡΧΙΜΗΔΗΣ, Ε.Κ. ΑΘΗΝΑ</span><span class="en">Institute for Language and Speech Processing and ARCHIMEDES Unit, ATHENA Research Center</span>
- <a href="https://www.athenarc.gr">athenarc.gr</a>
-</div></footer>
+ <span><a href="https://www.ilsp.gr">ilsp.gr</a> · <a href="https://www.athenarc.gr">athenarc.gr</a> · <a href="https://archimedesai.gr">archimedesai.gr</a></span>
+</footer>
 
 <script>
 {
+const UD="https://universaldependencies.org/",GP="https://github.com/StergiosCha/GRDD_plus",HF="https://huggingface.co/datasets/ilsp/pontic-speech-corpus",MZ="https://mozilladatacollective.com/datasets/";
+/* Varieties: k key, c map colour, i items [Greek, English, 1 available / 0 in progress, link] */
 const V=[
- {el:"Κοινή Νεοελληνική",en:"Standard Modern Greek",k:"smg",i:[["Δενδροτράπεζα GUD (UD) και πόροι πολυλεκτικών εκφράσεων","GUD treebank (UD) and multiword expression resources",1]]},
- {el:"Κυπριακή",en:"Cypriot Greek",k:"cy",i:[["Προφορικά δεδομένα, Mozilla Common Voice","Spoken data, Mozilla Common Voice",1],["Πρώτα μοντέλα ASR","First ASR models",1],["Κείμενα στο GRDD και GRDD+","Texts in GRDD and GRDD+",1],["Δενδροτράπεζα UD","UD treebank",0]]},
- {el:"Ποντιακή",en:"Pontic Greek",k:"po",i:[["Σώμα ομιλίας και ASR βάσης","Speech corpus and baseline ASR",1],["Κείμενα στο GRDD και GRDD+","Texts in GRDD and GRDD+",1],["Μοντέλο ASR","ASR model",0]]},
- {el:"Κρητική",en:"Cretan",k:"cr",i:[["Δενδροτράπεζα Ανατολικής Κρήτης (UD)","East Cretan treebank (UD)",1],["Κείμενα στο GRDD και GRDD+","Texts in GRDD and GRDD+",1]]},
- {el:"Λέσβος",en:"Lesbos",k:"le",i:[["Δενδροτράπεζα UD με μεταφορά γνώσης από την Κοινή","UD treebank via transfer from Standard Greek",1]]},
- {el:"Γκρίκο",en:"Griko",k:"gr",i:[["Δενδροτράπεζα UD","UD treebank",1],["Κείμενα στο GRDD+","Texts in GRDD+",1],["Προδιαγραφές δενδροτράπεζας","Treebank specifications",0]]},
- {el:"Πομάκικα",en:"Pomak",k:"pm",i:[["Μορφολογικά επισημειωμένα σώματα κειμένων","Morphologically annotated corpora",1],["Δενδροτράπεζα UD","UD treebank",1],["ASR","ASR",1]]},
- {el:"Αρβανίτικα και Αλβανική Γκεγκ",en:"Arvanitika and Albanian Gheg",k:"al",i:[["Προφορικά δεδομένα, Mozilla Common Voice","Spoken data, Mozilla Common Voice",1]]},
- {el:"Απείρανθος και Κεφαλονιά",en:"Apeiranthos and Kefalonia",k:"la",i:[["Πόροι και εργαλεία στο έργο ΛΑΛΙΕΣ","Resources and tools in LALIES",0]]},
- {el:"Πολλές διάλεκτοι",en:"Many dialects",k:"all",i:[["Σύνολο αξιολόγησης ASR για ελληνικές διαλέκτους","ASR benchmark for Greek dialects",1],["Προσαρμογή του Whisper σε διαλέκτους","Whisper adapted to dialects",1],["GRDD+: 10 ποικιλίες, 6,37 εκατ. λέξεις","GRDD+: 10 varieties, 6.37M words",1]]}
+ {k:"cy",el:"Κυπριακή",en:"Cypriot",c:"#ffd966",i:[["Προφορικά δεδομένα, Mozilla Common Voice","Spoken data, Mozilla Common Voice",1,MZ+"cmqi2ixuj006gmf075elve53t"],["Πρώτα μοντέλα ASR","First ASR models",1],["Κείμενα στο GRDD και GRDD+","Texts in GRDD and GRDD+",1,GP],["Δενδροτράπεζα UD","UD treebank",0],["Μορφοσυντακτικό μοντέλο","Morphosyntactic model",0]]},
+ {k:"cr",el:"Κρητική",en:"Cretan",c:"#b7a57a",i:[["Δενδροτράπεζα στο πλαίσιο των Καθολικών Εξαρτήσεων (UD)","Universal Dependencies (UD) treebank",1,UD],["Μορφοσυντακτικό νευρωνικό μοντέλο","Neural morphosyntactic model",1],["Κείμενα στο GRDD και GRDD+","Texts in GRDD and GRDD+",1,GP],["Σώμα ομιλίας","Speech corpus",1],["Μοντέλο ASR","ASR model",1],["Μοντέλο TTS","TTS model",0]]},
+ {k:"le",el:"Λεσβιακή",en:"Lesbian",c:"#e3b33c",i:[["Δενδροτράπεζα στο πλαίσιο των Καθολικών Εξαρτήσεων (UD)","Universal Dependencies (UD) treebank",1,UD],["Μορφοσυντακτικό νευρωνικό μοντέλο","Neural morphosyntactic model",1],["Σώμα ομιλίας","Speech corpus",1],["Μοντέλο ASR","ASR model",1]]},
+ {k:"gk",el:"Γκρίκο",en:"Griko",c:"#4e8f5a",i:[["Δενδροτράπεζα UD","UD treebank",1,UD],["Μορφοσυντακτικό μοντέλο","Morphosyntactic model",0]]},
+ {k:"ka",el:"Καππαδοκική",en:"Cappadocian",c:"#f04fb0",i:[["Σώμα ομιλίας","Speech corpus",1],["Μοντέλο ASR","ASR model",1]]},
+ {k:"ap",el:"Απεραθίτικα",en:"Aperathiot",c:"#2fe32f",i:[["Σώμα ομιλίας","Speech corpus",1],["Μοντέλο ASR","ASR model",1]]},
+ {k:"ke",el:"Κεφαλονίτικα",en:"Cephalonian",c:"#7fd3f7",i:[["Πόροι και εργαλεία στο έργο ΛΑΛΙΕΣ","Resources and tools in LALIES",0]]},
+ {k:"me",el:"Μεσσηνιακή",en:"Messenian",c:"#e41a1c",i:[["Σώμα ομιλίας","Speech corpus",1],["Μοντέλο ASR","ASR model",1]]},
+ {k:"ai",el:"Αϊβαλιώτικα",en:"Aivaliot",c:"#2e3192",i:[["Μοντέλο ASR","ASR model",1]]},
+ {k:"pm",el:"Πομάκικα",en:"Pomak",c:"#9b7fc4",i:[["Μορφολογικά επισημειωμένα σώματα κειμένων","Morphologically annotated corpora",1],["Δενδροτράπεζα UD","UD treebank",1,UD],["ASR","ASR",1]]},
+ {k:"al",el:"Αρβανίτικα και Αλβανική Γκεγκ",en:"Arvanitika and Gheg Albanian",c:"#f58a1f",c2:"#19c3e6",i:[["Αρβανίτικα: προφορικά δεδομένα, Mozilla Common Voice","Arvanitika: spoken data, Mozilla Common Voice",1,MZ+"cmqi2adru004ymf07gpvavy84"],["Αλβανική Γκεγκ: προφορικά δεδομένα, Mozilla Common Voice","Gheg Albanian: spoken data, Mozilla Common Voice",1,MZ+"cmqi2ikzm006cmf07yam3i21d"]]},
+ {k:"po",el:"Ποντιακή",en:"Pontic",i:[["Σώμα ομιλίας","Speech corpus",1,HF],["Μοντέλο ASR","ASR model",1],["Κείμενα στο GRDD και GRDD+","Texts in GRDD and GRDD+",1,GP]]},
+ {k:"smg",el:"Κοινή Νεοελληνική",en:"Standard Modern Greek",i:[["Δενδροτράπεζα GUD (UD) και πόροι πολυλεκτικών εκφράσεων","GUD treebank (UD) and multiword expression resources",1,UD]]},
+ {k:"all",el:"Πολλές διάλεκτοι",en:"Many dialects",i:[["Σύνολο αξιολόγησης ASR για ελληνικές διαλέκτους","ASR benchmark for Greek dialects",1,"https://www.isca-archive.org/interspeech_2024/vakirtzian24_interspeech.pdf"],["Προσαρμογή του Whisper σε διαλέκτους","Whisper adapted to dialects",1,"https://www.isca-archive.org/interspeech_2026/klimi26_interspeech.html"],["GRDD+: 10 ποικιλίες, 6,37 εκατ. λέξεις","GRDD+: 10 varieties, 6.37M words",1,GP]]}
 ];
+const AREA={ar:"al",gh:"al"},TRY=["cy","cr","gk","po","smg","all"];
+/* Resources: [Greek name, English name, Greek text, English text, links [[Greek, English, url]], 1 available / 0 in progress] */
+const R={
+ data:[
+  ["GUD","GUD","Δενδροτράπεζα της Κοινής Νεοελληνικής κατά Universal Dependencies. Είναι ο βασικός μας πόρος για μεταφορά γνώσης (knowledge transfer) με νευρωνικά μοντέλα.","Universal Dependencies treebank of Standard Modern Greek. It is our main resource for knowledge transfer with neural models.",[["Universal Dependencies","Universal Dependencies",UD]],1],
+  ["Διαλεκτικές δενδροτράπεζες UD","Dialectal UD treebanks","Λεσβιακή, Ανατολική Κρήτη, Γκρίκο και Πομάκικα, με λεπτομερή μορφοσυντακτική επισημείωση. Χρησιμεύουν για την εκπαίδευση και την αξιολόγηση συντακτικών αναλυτών.","Lesbian, East Cretan, Griko and Pomak, with detailed morphosyntactic annotation. They are used to train and evaluate parsers.",[["Universal Dependencies","Universal Dependencies",UD]],1],
+  ["Σώμα ομιλίας Ποντιακής","Pontic speech corpus","Προφορικά δεδομένα της Ποντιακής με μεταγραφές. Χρησιμεύει για την εκπαίδευση και την αξιολόγηση μοντέλων ASR.","Spoken Pontic data with transcriptions. It is used to train and evaluate ASR models.",[["Hugging Face","Hugging Face",HF]],1],
+  ["Σύνολο αξιολόγησης ASR για ελληνικές διαλέκτους","ASR benchmark for Greek dialects","Σύνολο αξιολόγησης αναγνώρισης ομιλίας, με επέκταση το 2026. Δείχνει πόσο καλά δουλεύουν τα μοντέλα ASR στις διαλέκτους.","A speech recognition benchmark, extended in 2026. It shows how well ASR models work on the dialects.",[["Interspeech 2024","Interspeech 2024","https://www.isca-archive.org/interspeech_2024/vakirtzian24_interspeech.pdf"],["VarDial 2026","VarDial 2026","https://aclanthology.org/2026.vardial-1.17/"]],1],
+  ["Common Voice Spontaneous Speech 4.0","Common Voice Spontaneous Speech 4.0","Αυθόρμητη ομιλία σε Κυπριακή, Αλβανική Γκεγκ και Αρβανίτικα, σε συνεργασία με τη Mozilla.","Spontaneous speech in Cypriot Greek, Gheg Albanian and Arvanitika, with Mozilla.",[["Κυπριακή","Cypriot",MZ+"cmqi2ixuj006gmf075elve53t"],["Αλβανική Γκεγκ","Gheg Albanian",MZ+"cmqi2ikzm006cmf07yam3i21d"],["Αρβανίτικα","Arvanitika",MZ+"cmqi2adru004ymf07gpvavy84"]],1],
+  ["GRDD και GRDD+","GRDD and GRDD+","Σώματα κειμένων για ελληνικές διαλέκτους. Το GRDD+ έχει 6,37 εκατ. λέξεις σε 10 ποικιλίες. Χρησιμεύουν για την εκπαίδευση και την αξιολόγηση γλωσσικών μοντέλων.","Text corpora for Greek dialects. GRDD+ has 6.37M words in 10 varieties. They are used to train and evaluate language models.",[["GRDD+","GRDD+",GP],["GRDD","GRDD","https://arxiv.org/abs/2308.00802"]],1]
+ ],
+ models:[
+  ["Μοντέλα ASR για διαλέκτους","ASR models for dialects","Προσαρμογή του Whisper στις ελληνικές διαλέκτους, για τη μεταγραφή προφορικού λόγου.","Whisper adapted to the Greek dialects, for transcribing speech.",[["Interspeech 2026","Interspeech 2026","https://www.isca-archive.org/interspeech_2026/klimi26_interspeech.html"]],1],
+  ["Εντοπισμός πολυλεκτικών εκφράσεων","Multiword expression identification","Scripts και λίστες παγιωμένων λειτουργικών εκφράσεων για τον εντοπισμό πολυλεκτικών εκφράσεων με νευρωνικά μοντέλα εκπαιδευμένα στη GUD.","Scripts and lists of fixed functional expressions for identifying multiword expressions with neural models trained on GUD.",[["MWE 2025","MWE 2025","https://aclanthology.org/2025.mwe-1.3/"]],1],
+  ["Perplexity και διαλεκτική απόσταση","Perplexity and dialect distance","Κώδικας και δεδομένα για τη μέτρηση της απόστασης οκτώ διαλέκτων από την Κοινή Νεοελληνική με το perplexity επτά γλωσσικών μοντέλων.","Code and data for measuring how far eight dialects lie from Standard Modern Greek, using the perplexity of seven language models.",[["GitHub","GitHub","https://github.com/TurkuNLP/Greek_dialects_perplexity"]],1],
+  ["Αναγνώριση διαλέκτου","Dialect identifier","Μοντέλο που αναγνωρίζει σε ποια από δέκα ποικιλίες είναι γραμμένο ένα κείμενο.","A model that tells which of ten varieties a text is written in.",[["Δοκιμάστε","Try it","#did"]],1],
+  ["Svarna","Svarna","Ανοιχτό εργαλείο σωμάτων κειμένων για τη Νέα Ελληνική, με διαλεκτικό σώμα κειμένων.","An open corpus workbench for Modern Greek, with a dialectal corpus.",[["Δοκιμάστε","Try it","#svarna"]],1]
+ ],
+ specs:[
+  ["Μορφοσυντακτικές προδιαγραφές δενδροτραπεζών","Morphosyntactic treebank specifications","Οι προδιαγραφές των δενδροτραπεζών βρίσκονται στο αποθετήριο των Universal Dependencies.","The treebank specifications are in the Universal Dependencies repository.",[["Universal Dependencies","Universal Dependencies",UD]],1],
+  ["Συλλογή υλικού","Data collection","","",[],0],
+  ["Μεταγραφές","Transcription","","",[],0],
+  ["ASR","ASR","","",[],0]
+ ]
+};
+/* News: [ISO date, Greek date, English date, Greek text, English text, link] */
+const N=[
+ ["2026-12-30","30 Δεκ. 2026","30 Dec 2026","«Οι λέξεις που δεν ξέρει ακόμη η τεχνητή νοημοσύνη», ρεπορτάζ στην Καθημερινή.","\"Οι λέξεις που δεν ξέρει ακόμη η τεχνητή νοημοσύνη\" (The words artificial intelligence does not know yet), report in Kathimerini.","https://www.kathimerini.gr/society/reportaz/564617599/oi-lexeis-poy-den-xerei-akomi-i-techniti-noimosyni/"],
+ ["2026-11-05","5 Νοεμ. 2026","5 Nov 2026","Αφίσα «AI for Greek Language Varieties and Other Varieties Spoken in Greece» στο 2nd HCSTG Workshop, Αθήνα.","Poster \"AI for Greek Language Varieties and Other Varieties Spoken in Greece\" at the 2nd HCSTG Workshop, Athens.","https://sites.google.com/view/2nd-hcstg-workshop/home"],
+ ["2026-09-24","24 Σεπτ. 2026","24 Sep 2026","Δύο ομιλίες της ομάδας στο θερινό σχολείο «Language Technology and Artificial Intelligence for Digital Humanities» (CLARIN:EL και ΙΕΛ).","Two talks by the team at the summer school \"Language Technology and Artificial Intelligence for Digital Humanities\" (CLARIN:EL and ILSP).","https://atrium-athenarc.github.io/atrium-summer-school-2026/programme"],
+ ["2026-09-01","Σεπτ. 2026","Sep 2026","Η εργασία «Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning» στο INTERSPEECH 2026, Σίδνεϊ.","\"Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning\" at INTERSPEECH 2026, Sydney.","https://www.isca-archive.org/interspeech_2026/klimi26_interspeech.html"],
+ ["2026-06-15","Ιούν. 2026","Jun 2026","Ενδιάμεση παρουσίαση του έργου ΛΑΛΙΕΣ στο Lingua Community Gathering, στο Συμβούλιο της Ευρώπης στο Στρασβούργο.","Interim presentation of LALIES at the Lingua Community Gathering, Council of Europe, Strasbourg.",""],
+ ["2026-05-16","16 Μαΐου 2026","16 May 2026","Πρώτο εργαστήριο DialRes στο LREC 2026: 35 δεκτές εργασίες και 70 συμμετέχοντες.","First DialRes workshop at LREC 2026: 35 accepted papers and 70 participants.","#events"],
+ ["2026-03-01","2026","2026","Δύο εργασίες στο VarDial 2026 στο Ραμπάτ: νέοι πόροι αξιολόγησης ASR για τις διαλέκτους και το perplexity ως μέτρο διαλεκτικής απόστασης.","Two papers at VarDial 2026 in Rabat: new ASR evaluation resources for the dialects, and perplexity as a measure of dialect distance.","#pubsec"],
+ ["2026-02-08","8 Φεβρ. 2026","8 Feb 2026","«Διασώζοντας την ντοπιολαλιά με ΑΙ», Η Καθημερινή.","\"Διασώζοντας την ντοπιολαλιά με ΑΙ\" (Saving dialectal speech with AI), Kathimerini.","https://www.kathimerini.gr/culture/564064645/diasozontas-tin-ntopiolalia-me-ai/"],
+ ["2025-12-21","21 Δεκ. 2025","21 Dec 2025","«Ίντα λαλείς;»: η Τεχνητή Νοημοσύνη μαθαίνει ελληνικές διαλέκτους, στο Athens Science Festival.","\"Ίντα λαλείς;\": AI learns Greek dialects, at the Athens Science Festival.","https://www.athenarc.gr/el/events/ereynitiko-kentro-athina-sto-athens-science-festival"],
+ ["2025-11-21","21 Νοεμ. 2025","21 Nov 2025","Ομιλία του Σταύρου Μπόμπολα στο Good Stories Summit 2025.","Talk by Stavros Bompolas at the Good Stories Summit 2025.","https://goodstoriessummit.gr/gss2025/"],
+ ["2025-06-14","Μάιος και Ιούν. 2025","May and Jun 2025","Βιωματικά εργαστήρια για φοιτητές ανθρωπιστικών επιστημών σε τέσσερα πανεπιστήμια.","Hands-on workshops for humanities students at four universities.","#events"],
+ ["2025-05-18","18 Μαΐου 2025","18 May 2025","Εργαστήριο «The Lasting Echo» στο TEDxEleusis.","\"The Lasting Echo\" workshop at TEDxEleusis.","https://archimedesai.gr/en/news/archimedes-researchers-at-tedxeleusis-2025"]
+];
+/* Highlights strip: indexes into N. Change this line to change what scrolls under the tabs. */
+const HL=[0,1];
 const P=[
- [2026,"Stavros Bompolas, Emanuela Pinna, Josep Quer, Marika Lekakou and Stella Markantonatou","Structural Divergence under Shared Language-Level Specifications: Griko in Universal Dependencies","Proceedings of the Workshop on Dialects in NLP: A Resource Perspective (DialRes) @ LREC 2026, Palma de Mallorca, Spain","http://lrec-conf.org/proceedings/lrec2026/workshops/dialres/2026.dialres-1.0.pdf",["gr"]],
+ [2026,"Stavros Bompolas, Emanuela Pinna, Josep Quer, Marika Lekakou and Stella Markantonatou","Structural Divergence under Shared Language-Level Specification: Griko in Universal Dependencies","Proceedings of the Workshop on Dialects in NLP: A Resource Perspective (DialRes) @ LREC 2026, Palma de Mallorca, Spain, pages 315–326","https://aclanthology.org/2026.dialres-1.31/",["gr"]],
  [2026,"Stergios Chatzikyriakidis, Dimitrios Papadakis, Sevasti-Ioanna Papaioannou and Erofili Psaltaki","GRDD+: An Extended Greek Dialectal Dataset with Cross-Architecture Fine-tuning Evaluation","Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026), pages 3138–3146","https://aclanthology.org/2026.lrec-1.245/",["all","cy","po","cr","gr"]],
  [2026,"Stergios Chatzikyriakidis, Erofili Psaltaki, Dimitrios Papadakis, Erik Henriksson and Veronika Laippala","Perplexity as a Metric for Dialectal Distance: A Computational Study of Greek Varieties","Proceedings of the 13th Workshop on NLP for Similar Languages, Varieties and Dialects (VarDial), Rabat, Morocco","https://aclanthology.org/2026.vardial-1.8/",["all","cy","po","cr","gr"]],
  [2026,"Stergios Chatzikyriakidis","Svarna: An Open Corpus Workbench for Modern Greek","arXiv:2607.00970","https://arxiv.org/abs/2607.00970",["all","smg"]],
- [2026,"Antigoni Klimi, Dimitrios Damianos, Stavros Bompolas, Vivian Stamou, Stella Markantonatou, Vassilis Katsouros and George Paraskevopoulos","Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning","Interspeech 2026, Sydney, Australia","",["all"]],
- [2026,"Rodanna Konstantinidou, Chara Tsoukala, Vivian Stamou, Voula Giouli and Stella Markantonatou","A Speech Resource for the Pontic Greek Dialect: Transcription Choices and Baseline ASR Evaluation","Proceedings of the Workshop on Dialects in NLP: A Resource Perspective (DialRes) @ LREC 2026, Palma de Mallorca, Spain","http://lrec-conf.org/proceedings/lrec2026/workshops/dialres/2026.dialres-1.0.pdf",["po"]],
- [2026,"Vivian Stamou, Spyros Armostis, Antigoni Klimi, George Paraskevopoulos, Vassilis Katsouros and Antonis Anastasopoulos","First Steps in ASR for Cypriot Greek: Challenges and Insights","Proceedings of the Workshop on Dialects in NLP: A Resource Perspective (DialRes) @ LREC 2026, Palma de Mallorca, Spain, pages 308–314","https://lrec.elra.info/lrec2026-ws-dialres-30",["cy"]],
- [2026,"Chara Tsoukala, Stavros Bompolas, Antigoni Margariti, Konstantina Panagiotou, Maria Elisavet Plaiti, Nefeli Tzanakaki, Petros Karatsareas, Angela Ralli, Antonios Anastasopoulos and Stella Markantonatou","Extending ASR Evaluation Resources for Modern Greek Dialects","Proceedings of the 13th Workshop on NLP for Similar Languages, Varieties and Dialects (VarDial), Rabat, Morocco","",["all"]],
+ [2026,"Antigoni Klimi, Dimitrios Damianos, Stavros Bompolas, Vivian Stamou, Stella Markantonatou, Vassilis Katsouros and George Paraskevopoulos","Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning","Interspeech 2026, Sydney, Australia, pages 3268–3272","https://www.isca-archive.org/interspeech_2026/klimi26_interspeech.html",["all"]],
+ [2026,"Rodanna Konstantinidou, Chara Tsoukala, Vivian Stamou, Voula Giouli and Stella Markantonatou","A Speech Resource for the Pontic Greek Dialect: Transcription Choices and Baseline ASR Evaluation","Proceedings of the Workshop on Dialects in NLP: A Resource Perspective (DialRes) @ LREC 2026, Palma de Mallorca, Spain, pages 300–307","https://aclanthology.org/2026.dialres-1.29/",["po"]],
+ [2026,"Vivian Stamou, Spyros Armostis, Antigoni Klimi, George Paraskevopoulos, Vassilis Katsouros and Antonis Anastasopoulos","First Steps in ASR for Cypriot Greek: Challenges and Insights","Proceedings of the Workshop on Dialects in NLP: A Resource Perspective (DialRes) @ LREC 2026, Palma de Mallorca, Spain, pages 308–314","https://aclanthology.org/2026.dialres-1.30/",["cy"]],
+ [2026,"Chara Tsoukala, Stavros Bompolas, Antigoni Margariti, Konstantina Panagiotou, Maria Elisavet Plaiti, Nefeli Tzanakaki, Petros Karatsareas, Angela Ralli, Antonios Anastasopoulos and Stella Markantonatou","Extending ASR Evaluation Resources for Modern Greek Dialects","Proceedings of the 13th Workshop on NLP for Similar Languages, Varieties and Dialects (VarDial), Rabat, Morocco, pages 210–222","https://aclanthology.org/2026.vardial-1.17/",["all"]],
+ [2026,"Σταύρος Μπόμπολας, Χαρά Τσουκαλά, Στέλλα Μαρκαντωνάτου, Αγγελική Ράλλη και Αντώνης Αναστασόπουλος","Δημιουργία Πόρων για την Ανάπτυξη Γλωσσικών Μοντέλων στη Λεσβιακή Διάλεκτο","Στο Α. Ράλλη (Επιμ.), Πρακτικά του 1ου Διεθνούς Συνεδρίου για τη Διάλεκτο της Λέσβου. Βουλή των Ελλήνων","",["le"]],
+ [2026,"Stella Markantonatou, Vasileios Arampatzakis, Stavros Bompolas, Stergios Chatzikyriakidis, Antonis Dimakis, George Paraskevopoulos, Vivian Stamou, Chara Tsoukala and Vassilis Katsouros","AI for Greek Language Varieties and Other Varieties Spoken in Greece [Poster]","2nd Workshop on Human-Centric Sciences and Technologies in Greece (HCSTG), Athens, Greece, 5 November 2026","https://sites.google.com/view/2nd-hcstg-workshop/home",["all"]],
  [2025,"Vasileios Arampatzakis, Vivian Stamou, Stella Markantonatou and George Pavlidis","Exploring Active Learning Approaches in Treebank Development","Transforming Heritage Research in a Transforming World: 5th CAA-GR Conference 2024, Springer, pages 417–425","https://link.springer.com/chapter/10.1007/978-3-032-06389-2_39",["pm"]],
  [2025,"Stavros Bompolas, Stella Markantonatou, Angela Ralli and Antonios Anastasopoulos","Crossing Dialectal Boundaries: Building a Treebank for the Dialect of Lesbos through Knowledge Transfer from Standard Modern Greek","Proceedings of the Eighth Workshop on Universal Dependencies (UDW, SyntaxFest 2025), Ljubljana, pages 39–51","https://aclanthology.org/2025.udw-1.5/",["le"]],
  [2025,"Nikolaos T. Kokkas, Stella Markantonatou and Vasileios Arampatzakis","Exploration and Digitization of the Pomak Linguistic Corpus","Transforming Heritage Research in a Transforming World: 5th CAA-GR Conference 2024, Springer, pages 407–415","https://link.springer.com/chapter/10.1007/978-3-032-06389-2_38",["pm"]],
@@ -482,6 +528,7 @@ const P=[
  [2023,"Chara Tsoukala, Kosmas Kritsis, Ioannis Douros, Athanasios Katsamanis, Nikolaos Kokkas, Vasileios Arampatzakis, Vasileios Sevetlidis, Stella Markantonatou and George Pavlidis","ASR pipeline for low-resourced languages: A case study on Pomak","Proceedings of the Second Workshop on NLP Applications to Field Linguistics, Dubrovnik, pages 40–45","https://aclanthology.org/2023.fieldmatters-1.5/",["pm"]],
  [2022,"Ritván Jusúf Karahóǧa, Panagiotis G. Krimpas, Vivian Stamou, Vasileios Arampatzakis, Dimitrios Karamatskos, Vasileios Sevetlidis, Nikolaos Constantinides, Nikolaos Kokkas, George Pavlidis and Stella Markantonatou","Morphologically annotated corpora of Pomak","Proceedings of the Fifth Workshop on the Use of Computational Methods in the Study of Endangered Languages, Dublin, pages 179–186","https://aclanthology.org/2022.computel-1.22/",["pm"]]
 ];
+/* Team: [Greek name, English name, Greek role, English role, page, photo] */
 const T=[
  ["Αντώνης Αναστασόπουλος","Antonis Anastasopoulos","Επίκουρος Καθηγητής, George Mason University & ΑΡΧΙΜΗΔΗΣ","Assistant Professor, George Mason University & ARCHIMEDES","https://antonisa.github.io","team/anastasopoulos.jpg"],
  ["Στέλλα Μαρκαντωνάτου","Stella Markantonatou","Ομότιμη Διευθύντρια Ερευνών, ΙΕΛ & ΑΡΧΙΜΗΔΗΣ","Emerita Research Director, ILSP & ARCHIMEDES","https://www.ilsp.gr/?p=3182","team/markantonatou.jpg"],
@@ -492,20 +539,43 @@ const T=[
  ["Βίβιαν Στάμου","Vivian Stamou","Συνεργαζόμενη Ερευνήτρια, ΙΕΛ","Associate Researcher, ILSP","https://www.ilsp.gr/en/members/stamou-akrivi/","team/stamou.jpg"],
  ["Χαρά Τσουκαλά","Chara Tsoukala","Συνεργαζόμενη Ερευνήτρια, ΙΕΛ","Associate Researcher, ILSP","https://www.ilsp.gr/en/members/tsoukala-chara-en/","team/tsoukala.jpg"],
  ["Αντώνης Δημάκης","Antonis Dimakis","Υποψήφιος Διδάκτορας, ΕΚΠΑ & ΑΡΧΙΜΗΔΗΣ","PhD Candidate, National and Kapodistrian University of Athens & ARCHIMEDES","https://archimedesai.gr/en/researchers/antonis-dimakis","team/dimakis.jpg"]
+ /* To add once they have agreed (remove the two slashes):
+ //,["Βασίλης Κατσούρος","Vassilis Katsouros","Διευθυντής ΙΕΛ","Director, ILSP","https://www.ilsp.gr/","team/katsouros.jpg"]
+ //,["Κοσμάς Κρίτσης","Kosmas Kritsis","ΙΕΛ","ILSP","https://www.ilsp.gr/","team/kritsis.jpg"]
+ */
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let L="el",F="any";
+let L="el",SEL="cr";
 const $=id=>document.getElementById(id);
+const wip=()=>` <span class="tag">${L==="el"?"σε εξέλιξη":"in progress"}</span>`;
+const lk=(u,t)=>`<a href="${esc(u)}">${esc(t)}</a>`;
+function drawMap(){
+ const e=L==="el"?0:1,v=V.find(x=>x.k===SEL);
+ document.querySelectorAll("#mapsvg .ar").forEach(a=>{const k=AREA[a.dataset.k]||a.dataset.k;a.classList.toggle("on",k===SEL);a.setAttribute("aria-label",V.find(x=>x.k===k)[L]);a.setAttribute("aria-pressed",k===SEL)});
+ $("mapkeys").innerHTML=V.map(x=>`<button data-k="${x.k}" aria-pressed="${x.k===SEL}">${x.c?`<i style="background:${x.c2?`linear-gradient(90deg,${x.c} 50%,${x.c2} 50%)`:x.c}"></i>`:""}${esc(x[L])}</button>`).join("");
+ $("mappanel").innerHTML=`<h3>${esc(v[L])}</h3><ul>${v.i.map(x=>`<li>${x[3]?lk(x[3],x[e]):esc(x[e])}${x[2]?"":wip()}</li>`).join("")}</ul><div class="btns"><a class="btn pri" href="#v-${v.k}">${L==="el"?"Στους πόρους":"Go to resources"}</a>${TRY.includes(v.k)?`<a class="btn" href="#did">${L==="el"?"Δοκιμάστε":"Try it"}</a>`:""}</div>`;
+}
+function newsRow(n,e){return `<li><span class="d">${esc(n[1+e])}</span><p>${esc(n[3+e])}${n[5]?` <a href="${esc(n[5])}">${L==="el"?"Περισσότερα":"More"}</a>`:""}</p></li>`}
 function draw(){
- const e=L==="el"?0:1;
- $("vars").innerHTML=V.map(v=>`<div class="var"><h3>${esc(v[L])}</h3><ul>${v.i.map(x=>`<li>${esc(x[e])}${x[2]?"":` <span class="tag wip">${L==="el"?"σε εξέλιξη":"in progress"}</span>`}</li>`).join("")}</ul></div>`).join("");
- const f=[["any","Όλες","All"]].concat(V.filter(v=>P.some(p=>p[5].includes(v.k))).map(v=>[v.k,v.el,v.en]));
- $("fil").innerHTML=f.map(x=>`<button data-k="${x[0]}" aria-pressed="${x[0]===F}">${esc(x[e+1])}</button>`).join("");
- $("pubs").innerHTML=P.filter(p=>F==="any"||p[5].includes(F)).map(p=>`<li><span class="y">${p[0]}</span><div><div class="t">${p[4]?`<a href="${esc(p[4])}">${esc(p[2])}</a>`:esc(p[2])}</div><div class="a">${esc(p[1])}</div><div class="v">${esc(p[3])}</div></div></li>`).join("");
+ const e=L==="el"?0:1,now=new Date(),cut=new Date(now.getFullYear()-1,now.getMonth(),now.getDate());
+ const iso=d=>new Date(+d.slice(0,4),+d.slice(5,7)-1,+d.slice(8,10));
+ const rec=N.filter(n=>iso(n[0])>=cut),old=N.filter(n=>iso(n[0])<cut);
+ $("newslist").innerHTML=rec.map(n=>newsRow(n,e)).join("");
+ $("archlist").innerHTML=old.map(n=>newsRow(n,e)).join("");$("archwrap").hidden=!old.length;
+ const h=HL.map(i=>N[i]).map(n=>n[5]?`<a href="${esc(n[5])}">${esc(n[1+e])}: ${esc(n[3+e])}</a>`:`<span>${esc(n[1+e])}: ${esc(n[3+e])}</span>`).join("");
+ $("hl").innerHTML=h+h+h+h;
+ for(const k of ["data","models","specs"])$("rl-"+k).innerHTML=R[k].map(r=>`<li><b>${esc(r[e])}${r[5]?"":wip()}</b><div>${r[2+e]?`<p>${esc(r[2+e])}</p>`:""}${r[4].length?`<div class="lk">${r[4].map(x=>lk(x[2],x[e])).join("")}</div>`:""}</div></li>`).join("");
+ $("vars").innerHTML=V.map(v=>`<div class="var" id="v-${v.k}" style="--c:${v.c||"var(--line)"}"><h3>${esc(v[L])}</h3><ul>${v.i.map(x=>`<li>${x[3]?lk(x[3],x[e]):esc(x[e])}${x[2]?"":wip()}</li>`).join("")}</ul></div>`).join("");
+ $("pubs").innerHTML=P.map(p=>`<li><span class="y">${p[0]}</span><div><div class="t">${p[4]?lk(p[4],p[2]):esc(p[2])}</div><div class="a">${esc(p[1])}</div><div class="v">${esc(p[3])}</div></div></li>`).join("");
+ $("npubs").textContent=P.length;
  $("ppl").innerHTML=T.map(t=>{const n=t[e],ini=n.split(" ").map(w=>w[0]).join("").slice(0,2);return `<div class="p"><span class="ini" aria-hidden="true">${esc(ini)}<img src="${esc(t[5])}" alt="" loading="lazy"></span><div><b><a href="${esc(t[4])}">${esc(n)}</a></b><span>${esc(t[e+2])}</span></div></div>`}).join("");
  $("ppl").querySelectorAll(".ini img").forEach(im=>{const gone=()=>im.remove();if(im.complete&&!im.naturalWidth)gone();im.addEventListener("error",gone)});
+ drawMap();
 }
-
+const pick=k=>{SEL=AREA[k]||k;drawMap()};
+$("mapsvg").addEventListener("click",ev=>{const a=ev.target.closest(".ar");if(a)pick(a.dataset.k)});
+$("mapsvg").addEventListener("keydown",ev=>{const a=ev.target.closest(".ar");if(a&&(ev.key==="Enter"||ev.key===" ")){ev.preventDefault();pick(a.dataset.k)}});
+$("mapkeys").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){pick(b.dataset.k);const f=$("mapkeys").querySelector('[aria-pressed="true"]');if(f)f.focus()}});
 const EX=[["Ποντιακή","Εκείνα τα χρόνια πα, αθρώπ πολλά ινάνευαν τ αΐκα."],["Κρητική","μ ας έρθουν τ άλλα μάνα καλότυχα κι ας ήτονε κακότυχα τα πρώτα!"],["Κυπριακή","Δεν βρίσκω χρόνο να κάμουμεν κουβέντα."],["Τσακωνικά","Έντανη τα φορεσία αβάλητε νι έσι έχου ακόνη"],["Γκρίκο","Μα ' βό εφσερο πυ τά' χι ανια , ιπε κιο ;"],["Βόρεια","Φαντά γύρσαν , κειν μηλιά καημένν....ουρφάνιπσι...!"]];
 let M=null,CI=null,WI=null,W=null,CIDF=null,WIDF=null;
 const nrm=s=>s.toLowerCase().normalize("NFD").replace(/\p{M}/gu,"").replace(/ς/g,"σ").replace(/[’΄᾿]/g,"'").replace(/[^a-zα-ω' ]+/g," ").replace(/\s+/g," ").trim();
@@ -538,8 +608,6 @@ $("svtry").addEventListener("click",()=>{const box=$("svframe"),open=box.hidden;
  const blocked=e=>{if(e.blockedURI&&box.dataset.src.startsWith(e.blockedURI.replace(/\/$/,""))){document.removeEventListener("securitypolicyviolation",blocked);box.style.height="auto";box.innerHTML=`<p>${L==="el"?"Αυτή η προεπισκόπηση δεν επιτρέπει ενσωμάτωση. Πατήστε «Νέο παράθυρο».":"This preview does not allow embedding. Use New window."}</p>`}};
  document.addEventListener("securitypolicyviolation",blocked);box.appendChild(f);setTimeout(()=>box.scrollIntoView({block:"nearest"}),50)}});
 function setLang(l){L=l;document.documentElement.lang=l;$("b-el").setAttribute("aria-pressed",l==="el");$("b-en").setAttribute("aria-pressed",l==="en");try{localStorage.setItem("lang",l)}catch(_){}draw();extLinks();if(typeof classify==="function")classify()}
-
-$("fil").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){F=b.dataset.k;draw()}});
 $("b-el").addEventListener("click",()=>setLang("el"));
 $("b-en").addEventListener("click",()=>setLang("en"));
 let s=null;try{s=localStorage.getItem("lang")}catch(_){}
